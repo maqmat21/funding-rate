@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-11-29T13:49:23.371749+00:00",
+    "generated_at_utc": "2026-11-29T21:28:40.135819+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -23,25 +23,40 @@
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
     "Apple Just Closed at a Record High. The 700 Shares a 66-Year-Old Bought 10 Years Ago Are Now Worth $1 Million and Pay Him $252 a Month. Selling It All at Once Would Cost $183,000 in Federal Tax",
-    "‘All Of Us Are Guaranteed to Look Foolish’: Billionaire Bill Ackman Says AI Will Catch Every Investor the Way the Internet Caught Warren Buffett’s World Book",
     "He Divorced in 2011 and Never Remarried. His Will Leaves Everything to His Kids. His $700,000 401(k) Will Be Paid to His Ex-Wife, Because the Supreme Court Says the Plan Follows the Form on File, Not the Divorce Decree",
-    "Warren Buffett Told His Trustee to Put 90% of His Wife’s Inheritance in One S&P 500 Fund and Named Vanguard. On $500,000, VOO Costs $150 a Year and SPY Costs $472.50",
-    "IRS rules for 2027 let you keep more of your money if you do 1 thing. How to shield an extra $1,000",
     "Millionaires in America: How common is it to have a 7-figure net worth?",
-    "The Stock Market Is Doing Something for Only the 3rd Time in 156 Years, and History Makes It Clear What Comes Next for Stocks"
+    "IRS rules for 2027 let you keep more of your money if you do 1 thing. How to shield an extra $1,000",
+    "Warren Buffett, 96, is giving away billions faster because his kids may not share his longevity",
+    "Warren Buffett Told His Trustee to Put 90% of His Wife’s Inheritance in One S&P 500 Fund and Named Vanguard. On $500,000, VOO Costs $150 a Year and SPY Costs $472.50",
+    "Shifting income trends are hastening Social Security's trust fund shortfall"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 59375.55078125,
-        "perp_last_price": 59375.55078125,
-        "mark_price": 59375.55078125,
-        "index_price": 59375.55078125,
+        "spot_price": 59640.671875,
+        "perp_last_price": 59640.671875,
+        "mark_price": 59640.671875,
+        "index_price": 59640.671875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 95,
+        "technical_reasoning": [
+          "Precio < EMA20",
+          "RSI Bear",
+          "Macro RISK_OFF (Presión)"
+        ],
+        "entry_ideal": 59640.671875,
+        "stop_loss_technical": 60904.5703125,
+        "target_1": 57744.82421875,
+        "target_2": 55848.9765625,
+        "note": "Operativa adaptativa basada en indicadores"
+      },
+      "final_macro": {
         "semaphore": "verde",
         "bias": "short",
         "probability_pct": 90,
@@ -49,24 +64,10 @@
           "Precio < EMA20",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 59375.55078125,
-        "stop_loss_technical": 60032.51953125,
-        "target_1": 58390.09765625,
-        "target_2": 57404.64453125,
-        "note": "Operativa adaptativa basada en indicadores"
-      },
-      "final_macro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
-        "technical_reasoning": [
-          "Precio > EMA20",
-          "Macro RISK_OFF (Presión)"
-        ],
-        "entry_ideal": 59375.55078125,
-        "stop_loss_technical": 58484.91751953,
-        "target_1": 60711.50067383,
-        "target_2": 62047.45056641,
+        "entry_ideal": 59640.671875,
+        "stop_loss_technical": 62104.90234375,
+        "target_1": 55944.32617188,
+        "target_2": 52247.98046875,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
