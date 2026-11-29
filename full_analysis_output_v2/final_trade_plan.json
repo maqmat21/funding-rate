@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-11-28T23:56:49.575587+00:00",
+    "generated_at_utc": "2026-11-29T04:48:09.345636+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -22,38 +22,37 @@
   },
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
+    "Apple Just Closed at a Record High. The 700 Shares a 66-Year-Old Bought 10 Years Ago Are Now Worth $1 Million and Pay Him $252 a Month. Selling It All at Once Would Cost $183,000 in Federal Tax",
+    "Jeff Bezos Just Gave Away Nearly $200 Million of Amazon Stock. He Once Told Employees ‘Amazon Will Go Bankrupt.’ Here’s What It Costs a 68-Year-Old With 1,000 Shares to Sell Half",
     "‘All Of Us Are Guaranteed to Look Foolish’: Billionaire Bill Ackman Says AI Will Catch Every Investor the Way the Internet Caught Warren Buffett’s World Book",
+    "A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now.",
     "He Divorced in 2011 and Never Remarried. His Will Leaves Everything to His Kids. His $700,000 401(k) Will Be Paid to His Ex-Wife, Because the Supreme Court Says the Plan Follows the Form on File, Not the Divorce Decree",
     "IRS rules for 2027 let you keep more of your money if you do 1 thing. How to shield an extra $1,000",
-    "Warren Buffett Told His Trustee to Put 90% of His Wife’s Inheritance in One S&P 500 Fund and Named Vanguard. On $500,000, VOO Costs $150 a Year and SPY Costs $472.50",
-    "What Size Portfolio Replaces a $130,000 Salary With Dividends at 67?",
-    "Burned Out After 40 Years of 60-Hour Weeks, He Retires at 62 and Claims a $2,380 Social Security Check. Sick Within Months, He Qualifies for Disability, Restoring Most of His Full $3,400 Check: About $300,000 Over 25 Years",
-    "A 60-Year-Old Who Bought 1,000 Micron Shares at $192 Just Watched Jim Cramer’s Investing Club Call It ‘Comically Cheap.’ Here’s What’s Left of His $1 Million Gain"
+    "Warren Buffett Told His Trustee to Put 90% of His Wife’s Inheritance in One S&P 500 Fund and Named Vanguard. On $500,000, VOO Costs $150 a Year and SPY Costs $472.50"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 59300.08984375,
-        "perp_last_price": 59300.08984375,
-        "mark_price": 59300.08984375,
-        "index_price": 59300.08984375,
+        "spot_price": 59254.69921875,
+        "perp_last_price": 59254.69921875,
+        "mark_price": 59254.69921875,
+        "index_price": 59254.69921875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 95,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear",
+          "Precio > EMA20",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 59300.08984375,
-        "stop_loss_technical": 60012.30078125,
-        "target_1": 58231.7734375,
-        "target_2": 57163.45703125,
+        "entry_ideal": 59254.69921875,
+        "stop_loss_technical": 58365.87873047,
+        "target_1": 60587.92995117,
+        "target_2": 61921.16068359,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
@@ -65,10 +64,10 @@
           "RSI Bear",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 59300.08984375,
+        "entry_ideal": 59254.69921875,
         "stop_loss_technical": 62104.90234375,
-        "target_1": 55092.87109375,
-        "target_2": 50885.65234375,
+        "target_1": 54979.39453125,
+        "target_2": 50704.08984375,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
