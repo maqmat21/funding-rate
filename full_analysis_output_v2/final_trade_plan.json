@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-11-29T21:28:40.135819+00:00",
+    "generated_at_utc": "2026-11-30T02:50:48.482198+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,7 +11,7 @@
     "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 104.014,
+        "price": 104.155,
         "trend": "alcista"
       },
       "US10Y": {
@@ -22,52 +22,53 @@
   },
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
+    "‘I didn’t want to worry you’: I’m 62 and just found out my husband has sent our 34-year-old son $2,000 a month for three years. He says we can afford it. Who’s right?",
     "Apple Just Closed at a Record High. The 700 Shares a 66-Year-Old Bought 10 Years Ago Are Now Worth $1 Million and Pay Him $252 a Month. Selling It All at Once Would Cost $183,000 in Federal Tax",
     "He Divorced in 2011 and Never Remarried. His Will Leaves Everything to His Kids. His $700,000 401(k) Will Be Paid to His Ex-Wife, Because the Supreme Court Says the Plan Follows the Form on File, Not the Divorce Decree",
-    "Millionaires in America: How common is it to have a 7-figure net worth?",
-    "IRS rules for 2027 let you keep more of your money if you do 1 thing. How to shield an extra $1,000",
-    "Warren Buffett, 96, is giving away billions faster because his kids may not share his longevity",
+    "‘I Have Not Felt This Gut Punched Since 2008,’ Says ‘Big Short’ Investor Steve Eisman. He Wants Nvidia’s Board to Resign for Rehiring Jensen Huang and Says 60% of the S&P 500 Now Rides on One Trade",
+    "In 1976, Steve Jobs’s Partner Walked Away From 10% of Apple Because He Feared Losing His House. He Got an $800 Check. Ronald Wayne Is Now 92 and Says the Only Sale He Regrets Was for $500",
     "Warren Buffett Told His Trustee to Put 90% of His Wife’s Inheritance in One S&P 500 Fund and Named Vanguard. On $500,000, VOO Costs $150 a Year and SPY Costs $472.50",
-    "Shifting income trends are hastening Social Security's trust fund shortfall"
+    "Millionaires in America: How common is it to have a 7-figure net worth?"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 59640.671875,
-        "perp_last_price": 59640.671875,
-        "mark_price": 59640.671875,
-        "index_price": 59640.671875,
+        "spot_price": 60496.48046875,
+        "perp_last_price": 60496.48046875,
+        "mark_price": 60496.48046875,
+        "index_price": 60496.48046875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 95,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear",
+          "Precio > EMA20",
+          "RSI Bull",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 59640.671875,
-        "stop_loss_technical": 60904.5703125,
-        "target_1": 57744.82421875,
-        "target_2": 55848.9765625,
+        "entry_ideal": 60496.48046875,
+        "stop_loss_technical": 59589.03326172,
+        "target_1": 61857.6512793,
+        "target_2": 63218.82208984,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 90,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Precio < EMA20",
+          "Precio > EMA20",
+          "RSI Bull",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 59640.671875,
-        "stop_loss_technical": 62104.90234375,
-        "target_1": 55944.32617188,
-        "target_2": 52247.98046875,
+        "entry_ideal": 60496.48046875,
+        "stop_loss_technical": 59589.03326172,
+        "target_1": 61857.6512793,
+        "target_2": 63218.82208984,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
