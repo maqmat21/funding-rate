@@ -1,72 +1,72 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-01T03:02:26.147542+00:00",
+    "generated_at_utc": "2026-12-01T20:50:42.607664+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
     ]
   },
   "macro_context_auto": {
-    "macro_bias": "NEUTRAL",
-    "macro_score": 50,
+    "macro_bias": "RISK_OFF",
+    "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 104.369,
+        "price": 104.712,
         "trend": "alcista"
       },
       "US10Y": {
-        "price": 4.923,
-        "trend": "bajista"
+        "price": 5.054,
+        "trend": "alcista"
       }
     }
   },
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
-    "Trump signs new Social Security law: What it means for your benefits",
-    "Michael Burry Just Warned That the Market’s ‘Generals’ Fall Last and Counts Costco Among Them. A 68-Year-Old Widow With 1,000 Shares Gets $30,000 on Friday, and Costco Fell 49% After the 2007 Market Peak",
     "At 64, He Will Empty His $900,000 401(k) in One Check to Buy a Montana Ranch. The Plan Will Withhold $180,000, and He Will Still Owe $101,387 in April",
-    "Elon Musk Is Barred From The Negotiations As SpaceX And Tesla Are Reportedly Nearing A $3.4 Trillion Merger. Here’s What A 20% Premium Would Mean For A 67-Year-Old With $400,000 In Tesla Stock",
-    "President Trump Signs New Social Security Law, Here’s What It Means for Your Retirement Income",
-    "Americans Say It Takes $2.3 Million To Be Wealthy. Kevin O’Leary’s Magic Number Is Much Higher",
-    "‘I didn’t want to worry you’: I’m 62 and just found out my husband has sent our 34-year-old son $2,000 a month for three years. He says we can afford it. Who’s right?"
+    "Dad Is 72 and Wants to Lock His $900,000 Into 30-Year Treasuries Now That They Pay More Than 5% and Never Think About Money Again. Is It a Crazy Idea?",
+    "There's a new $2,000 charitable tax deduction. Here's who can claim it.",
+    "Michael Burry Just Warned That the Market’s ‘Generals’ Fall Last and Counts Costco Among Them. A 68-Year-Old Widow With 1,000 Shares Gets $30,000 on Friday, and Costco Fell 49% After the 2007 Market Peak",
+    "How Wealthy Retirees Cut the Tax on a $100,000 RMD to $0",
+    "‘There’s no yours and mine’: I’m 60 and inherited $400,000 from my mother. My husband wants it to pay off our mortgage. I want it in my name. Who’s right?",
+    "President Trump Signs New Social Security Law, Here’s What It Means for Your Retirement Income"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 60249.890625,
-        "perp_last_price": 60249.890625,
-        "mark_price": 60249.890625,
-        "index_price": 60249.890625,
+        "spot_price": 60565.05078125,
+        "perp_last_price": 60565.05078125,
+        "mark_price": 60565.05078125,
+        "index_price": 60565.05078125,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
-        "bias": "long",
-        "probability_pct": 74,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
           "Precio > EMA20",
-          "RSI Bull"
+          "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 60266.12109375,
-        "stop_loss_technical": 57778.73046875,
-        "target_1": 63997.20703125,
-        "target_2": 67728.29296875,
+        "entry_ideal": 60556.94140625,
+        "stop_loss_technical": 59648.58728516,
+        "target_1": 61919.47258789,
+        "target_2": 63282.00376953,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "verde",
-        "bias": "long",
-        "probability_pct": 74,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
           "Precio > EMA20",
-          "RSI Bull"
+          "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 60249.890625,
-        "stop_loss_technical": 57778.73046875,
-        "target_1": 63956.63085938,
-        "target_2": 67663.37109375,
+        "entry_ideal": 60565.05078125,
+        "stop_loss_technical": 59656.57501953,
+        "target_1": 61927.76442383,
+        "target_2": 63290.47806641,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
@@ -81,29 +81,31 @@
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 74,
         "technical_reasoning": [
+          "Macro RISK_OFF (Presión)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
-        "stop_loss_technical": 0.11032,
-        "target_1": 0.11452,
-        "target_2": 0.11704,
+        "stop_loss_technical": 0.11368,
+        "target_1": 0.10948,
+        "target_2": 0.10696,
         "note": "Operativa adaptativa basada en contexto macro"
       },
       "final_macro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 74,
         "technical_reasoning": [
+          "Macro RISK_OFF (Presión)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
-        "stop_loss_technical": 0.11032,
-        "target_1": 0.11452,
-        "target_2": 0.11704,
+        "stop_loss_technical": 0.11368,
+        "target_1": 0.10948,
+        "target_2": 0.10696,
         "note": "Operativa adaptativa basada en contexto macro"
       }
     }
