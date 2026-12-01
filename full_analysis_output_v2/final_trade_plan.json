@@ -1,73 +1,72 @@
 {
   "meta": {
-    "generated_at_utc": "2026-11-30T12:31:56.817731+00:00",
+    "generated_at_utc": "2026-12-01T03:02:26.147542+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
     ]
   },
   "macro_context_auto": {
-    "macro_bias": "RISK_OFF",
-    "macro_score": 80,
+    "macro_bias": "NEUTRAL",
+    "macro_score": 50,
     "assets": {
       "DXY": {
-        "price": 104.279,
+        "price": 104.369,
         "trend": "alcista"
       },
       "US10Y": {
-        "price": 4.936,
-        "trend": "alcista"
+        "price": 4.923,
+        "trend": "bajista"
       }
     }
   },
   "events_considered_titles": [
-    "U.S. markets open in 1h 59m",
     "News from the Yahoo Finance Network",
-    "‘I didn’t want to worry you’: I’m 62 and just found out my husband has sent our 34-year-old son $2,000 a month for three years. He says we can afford it. Who’s right?",
-    "They’ll Sell $90,000 of Stock in December and Buy It Back the Same Afternoon. Everyone Says That’s a Wash Sale. That Rule Only Applies to Losses, and Their $60,000 Gain Will Be Taxed at 0%",
-    "Warren Buffett’s $10 Billion Mistake Is a Lesson Today’s AI Investors Should Remember",
-    "Bill Gates Parted With Most of His Microsoft Shares. Steve Ballmer Kept Most of His Through a 33% Fall, and They Now Pay Him About $3 Million a Day",
-    "Millionaires in America: How common is it to have a 7-figure net worth?",
-    "He Divorced in 2011 and Never Remarried. His Will Leaves Everything to His Kids. His $700,000 401(k) Will Be Paid to His Ex-Wife, Because the Supreme Court Says the Plan Follows the Form on File, Not the Divorce Decree"
+    "Trump signs new Social Security law: What it means for your benefits",
+    "Michael Burry Just Warned That the Market’s ‘Generals’ Fall Last and Counts Costco Among Them. A 68-Year-Old Widow With 1,000 Shares Gets $30,000 on Friday, and Costco Fell 49% After the 2007 Market Peak",
+    "At 64, He Will Empty His $900,000 401(k) in One Check to Buy a Montana Ranch. The Plan Will Withhold $180,000, and He Will Still Owe $101,387 in April",
+    "Elon Musk Is Barred From The Negotiations As SpaceX And Tesla Are Reportedly Nearing A $3.4 Trillion Merger. Here’s What A 20% Premium Would Mean For A 67-Year-Old With $400,000 In Tesla Stock",
+    "President Trump Signs New Social Security Law, Here’s What It Means for Your Retirement Income",
+    "Americans Say It Takes $2.3 Million To Be Wealthy. Kevin O’Leary’s Magic Number Is Much Higher",
+    "‘I didn’t want to worry you’: I’m 62 and just found out my husband has sent our 34-year-old son $2,000 a month for three years. He says we can afford it. Who’s right?"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 59294.5390625,
-        "perp_last_price": 59294.5390625,
-        "mark_price": 59294.5390625,
-        "index_price": 59294.5390625,
+        "spot_price": 60249.890625,
+        "perp_last_price": 60249.890625,
+        "mark_price": 60249.890625,
+        "index_price": 60249.890625,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
         "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 90,
+        "bias": "long",
+        "probability_pct": 74,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "Macro RISK_OFF (Presión)"
+          "Precio > EMA20",
+          "RSI Bull"
         ],
-        "entry_ideal": 59293.140625,
-        "stop_loss_technical": 60904.5703125,
-        "target_1": 56875.99609375,
-        "target_2": 54458.8515625,
+        "entry_ideal": 60266.12109375,
+        "stop_loss_technical": 57778.73046875,
+        "target_1": 63997.20703125,
+        "target_2": 67728.29296875,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
         "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 95,
+        "bias": "long",
+        "probability_pct": 74,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear",
-          "Macro RISK_OFF (Presión)"
+          "Precio > EMA20",
+          "RSI Bull"
         ],
-        "entry_ideal": 59294.5390625,
-        "stop_loss_technical": 62104.90234375,
-        "target_1": 55078.99414062,
-        "target_2": 50863.44921875,
+        "entry_ideal": 60249.890625,
+        "stop_loss_technical": 57778.73046875,
+        "target_1": 63956.63085938,
+        "target_2": 67663.37109375,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
@@ -82,31 +81,29 @@
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 74,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Macro RISK_OFF (Presión)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
-        "stop_loss_technical": 0.11368,
-        "target_1": 0.10948,
-        "target_2": 0.10696,
+        "stop_loss_technical": 0.11032,
+        "target_1": 0.11452,
+        "target_2": 0.11704,
         "note": "Operativa adaptativa basada en contexto macro"
       },
       "final_macro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 74,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Macro RISK_OFF (Presión)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
-        "stop_loss_technical": 0.11368,
-        "target_1": 0.10948,
-        "target_2": 0.10696,
+        "stop_loss_technical": 0.11032,
+        "target_1": 0.11452,
+        "target_2": 0.11704,
         "note": "Operativa adaptativa basada en contexto macro"
       }
     }
