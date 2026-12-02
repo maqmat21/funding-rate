@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-01T20:50:42.607664+00:00",
+    "generated_at_utc": "2026-12-02T16:28:40.092361+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,62 +11,63 @@
     "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 104.712,
+        "price": 104.818,
         "trend": "alcista"
       },
       "US10Y": {
-        "price": 5.054,
+        "price": 5.08,
         "trend": "alcista"
       }
     }
   },
   "events_considered_titles": [
+    "U.S. markets close in 4h 32m",
     "News from the Yahoo Finance Network",
-    "At 64, He Will Empty His $900,000 401(k) in One Check to Buy a Montana Ranch. The Plan Will Withhold $180,000, and He Will Still Owe $101,387 in April",
-    "Dad Is 72 and Wants to Lock His $900,000 Into 30-Year Treasuries Now That They Pay More Than 5% and Never Think About Money Again. Is It a Crazy Idea?",
-    "There's a new $2,000 charitable tax deduction. Here's who can claim it.",
-    "Michael Burry Just Warned That the Market’s ‘Generals’ Fall Last and Counts Costco Among Them. A 68-Year-Old Widow With 1,000 Shares Gets $30,000 on Friday, and Costco Fell 49% After the 2007 Market Peak",
-    "How Wealthy Retirees Cut the Tax on a $100,000 RMD to $0",
-    "‘There’s no yours and mine’: I’m 60 and inherited $400,000 from my mother. My husband wants it to pay off our mortgage. I want it in my name. Who’s right?",
-    "President Trump Signs New Social Security Law, Here’s What It Means for Your Retirement Income"
+    "In 1957, A Little Known Money Manager Named Warren Buffett Taught A Night Class On Investing In Omaha. One Of The Students Was So Impressed With The Teacher She Decided To Invest Half Her Life Savings With Him. At 71, Carol Angle’s Family Fortune Was $300 Million",
+    "Warren Buffett changed the giving plan for his $160 billion fortune twice before he died. What will his three children get?",
+    "Warren Buffett Trusted His Wife’s Financial Future to Just 2 Investments. Retirees Should Pay Attention.",
+    "Warren Buffett dies at age 96",
+    "Warren Buffett, dead at 96, got rich by doing what most investors can’t: changing his mind",
+    "Warren Buffett turned $10,000 into $700 million — here's how he stacked up with other Wall Street legends"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 60565.05078125,
-        "perp_last_price": 60565.05078125,
-        "mark_price": 60565.05078125,
-        "index_price": 60565.05078125,
+        "spot_price": 59551.05078125,
+        "perp_last_price": 59551.05078125,
+        "mark_price": 59551.05078125,
+        "index_price": 59551.05078125,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 90,
         "technical_reasoning": [
-          "Precio > EMA20",
+          "Precio < EMA20",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 60556.94140625,
-        "stop_loss_technical": 59648.58728516,
-        "target_1": 61919.47258789,
-        "target_2": 63282.00376953,
+        "entry_ideal": 59543.76953125,
+        "stop_loss_technical": 60649.4296875,
+        "target_1": 57885.27929688,
+        "target_2": 56226.7890625,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 95,
         "technical_reasoning": [
-          "Precio > EMA20",
+          "Precio < EMA20",
+          "RSI Bear",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 60565.05078125,
-        "stop_loss_technical": 59656.57501953,
-        "target_1": 61927.76442383,
-        "target_2": 63290.47806641,
+        "entry_ideal": 59551.05078125,
+        "stop_loss_technical": 61417.125,
+        "target_1": 56751.93945312,
+        "target_2": 53952.828125,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
