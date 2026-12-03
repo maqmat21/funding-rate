@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-02T16:28:40.092361+00:00",
+    "generated_at_utc": "2026-12-03T18:21:06.186136+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,48 +11,49 @@
     "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 104.818,
+        "price": 105.05,
         "trend": "alcista"
       },
       "US10Y": {
-        "price": 5.08,
+        "price": 5.089,
         "trend": "alcista"
       }
     }
   },
   "events_considered_titles": [
-    "U.S. markets close in 4h 32m",
+    "U.S. markets close in 2h 40m",
     "News from the Yahoo Finance Network",
-    "In 1957, A Little Known Money Manager Named Warren Buffett Taught A Night Class On Investing In Omaha. One Of The Students Was So Impressed With The Teacher She Decided To Invest Half Her Life Savings With Him. At 71, Carol Angle’s Family Fortune Was $300 Million",
-    "Warren Buffett changed the giving plan for his $160 billion fortune twice before he died. What will his three children get?",
-    "Warren Buffett Trusted His Wife’s Financial Future to Just 2 Investments. Retirees Should Pay Attention.",
-    "Warren Buffett dies at age 96",
-    "Warren Buffett, dead at 96, got rich by doing what most investors can’t: changing his mind",
-    "Warren Buffett turned $10,000 into $700 million — here's how he stacked up with other Wall Street legends"
+    "Warren Buffett’s Daughter Asked Him for a $41,000 Loan to Fix Her Kitchen. He Sent Her to the Bank, and Now She Helps Decide Where His $157 Billion Goes",
+    "In 1961, a Brooklyn Professor and His Wife Each Gave Warren Buffett $25,000 to Invest. They Never Sold and Left More Than $750 Million, Including a $135 Million Hospital Gift Meant to Last Forever. A Court Let the Hospital Tap It, and Buffett Said They Would ‘Feel Betrayed’",
+    "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
+    "Charlie Munger explained in 6 blunt words why he and Buffett never tried to be like Elon Musk. Here's the lesson",
+    "They Race to Become Floridians by Dec. 31 at 72, Buying a $600,000 House to Lock In a $150,000 Property Tax Break. The House Will Stay in the Family Even After Medicaid Pays for Their Nursing Home, Unless One Line in Their Will Orders a Sale",
+    "‘You’re selling our childhood’: I’m 71 and want to sell the family lake house for $700,000. It costs me $18,000 a year and my three kids won’t pay a dollar. Who’s right?"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 59551.05078125,
-        "perp_last_price": 59551.05078125,
-        "mark_price": 59551.05078125,
-        "index_price": 59551.05078125,
+        "spot_price": 51573.87109375,
+        "perp_last_price": 51573.87109375,
+        "mark_price": 51573.87109375,
+        "index_price": 51573.87109375,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
         "semaphore": "verde",
         "bias": "short",
-        "probability_pct": 90,
+        "probability_pct": 95,
         "technical_reasoning": [
           "Precio < EMA20",
+          "RSI Bear",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 59543.76953125,
-        "stop_loss_technical": 60649.4296875,
-        "target_1": 57885.27929688,
-        "target_2": 56226.7890625,
+        "entry_ideal": 51562.83984375,
+        "stop_loss_technical": 59563.828125,
+        "target_1": 39561.35742188,
+        "target_2": 27559.875,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
@@ -64,10 +65,10 @@
           "RSI Bear",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 59551.05078125,
+        "entry_ideal": 51573.87109375,
         "stop_loss_technical": 61417.125,
-        "target_1": 56751.93945312,
-        "target_2": 53952.828125,
+        "target_1": 36808.99023438,
+        "target_2": 22044.109375,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
