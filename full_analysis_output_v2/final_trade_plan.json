@@ -1,74 +1,74 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-04T09:45:40.090202+00:00",
+    "generated_at_utc": "2026-12-04T18:23:38.078988+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
     ]
   },
   "macro_context_auto": {
-    "macro_bias": "RISK_OFF",
-    "macro_score": 80,
+    "macro_bias": "RISK_ON",
+    "macro_score": 20,
     "assets": {
       "DXY": {
-        "price": 105.235,
-        "trend": "alcista"
+        "price": 104.915,
+        "trend": "bajista"
       },
       "US10Y": {
-        "price": 5.076,
-        "trend": "alcista"
+        "price": 5.01,
+        "trend": "bajista"
       }
     }
   },
   "events_considered_titles": [
-    "U.S. markets open in 4h 45m",
+    "U.S. markets close in 2h 37m",
     "News from the Yahoo Finance Network",
     "In 1939, Warren Buffett’s Grandfather Gave His Son $1,000 in an Envelope and Told Him Not to Invest It. In 1970, Buffett Found His Aunt’s Letter and Her $1,000 in a Safe-Deposit Box, and Berkshire Held $377 Billion in Cash at Its Last Count Before He Died",
-    "How Many Americans Have $1.5 Million or More in Retirement Savings?",
-    "Bill Gates warns Congress AI will soon beat people at most tasks and erase many jobs for good",
-    "They Race to Become Floridians by Dec. 31 at 72, Buying a $600,000 House to Lock In a $150,000 Property Tax Break. The House Will Stay in the Family Even After Medicaid Pays for Their Nursing Home, Unless One Line in Their Will Orders a Sale",
+    "‘I was going to tell you when it doubled’: I’m 63 and just found out my husband put $250,000 of our retirement into Bitcoin. It’s worth $106,000 and he won’t sell. Who’s right?",
+    "He Left His Daughter The Kellogg Stock He Had First Bought In The 1920’s. Her Accountant Said, “It Just Kept Splitting, Resplitting and Doubling.” By 1996, Agnes Plumb Had 1.3 Million Kellogg Shares Worth About $96 Million",
+    "Former Trump advisor issues chilling bankruptcy alert to major US cities: Dangerous ‘parasite’ is making billions vanish",
     "She’ll Inherit Her Father’s $350,000 IRA and Ask for a Check So She Can Deposit It in Her Own IRA. Only a Spouse Can Do That. The IRS Will Treat the Check as a Full Withdrawal, Tax All $350,000 in One Year, and It Can’t Be Put Back",
-    "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG"
+    "‘You’re Living Like a 12-Year-Old’: Ramsey to 24-Year-Old Postal Worker Who Bought a $250K Duplex With Her College Fund"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 50705.9296875,
-        "perp_last_price": 50705.9296875,
-        "mark_price": 50705.9296875,
-        "index_price": 50705.9296875,
+        "spot_price": 49636.05859375,
+        "perp_last_price": 49636.05859375,
+        "mark_price": 49636.05859375,
+        "index_price": 49636.05859375,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 95,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
           "Precio < EMA20",
           "RSI Bear",
-          "Macro RISK_OFF (Presión)"
+          "Macro RISK_ON (Apoyo)"
         ],
-        "entry_ideal": 50689.94921875,
-        "stop_loss_technical": 54998.71875,
-        "target_1": 44226.79492188,
-        "target_2": 37763.640625,
+        "entry_ideal": 49636.05859375,
+        "stop_loss_technical": 48891.51771484,
+        "target_1": 50752.86991211,
+        "target_2": 51869.68123047,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 95,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
           "Precio < EMA20",
           "RSI Bear",
-          "Macro RISK_OFF (Presión)"
+          "Macro RISK_ON (Apoyo)"
         ],
-        "entry_ideal": 50705.9296875,
-        "stop_loss_technical": 61417.125,
-        "target_1": 34639.13671875,
-        "target_2": 18572.34375,
+        "entry_ideal": 49636.05859375,
+        "stop_loss_technical": 48891.51771484,
+        "target_1": 50752.86991211,
+        "target_2": 51869.68123047,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
@@ -83,31 +83,31 @@
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 74,
+        "semaphore": "amarillo",
+        "bias": "long",
+        "probability_pct": 66,
         "technical_reasoning": [
-          "Macro RISK_OFF (Presión)",
+          "Macro RISK_ON (Apoyo)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
-        "stop_loss_technical": 0.11368,
-        "target_1": 0.10948,
-        "target_2": 0.10696,
+        "stop_loss_technical": 0.11032,
+        "target_1": 0.11452,
+        "target_2": 0.11704,
         "note": "Operativa adaptativa basada en contexto macro"
       },
       "final_macro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 74,
+        "semaphore": "amarillo",
+        "bias": "long",
+        "probability_pct": 66,
         "technical_reasoning": [
-          "Macro RISK_OFF (Presión)",
+          "Macro RISK_ON (Apoyo)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
-        "stop_loss_technical": 0.11368,
-        "target_1": 0.10948,
-        "target_2": 0.10696,
+        "stop_loss_technical": 0.11032,
+        "target_1": 0.11452,
+        "target_2": 0.11704,
         "note": "Operativa adaptativa basada en contexto macro"
       }
     }
