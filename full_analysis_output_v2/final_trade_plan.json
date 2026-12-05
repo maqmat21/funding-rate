@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-05T01:06:53.610322+00:00",
+    "generated_at_utc": "2026-12-05T08:57:28.907337+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -22,38 +22,38 @@
   },
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
-    "In 1939, Warren Buffett’s Grandfather Gave His Son $1,000 in an Envelope and Told Him Not to Invest It. In 1970, Buffett Found His Aunt’s Letter and Her $1,000 in a Safe-Deposit Box, and Berkshire Held $377 Billion in Cash at Its Last Count Before He Died",
+    "Warren Buffett Said ‘I Was Wrong’ About IBM and Sold Every Share. A 72-Year-Old Who Kept Her 1,000 Shares Just Watched Them Jump 9% in a Day, and She Has Collected $85,000 in Dividends",
     "‘I was going to tell you when it doubled’: I’m 63 and just found out my husband put $250,000 of our retirement into Bitcoin. It’s worth $106,000 and he won’t sell. Who’s right?",
     "Harvard Business School rejected Warren Buffett in 10 minutes. He called it the luckiest break of his life",
     "He Left His Daughter The Kellogg Stock He Had First Bought In The 1920’s. Her Accountant Said, “It Just Kept Splitting, Resplitting and Doubling.” By 1996, Agnes Plumb Had 1.3 Million Kellogg Shares Worth About $96 Million",
     "‘You’re Living Like a 12-Year-Old’: Ramsey to 24-Year-Old Postal Worker Who Bought a $250K Duplex With Her College Fund",
-    "Bitcoin plunges below $43,000 as quantum computing fears mount",
-    "Ilhan Omar says Warren Buffett is no 'American icon' — even though he's giving away 99% of his fortune. Do you agree?"
+    "Ilhan Omar says Warren Buffett is no 'American icon' — even though he's giving away 99% of his fortune. Do you agree?",
+    "A Former Boeing Engineer Moved $229,857 From His E*Trade IRA Into His Own Brokerage and Bank Accounts. Five Years Later, the Tax Court Upheld a $96,350 IRS Bill"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 43860.5390625,
-        "perp_last_price": 43860.5390625,
-        "mark_price": 43860.5390625,
-        "index_price": 43860.5390625,
+        "spot_price": 45112.8515625,
+        "perp_last_price": 45112.8515625,
+        "mark_price": 45112.8515625,
+        "index_price": 45112.8515625,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "long",
+        "probability_pct": 90,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear",
+          "Precio > EMA20",
+          "RSI Bull",
           "Macro RISK_ON (Apoyo)"
         ],
-        "entry_ideal": 43860.5390625,
-        "stop_loss_technical": 43202.63097656,
-        "target_1": 44847.40119141,
-        "target_2": 45834.26332031,
+        "entry_ideal": 45103.05859375,
+        "stop_loss_technical": 41825.16015625,
+        "target_1": 50019.90625,
+        "target_2": 54936.75390625,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
@@ -65,10 +65,10 @@
           "RSI Bear",
           "Macro RISK_ON (Apoyo)"
         ],
-        "entry_ideal": 43860.5390625,
-        "stop_loss_technical": 43202.63097656,
-        "target_1": 44847.40119141,
-        "target_2": 45834.26332031,
+        "entry_ideal": 45112.8515625,
+        "stop_loss_technical": 44436.15878906,
+        "target_1": 46127.89072266,
+        "target_2": 47142.92988281,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
