@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-05T17:39:43.489206+00:00",
+    "generated_at_utc": "2026-12-05T23:27:23.428504+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -23,37 +23,37 @@
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
     "Warren Buffett Said ‘I Was Wrong’ About IBM and Sold Every Share. A 72-Year-Old Who Kept Her 1,000 Shares Just Watched Them Jump 9% in a Day, and She Has Collected $85,000 in Dividends",
+    "Elon Musk Told Tesla Shareholders ‘Money Is So Necessary Today’ but Said 10 Years From Now, Currency in the Conventional Sense ‘Most Likely Will Not’ Be Relevant",
+    "'Big Short' Michael Burry echoes Warren Buffett amid Bitcoin crash",
     "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-    "Get your cash out of US banks now and change passwords quickly, warns Yang: ‘Rolling outages’ are coming",
-    "‘I was going to tell you when it doubled’: I’m 63 and just found out my husband put $250,000 of our retirement into Bitcoin. It’s worth $106,000 and he won’t sell. Who’s right?",
     "Why the ultrawealthy borrow money they don’t need: inside ‘buy, borrow, die,’ the tax strategy that outlasted California’s billionaire tax fight",
-    "Billionaire David Tepper’s Appaloosa Has Nearly 42% of Its $7.6 Billion Stock Portfolio in Just 3 Stocks",
-    "Buffett Said “Buy Into A Business That’s Doing So Well An Idiot Could Run It, Because Sooner Or Later, One Will.” Here’s What It Means For A 62-Year-Old Trying To Decide What To Do With 1,000 Nvidia Shares"
+    "‘I was going to tell you when it doubled’: I’m 63 and just found out my husband put $250,000 of our retirement into Bitcoin. It’s worth $106,000 and he won’t sell. Who’s right?",
+    "Harvard Business School rejected Warren Buffett in 10 minutes. He called it the luckiest break of his life"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 44485.51171875,
-        "perp_last_price": 44485.51171875,
-        "mark_price": 44485.51171875,
-        "index_price": 44485.51171875,
+        "spot_price": 42593.51953125,
+        "perp_last_price": 42593.51953125,
+        "mark_price": 42593.51953125,
+        "index_price": 42593.51953125,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
-        "bias": "long",
-        "probability_pct": 90,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Precio > EMA20",
-          "RSI Bull",
+          "Precio < EMA20",
+          "RSI Bear",
           "Macro RISK_ON (Apoyo)"
         ],
-        "entry_ideal": 44485.51171875,
-        "stop_loss_technical": 40876.140625,
-        "target_1": 49899.56835938,
-        "target_2": 55313.625,
+        "entry_ideal": 42593.51953125,
+        "stop_loss_technical": 41954.61673828,
+        "target_1": 43551.8737207,
+        "target_2": 44510.22791016,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
@@ -62,12 +62,13 @@
         "probability_pct": 45,
         "technical_reasoning": [
           "Precio < EMA20",
+          "RSI Bear",
           "Macro RISK_ON (Apoyo)"
         ],
-        "entry_ideal": 44485.51171875,
-        "stop_loss_technical": 43818.22904297,
-        "target_1": 45486.43573242,
-        "target_2": 46487.35974609,
+        "entry_ideal": 42593.51953125,
+        "stop_loss_technical": 41954.61673828,
+        "target_1": 43551.8737207,
+        "target_2": 44510.22791016,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
