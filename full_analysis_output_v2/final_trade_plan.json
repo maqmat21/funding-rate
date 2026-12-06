@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-05T23:27:23.428504+00:00",
+    "generated_at_utc": "2026-12-06T04:07:31.978438+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -23,21 +23,21 @@
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
     "Warren Buffett Said ‘I Was Wrong’ About IBM and Sold Every Share. A 72-Year-Old Who Kept Her 1,000 Shares Just Watched Them Jump 9% in a Day, and She Has Collected $85,000 in Dividends",
-    "Elon Musk Told Tesla Shareholders ‘Money Is So Necessary Today’ but Said 10 Years From Now, Currency in the Conventional Sense ‘Most Likely Will Not’ Be Relevant",
-    "'Big Short' Michael Burry echoes Warren Buffett amid Bitcoin crash",
+    "‘It Would Be Precisely the Wrong Person Today,’ Jensen Huang Just Sent Nvidia Shareholders a Message About Who Runs the Company After Him. The Stock Lost More Than $1 Trillion While He Was Gone",
     "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
     "Why the ultrawealthy borrow money they don’t need: inside ‘buy, borrow, die,’ the tax strategy that outlasted California’s billionaire tax fight",
-    "‘I was going to tell you when it doubled’: I’m 63 and just found out my husband put $250,000 of our retirement into Bitcoin. It’s worth $106,000 and he won’t sell. Who’s right?",
-    "Harvard Business School rejected Warren Buffett in 10 minutes. He called it the luckiest break of his life"
+    "Mark Cuban Sold Most of His Crypto and Says Bitcoin Has Lost Its Way. But He Still Holds Millions",
+    "'Big Short' Michael Burry echoes Warren Buffett amid Bitcoin crash",
+    "‘I was going to tell you when it doubled’: I’m 63 and just found out my husband put $250,000 of our retirement into Bitcoin. It’s worth $106,000 and he won’t sell. Who’s right?"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 42593.51953125,
-        "perp_last_price": 42593.51953125,
-        "mark_price": 42593.51953125,
-        "index_price": 42593.51953125,
+        "spot_price": 44163.76171875,
+        "perp_last_price": 44163.76171875,
+        "mark_price": 44163.76171875,
+        "index_price": 44163.76171875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
@@ -47,28 +47,26 @@
         "probability_pct": 45,
         "technical_reasoning": [
           "Precio < EMA20",
-          "RSI Bear",
           "Macro RISK_ON (Apoyo)"
         ],
-        "entry_ideal": 42593.51953125,
-        "stop_loss_technical": 41954.61673828,
-        "target_1": 43551.8737207,
-        "target_2": 44510.22791016,
+        "entry_ideal": 44140.58984375,
+        "stop_loss_technical": 43478.48099609,
+        "target_1": 45133.75311523,
+        "target_2": 46126.91638672,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "long",
+        "probability_pct": 82,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear",
+          "Precio > EMA20",
           "Macro RISK_ON (Apoyo)"
         ],
-        "entry_ideal": 42593.51953125,
-        "stop_loss_technical": 41954.61673828,
-        "target_1": 43551.8737207,
-        "target_2": 44510.22791016,
+        "entry_ideal": 44163.76171875,
+        "stop_loss_technical": 40840.6484375,
+        "target_1": 49148.43164062,
+        "target_2": 54133.1015625,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
