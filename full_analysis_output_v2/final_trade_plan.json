@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-06T04:07:31.978438+00:00",
+    "generated_at_utc": "2026-12-06T13:17:01.179146+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -23,39 +23,25 @@
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
     "Warren Buffett Said ‘I Was Wrong’ About IBM and Sold Every Share. A 72-Year-Old Who Kept Her 1,000 Shares Just Watched Them Jump 9% in a Day, and She Has Collected $85,000 in Dividends",
+    "Kevin O’Leary Says He ‘Got Slaughtered’ Before He Capped Every Stock at 5%. A 66-Year-Old With $1 Million in an S&P 500 Index Fund Is Over That Line 3 Times",
+    "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great Recession, and History Says It's Obvious What Comes Next for Stocks",
     "‘It Would Be Precisely the Wrong Person Today,’ Jensen Huang Just Sent Nvidia Shareholders a Message About Who Runs the Company After Him. The Stock Lost More Than $1 Trillion While He Was Gone",
+    "Elon Musk Agrees Bitcoin is ‘Extremely Safe’ From Quantum and AI Encryption Risk",
     "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-    "Why the ultrawealthy borrow money they don’t need: inside ‘buy, borrow, die,’ the tax strategy that outlasted California’s billionaire tax fight",
-    "Mark Cuban Sold Most of His Crypto and Says Bitcoin Has Lost Its Way. But He Still Holds Millions",
-    "'Big Short' Michael Burry echoes Warren Buffett amid Bitcoin crash",
-    "‘I was going to tell you when it doubled’: I’m 63 and just found out my husband put $250,000 of our retirement into Bitcoin. It’s worth $106,000 and he won’t sell. Who’s right?"
+    "Why the ultrawealthy borrow money they don’t need: inside ‘buy, borrow, die,’ the tax strategy that outlasted California’s billionaire tax fight"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 44163.76171875,
-        "perp_last_price": 44163.76171875,
-        "mark_price": 44163.76171875,
-        "index_price": 44163.76171875,
+        "spot_price": 46547.26953125,
+        "perp_last_price": 46547.26953125,
+        "mark_price": 46547.26953125,
+        "index_price": 46547.26953125,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
-        "technical_reasoning": [
-          "Precio < EMA20",
-          "Macro RISK_ON (Apoyo)"
-        ],
-        "entry_ideal": 44140.58984375,
-        "stop_loss_technical": 43478.48099609,
-        "target_1": 45133.75311523,
-        "target_2": 46126.91638672,
-        "note": "Operativa adaptativa basada en indicadores"
-      },
-      "final_macro": {
         "semaphore": "verde",
         "bias": "long",
         "probability_pct": 82,
@@ -63,10 +49,25 @@
           "Precio > EMA20",
           "Macro RISK_ON (Apoyo)"
         ],
-        "entry_ideal": 44163.76171875,
-        "stop_loss_technical": 40840.6484375,
-        "target_1": 49148.43164062,
-        "target_2": 54133.1015625,
+        "entry_ideal": 46547.26953125,
+        "stop_loss_technical": 42499.69921875,
+        "target_1": 52618.625,
+        "target_2": 58689.98046875,
+        "note": "Operativa adaptativa basada en indicadores"
+      },
+      "final_macro": {
+        "semaphore": "verde",
+        "bias": "long",
+        "probability_pct": 90,
+        "technical_reasoning": [
+          "Precio > EMA20",
+          "RSI Bull",
+          "Macro RISK_ON (Apoyo)"
+        ],
+        "entry_ideal": 46547.26953125,
+        "stop_loss_technical": 40863.9296875,
+        "target_1": 55072.27929688,
+        "target_2": 63597.2890625,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
