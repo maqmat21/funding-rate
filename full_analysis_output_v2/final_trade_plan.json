@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-06T21:19:34.438833+00:00",
+    "generated_at_utc": "2026-12-07T02:39:15.333394+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
     ]
   },
   "macro_context_auto": {
-    "macro_bias": "RISK_ON",
-    "macro_score": 20,
+    "macro_bias": "NEUTRAL",
+    "macro_score": 50,
     "assets": {
       "DXY": {
-        "price": 104.945,
-        "trend": "bajista"
+        "price": 105.037,
+        "trend": "alcista"
       },
       "US10Y": {
         "price": 5.022,
@@ -22,52 +22,51 @@
   },
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
+    "In 1957, An Omaha Doctor and His Wife Trusted Warren Buffett With $100,000 Because He Reminded the Doctor of A Man Named Charlie Munger. Buffett Had Never Met Munger, So the Davis Family Arranged a Dinner",
     "She Worked as a Secretary at Abbott Laboratories for 43 Years, Lived in a One-Bedroom Cottage and Bought Her Clothes at Rummage Sales. In 1935 She Spent $180 on Three Shares of Company Stock and Never Sold. When She Died at 100, She Left $7 Million",
-    "Warren Buffett Said ‘I Was Wrong’ About IBM and Sold Every Share. A 72-Year-Old Who Kept Her 1,000 Shares Just Watched Them Jump 9% in a Day, and She Has Collected $85,000 in Dividends",
     "Millionaires in America: How common is it to have a 7-figure net worth?",
-    "‘Full retirement age’ is out: Social Security’s new terms, explained",
+    "Warren Buffett Said ‘I Was Wrong’ About IBM and Sold Every Share. A 72-Year-Old Who Kept Her 1,000 Shares Just Watched Them Jump 9% in a Day, and She Has Collected $85,000 in Dividends",
     "Kevin O’Leary Says He ‘Got Slaughtered’ Before He Capped Every Stock at 5%. A 66-Year-Old With $1 Million in an S&P 500 Index Fund Is Over That Line 3 Times",
-    "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-    "Why the ultrawealthy borrow money they don’t need: inside ‘buy, borrow, die,’ the tax strategy that outlasted California’s billionaire tax fight"
+    "‘Full retirement age’ is out: Social Security’s new terms, explained",
+    "KFC rival abruptly closing all locations"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 46603.5390625,
-        "perp_last_price": 46603.5390625,
-        "mark_price": 46603.5390625,
-        "index_price": 46603.5390625,
+        "spot_price": 47021.0,
+        "perp_last_price": 47021.0,
+        "mark_price": 47021.0,
+        "index_price": 47021.0,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
         "semaphore": "verde",
         "bias": "long",
-        "probability_pct": 82,
+        "probability_pct": 74,
         "technical_reasoning": [
           "Precio > EMA20",
-          "Macro RISK_ON (Apoyo)"
+          "RSI Bull"
         ],
-        "entry_ideal": 46620.66015625,
+        "entry_ideal": 47030.4609375,
         "stop_loss_technical": 43370.94140625,
-        "target_1": 51495.23828125,
-        "target_2": 56369.81640625,
+        "target_1": 52519.74023438,
+        "target_2": 58009.01953125,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
         "semaphore": "verde",
         "bias": "long",
-        "probability_pct": 90,
+        "probability_pct": 74,
         "technical_reasoning": [
           "Precio > EMA20",
-          "RSI Bull",
-          "Macro RISK_ON (Apoyo)"
+          "RSI Bull"
         ],
-        "entry_ideal": 46603.5390625,
+        "entry_ideal": 47021.0,
         "stop_loss_technical": 40863.9296875,
-        "target_1": 55212.953125,
-        "target_2": 63822.3671875,
+        "target_1": 56256.60546875,
+        "target_2": 65492.2109375,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
@@ -82,11 +81,10 @@
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "amarillo",
-        "bias": "long",
-        "probability_pct": 66,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Macro RISK_ON (Apoyo)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
@@ -96,11 +94,10 @@
         "note": "Operativa adaptativa basada en contexto macro"
       },
       "final_macro": {
-        "semaphore": "amarillo",
-        "bias": "long",
-        "probability_pct": 66,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Macro RISK_ON (Apoyo)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
