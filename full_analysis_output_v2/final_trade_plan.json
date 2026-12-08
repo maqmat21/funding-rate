@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-08T01:49:47.737257+00:00",
+    "generated_at_utc": "2026-12-08T12:24:26.278918+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
     ]
   },
   "macro_context_auto": {
-    "macro_bias": "RISK_ON",
-    "macro_score": 20,
+    "macro_bias": "NEUTRAL",
+    "macro_score": 50,
     "assets": {
       "DXY": {
-        "price": 104.619,
-        "trend": "bajista"
+        "price": 104.904,
+        "trend": "alcista"
       },
       "US10Y": {
         "price": 5.004,
@@ -21,53 +21,51 @@
     }
   },
   "events_considered_titles": [
+    "U.S. markets open in 2h 7m",
     "News from the Yahoo Finance Network",
     "Berkshire Hathaway Sold Its Costco Stake in 2020. Charlie Munger Kept His Own Shares and Said, ‘I’m Never Going to Sell a Share.’ Costco Just Paid Holders a $30 Special Dividend, Twice the Size of the Last One",
-    "He Marries Again at 82 With a Prenup Shielding His $2 Million. After 9 Months of Marriage, His Bride Is in Line for His Full $3,400 Check as His Widow",
     "How Many Americans Have a Net Worth of $5 Million or More?",
+    "He Marries Again at 82 With a Prenup Shielding His $2 Million. After 9 Months of Marriage, His Bride Is in Line for His Full $3,400 Check as His Widow",
     "In 1957, An Omaha Doctor and His Wife Trusted Warren Buffett With $100,000 Because He Reminded the Doctor of A Man Named Charlie Munger. Buffett Had Never Met Munger, So the Davis Family Arranged a Dinner",
-    "They Retired to Washington Because It Has No Income Tax. Washington Takes 10% to 20% of Everything Above $3 Million When They Die, and a Paid-Off Seattle-Area House Plus Two IRAs Gets a Couple There",
-    "She Worked as a Secretary at Abbott Laboratories for 43 Years, Lived in a One-Bedroom Cottage and Bought Her Clothes at Rummage Sales. In 1935 She Spent $180 on Three Shares of Company Stock and Never Sold. When She Died at 100, She Left $7 Million",
-    "How Much Income Retirees Need for Middle-Class Status in 2026, According to Census Data"
+    "‘At $50,000, Miners Would Go Bankrupt and Be Forced to Sell Their BTC Reserves,’ Michael Burry Warned in February. Bitcoin Is Now Below That Price. Here’s What the Fall Has Cost a 62-Year-Old With $80,000 in a Bitcoin ETF",
+    "‘I Think Jensen Needs to Resign,’ Suze Orman Says, and She Just Bet Her Nvidia Shares Are Worth More Than the CEO Running the Company. Here’s What Selling Would Cost a 68-Year-Old With $250,000 in the Stock"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 46793.6796875,
-        "perp_last_price": 46793.6796875,
-        "mark_price": 46793.6796875,
-        "index_price": 46793.6796875,
+        "spot_price": 47872.01171875,
+        "perp_last_price": 47872.01171875,
+        "mark_price": 47872.01171875,
+        "index_price": 47872.01171875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "amarillo",
+        "bias": "short",
+        "probability_pct": 66,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear",
-          "Macro RISK_ON (Apoyo)"
+          "Precio < EMA20"
         ],
-        "entry_ideal": 46773.69140625,
-        "stop_loss_technical": 46072.08603516,
-        "target_1": 47826.09946289,
-        "target_2": 48878.50751953,
+        "entry_ideal": 47870.08984375,
+        "stop_loss_technical": 48243.87890625,
+        "target_1": 47309.40625,
+        "target_2": 46748.72265625,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "long",
+        "probability_pct": 74,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "Macro RISK_ON (Apoyo)"
+          "Precio > EMA20",
+          "RSI Bull"
         ],
-        "entry_ideal": 46793.6796875,
-        "stop_loss_technical": 46091.77449219,
-        "target_1": 47846.53748047,
-        "target_2": 48899.39527344,
+        "entry_ideal": 47872.01171875,
+        "stop_loss_technical": 40863.9296875,
+        "target_1": 58384.13476562,
+        "target_2": 68896.2578125,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
@@ -82,11 +80,10 @@
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "amarillo",
-        "bias": "long",
-        "probability_pct": 66,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Macro RISK_ON (Apoyo)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
@@ -96,11 +93,10 @@
         "note": "Operativa adaptativa basada en contexto macro"
       },
       "final_macro": {
-        "semaphore": "amarillo",
-        "bias": "long",
-        "probability_pct": 66,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Macro RISK_ON (Apoyo)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
