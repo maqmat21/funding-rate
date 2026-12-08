@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-07T12:03:16.011673+00:00",
+    "generated_at_utc": "2026-12-08T01:49:47.737257+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,33 +11,33 @@
     "macro_score": 20,
     "assets": {
       "DXY": {
-        "price": 104.601,
+        "price": 104.619,
         "trend": "bajista"
       },
       "US10Y": {
-        "price": 5.022,
+        "price": 5.004,
         "trend": "bajista"
       }
     }
   },
   "events_considered_titles": [
-    "U.S. markets open in 2h 28m",
     "News from the Yahoo Finance Network",
+    "Berkshire Hathaway Sold Its Costco Stake in 2020. Charlie Munger Kept His Own Shares and Said, ‘I’m Never Going to Sell a Share.’ Costco Just Paid Holders a $30 Special Dividend, Twice the Size of the Last One",
+    "He Marries Again at 82 With a Prenup Shielding His $2 Million. After 9 Months of Marriage, His Bride Is in Line for His Full $3,400 Check as His Widow",
+    "How Many Americans Have a Net Worth of $5 Million or More?",
     "In 1957, An Omaha Doctor and His Wife Trusted Warren Buffett With $100,000 Because He Reminded the Doctor of A Man Named Charlie Munger. Buffett Had Never Met Munger, So the Davis Family Arranged a Dinner",
-    "She Worked as a Secretary at Abbott Laboratories for 43 Years, Lived in a One-Bedroom Cottage and Bought Her Clothes at Rummage Sales. In 1935 She Spent $180 on Three Shares of Company Stock and Never Sold. When She Died at 100, She Left $7 Million",
-    "‘It’s Going to Be Too Late,’ Morgan Stanley’s Mike Wilson Just Warned Investors Waiting on the Fed. Here’s What Waiting Would Have Cost a 64-Year-Old With $800,000 After the 2022 Low",
     "They Retired to Washington Because It Has No Income Tax. Washington Takes 10% to 20% of Everything Above $3 Million When They Die, and a Paid-Off Seattle-Area House Plus Two IRAs Gets a Couple There",
-    "Millionaires in America: How common is it to have a 7-figure net worth?",
-    "Robert Kiyosaki surprisingly dumps all his crypto: 'I'm 100% out of crypto' as bitcoin crash deepens"
+    "She Worked as a Secretary at Abbott Laboratories for 43 Years, Lived in a One-Bedroom Cottage and Bought Her Clothes at Rummage Sales. In 1935 She Spent $180 on Three Shares of Company Stock and Never Sold. When She Died at 100, She Left $7 Million",
+    "How Much Income Retirees Need for Middle-Class Status in 2026, According to Census Data"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 47357.51953125,
-        "perp_last_price": 47357.51953125,
-        "mark_price": 47357.51953125,
-        "index_price": 47357.51953125,
+        "spot_price": 46793.6796875,
+        "perp_last_price": 46793.6796875,
+        "mark_price": 46793.6796875,
+        "index_price": 46793.6796875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
@@ -50,25 +50,24 @@
           "RSI Bear",
           "Macro RISK_ON (Apoyo)"
         ],
-        "entry_ideal": 47349.2109375,
-        "stop_loss_technical": 46638.97277344,
-        "target_1": 48414.56818359,
-        "target_2": 49479.92542969,
+        "entry_ideal": 46773.69140625,
+        "stop_loss_technical": 46072.08603516,
+        "target_1": 47826.09946289,
+        "target_2": 48878.50751953,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "verde",
-        "bias": "long",
-        "probability_pct": 90,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Precio > EMA20",
-          "RSI Bull",
+          "Precio < EMA20",
           "Macro RISK_ON (Apoyo)"
         ],
-        "entry_ideal": 47357.51953125,
-        "stop_loss_technical": 40863.9296875,
-        "target_1": 57097.90429688,
-        "target_2": 66838.2890625,
+        "entry_ideal": 46793.6796875,
+        "stop_loss_technical": 46091.77449219,
+        "target_1": 47846.53748047,
+        "target_2": 48899.39527344,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
