@@ -1,72 +1,74 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-09T07:54:39.764345+00:00",
+    "generated_at_utc": "2026-12-09T22:51:38.730867+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
     ]
   },
   "macro_context_auto": {
-    "macro_bias": "NEUTRAL",
-    "macro_score": 50,
+    "macro_bias": "RISK_ON",
+    "macro_score": 20,
     "assets": {
       "DXY": {
-        "price": 104.802,
-        "trend": "alcista"
+        "price": 104.576,
+        "trend": "bajista"
       },
       "US10Y": {
-        "price": 5.004,
+        "price": 4.937,
         "trend": "bajista"
       }
     }
   },
   "events_considered_titles": [
-    "U.S. markets open in 6h 37m",
     "News from the Yahoo Finance Network",
+    "She’ll Pay Her Grandson’s $62,000 Tuition Bill in 2027, and Everyone Tells Her the Gift Limit Is $20,000. A Check Written Straight to the College Doesn’t Count Toward It. No Form, No Tax, and She Can Still Hand Him $20,000 on Top",
     "Kevin Warsh’s Longtime Partner Stanley Druckenmiller Said Paul Volcker’s Rate Hikes Gave America ’20 Years of Prosperity.’ The Fed Is Set to Raise Rates Tomorrow. Here’s What Volcker’s Hikes Did to a 66-Year-Old With $500,000 in Stocks",
-    "Jamie Dimon Bet Half His Money on One Bank Stock in 2000 After He Was Fired at 42. The $57 Million Stake Is Now Worth More Than $800 Million, and at 67 He Began to Sell",
+    "Elon Musk warns of US ‘societal collapse’ after saying America will ‘1,000% go bankrupt’ — here’s his only solution left",
+    "A 78-Year-Old Ohio Widow Gives Each of Her 5 Grandchildren $19,000 for Christmas, the IRS Limit for a Tax-Free Gift. If She Needs Medicaid to Pay for a Nursing Home Within 5 Years, the State Counts All $95,000 and Won’t Pay for 11 Months",
     "In 1929, Groucho Marx Had $240,000 in the Stock Market, Every Dollar He Had Saved. A Friend Phoned on the Morning of the Crash and Said, ‘The Jig Is Up’",
-    "‘At $50,000, Miners Would Go Bankrupt and Be Forced to Sell Their BTC Reserves,’ Michael Burry Warned in February. Bitcoin Is Now Below That Price. Here’s What the Fall Has Cost a 62-Year-Old With $80,000 in a Bitcoin ETF",
-    "How Many Americans Have a Net Worth of $5 Million or More?",
-    "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027"
+    "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+    "Millionaire couples can collect more than $100,000 a year in Social Security. A Brookings fellow says it’s time to rethink who gets what"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 48258.8203125,
-        "perp_last_price": 48258.8203125,
-        "mark_price": 48258.8203125,
-        "index_price": 48258.8203125,
+        "spot_price": 50324.44140625,
+        "perp_last_price": 50324.44140625,
+        "mark_price": 50324.44140625,
+        "index_price": 50324.44140625,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
         "semaphore": "verde",
         "bias": "long",
-        "probability_pct": 74,
+        "probability_pct": 90,
         "technical_reasoning": [
           "Precio > EMA20",
-          "RSI Bull"
+          "RSI Bull",
+          "Macro RISK_ON (Apoyo)"
         ],
-        "entry_ideal": 48258.8203125,
-        "stop_loss_technical": 46165.1796875,
-        "target_1": 51399.28125,
-        "target_2": 54539.7421875,
+        "entry_ideal": 50324.44140625,
+        "stop_loss_technical": 46803.26171875,
+        "target_1": 55606.2109375,
+        "target_2": 60887.98046875,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
         "semaphore": "verde",
         "bias": "long",
-        "probability_pct": 74,
+        "probability_pct": 90,
         "technical_reasoning": [
           "Precio > EMA20",
-          "RSI Bull"
+          "RSI Bull",
+          "Macro RISK_ON (Apoyo)"
         ],
-        "entry_ideal": 48258.8203125,
+        "entry_ideal": 50324.44140625,
         "stop_loss_technical": 40863.9296875,
-        "target_1": 59351.15625,
-        "target_2": 70443.4921875,
+        "target_1": 64515.20898438,
+        "target_2": 78705.9765625,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
@@ -81,10 +83,11 @@
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "amarillo",
+        "bias": "long",
+        "probability_pct": 66,
         "technical_reasoning": [
+          "Macro RISK_ON (Apoyo)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
@@ -94,10 +97,11 @@
         "note": "Operativa adaptativa basada en contexto macro"
       },
       "final_macro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "amarillo",
+        "bias": "long",
+        "probability_pct": 66,
         "technical_reasoning": [
+          "Macro RISK_ON (Apoyo)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
