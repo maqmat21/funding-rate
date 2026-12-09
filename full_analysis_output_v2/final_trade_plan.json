@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-08T23:39:29.398421+00:00",
+    "generated_at_utc": "2026-12-09T07:54:39.764345+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,7 +11,7 @@
     "macro_score": 50,
     "assets": {
       "DXY": {
-        "price": 104.753,
+        "price": 104.802,
         "trend": "alcista"
       },
       "US10Y": {
@@ -21,50 +21,52 @@
     }
   },
   "events_considered_titles": [
+    "U.S. markets open in 6h 37m",
     "News from the Yahoo Finance Network",
-    "How Many Americans Have a Net Worth of $5 Million or More?",
-    "He Marries Again at 82 With a Prenup Shielding His $2 Million. After 9 Months of Marriage, His Bride Is in Line for His Full $3,400 Check as His Widow",
+    "Kevin Warsh’s Longtime Partner Stanley Druckenmiller Said Paul Volcker’s Rate Hikes Gave America ’20 Years of Prosperity.’ The Fed Is Set to Raise Rates Tomorrow. Here’s What Volcker’s Hikes Did to a 66-Year-Old With $500,000 in Stocks",
+    "Jamie Dimon Bet Half His Money on One Bank Stock in 2000 After He Was Fired at 42. The $57 Million Stake Is Now Worth More Than $800 Million, and at 67 He Began to Sell",
+    "In 1929, Groucho Marx Had $240,000 in the Stock Market, Every Dollar He Had Saved. A Friend Phoned on the Morning of the Crash and Said, ‘The Jig Is Up’",
     "‘At $50,000, Miners Would Go Bankrupt and Be Forced to Sell Their BTC Reserves,’ Michael Burry Warned in February. Bitcoin Is Now Below That Price. Here’s What the Fall Has Cost a 62-Year-Old With $80,000 in a Bitcoin ETF",
-    "IRS Pays Record Award to Whistleblowers in $1 Billion Tax Scam",
-    "IBM's CEO has a blunt warning about your passwords and wallets",
-    "Berkshire Hathaway Sold Its Costco Stake in 2020. Charlie Munger Kept His Own Shares and Said, ‘I’m Never Going to Sell a Share.’ Costco Just Paid Holders a $30 Special Dividend, Twice the Size of the Last One",
-    "‘Silver is stacked in the closet': Dave Ramsey nixes a plan to hide Mom's $300K from Medicaid. Is your strategy exposed?"
+    "How Many Americans Have a Net Worth of $5 Million or More?",
+    "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 47416.83984375,
-        "perp_last_price": 47416.83984375,
-        "mark_price": 47416.83984375,
-        "index_price": 47416.83984375,
+        "spot_price": 48258.8203125,
+        "perp_last_price": 48258.8203125,
+        "mark_price": 48258.8203125,
+        "index_price": 48258.8203125,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "amarillo",
-        "bias": "short",
-        "probability_pct": 66,
+        "semaphore": "verde",
+        "bias": "long",
+        "probability_pct": 74,
         "technical_reasoning": [
-          "Precio < EMA20"
+          "Precio > EMA20",
+          "RSI Bull"
         ],
-        "entry_ideal": 47416.83984375,
-        "stop_loss_technical": 48128.98828125,
-        "target_1": 46348.6171875,
-        "target_2": 45280.39453125,
+        "entry_ideal": 48258.8203125,
+        "stop_loss_technical": 46165.1796875,
+        "target_1": 51399.28125,
+        "target_2": 54539.7421875,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "amarillo",
+        "semaphore": "verde",
         "bias": "long",
-        "probability_pct": 66,
+        "probability_pct": 74,
         "technical_reasoning": [
-          "Precio > EMA20"
+          "Precio > EMA20",
+          "RSI Bull"
         ],
-        "entry_ideal": 47416.83984375,
+        "entry_ideal": 48258.8203125,
         "stop_loss_technical": 40863.9296875,
-        "target_1": 57246.20507812,
-        "target_2": 67075.5703125,
+        "target_1": 59351.15625,
+        "target_2": 70443.4921875,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
