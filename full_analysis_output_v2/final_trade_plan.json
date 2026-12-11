@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-11T03:58:17.185885+00:00",
+    "generated_at_utc": "2026-12-11T20:24:25.939039+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,11 +11,11 @@
     "macro_score": 50,
     "assets": {
       "DXY": {
-        "price": 105.663,
+        "price": 105.502,
         "trend": "alcista"
       },
       "US10Y": {
-        "price": 4.929,
+        "price": 4.887,
         "trend": "bajista"
       }
     }
@@ -23,35 +23,36 @@
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
     "How Many Americans Have a Net Worth of $2 Million or More?",
-    "She Bought $5,000 of EE Savings Bonds in June 2008 and Put Them in a Drawer. On Their 20th Birthday in June 2028 the Treasury Will Double Them to $10,000 Overnight. Cashed a Month Early, They’ll Be Worth About a Third Less",
-    "‘There will be a reckoning’: Fed Reserve’s warning to 100% of Americans with savings account. Is your cash safe in 2027?",
-    "Verizon confirms billion-dollar takeover of rival",
-    "Warren Buffett’s Youngest Son Says ‘You Can’t Pull a U-Haul Behind a Hearse’ as He and His Siblings Hand Nearly All of Dad’s Fortune Back to Society",
-    "He Trades Through the Night After Markets Go to 23 Hours a Day and Clears $250,000 at 66. He Skips the Estimated Taxes, and the IRS Starts Taking 15% of Every Social Security Check",
-    "Robert Kiyosaki warns of ‘Greater Depression’ after selling 100% of his Bitcoin stake — says 1 asset will now ‘be king’"
+    "He’ll Open a 529 for His Granddaughter, and Everyone Warns Him a Grandparent’s Account Will Wreck Her Financial Aid. That Was True Until 2024. The FAFSA No Longer Asks About It, Though About 200 Private Colleges Still Do",
+    "She’ll Take Her $30,000 RMD in January and Give Her Church $10,000 From Her IRA in December. The IRS Counts the First Dollars Out Each Year as the RMD. The Gift Will Still Be Tax-Free, but It Can’t Undo a Dollar of the $30,000 She Already Took",
+    "He’ll Move $500,000 Out of CDs at 64 Because the Agent Will Say an Annuity Is “Just Like a CD.” Then He’ll Look for the Letters FDIC",
+    "Kevin O’Leary Says $500,000 at 5% Throws Off About $25,000 a Year and You Never Touch the Principal. An Insurer Will Pay a 65-Year-Old Man About $42,660 a Year for the Same $500,000, and Keep It",
+    "Sell the $900,000 House You Bought for $150,000 and the IRS Taxes $500,000 of the Gain. Leave It to the Kids and They Can Sell It the Month After the Funeral and Owe Nothing",
+    "Lisa Cook's lawyers say White House is laying groundwork to prosecute her"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 46604.30078125,
-        "perp_last_price": 46604.30078125,
-        "mark_price": 46604.30078125,
-        "index_price": 46604.30078125,
+        "spot_price": 46498.62890625,
+        "perp_last_price": 46498.62890625,
+        "mark_price": 46498.62890625,
+        "index_price": 46498.62890625,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "amarillo",
+        "semaphore": "verde",
         "bias": "short",
-        "probability_pct": 66,
+        "probability_pct": 74,
         "technical_reasoning": [
-          "Precio < EMA20"
+          "Precio < EMA20",
+          "RSI Bear"
         ],
-        "entry_ideal": 46607.80078125,
-        "stop_loss_technical": 48740.171875,
-        "target_1": 43409.24414062,
-        "target_2": 40210.6875,
+        "entry_ideal": 46489.55078125,
+        "stop_loss_technical": 47401.98046875,
+        "target_1": 45120.90625,
+        "target_2": 43752.26171875,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
@@ -62,10 +63,10 @@
           "Precio < EMA20",
           "RSI Bear"
         ],
-        "entry_ideal": 46604.30078125,
+        "entry_ideal": 46498.62890625,
         "stop_loss_technical": 51023.44921875,
-        "target_1": 39975.578125,
-        "target_2": 33346.85546875,
+        "target_1": 39711.3984375,
+        "target_2": 32924.16796875,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
