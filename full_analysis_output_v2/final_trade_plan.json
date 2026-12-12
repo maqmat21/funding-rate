@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-11T20:24:25.939039+00:00",
+    "generated_at_utc": "2026-12-12T10:38:42.662403+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,62 +11,61 @@
     "macro_score": 50,
     "assets": {
       "DXY": {
-        "price": 105.502,
+        "price": 105.493,
         "trend": "alcista"
       },
       "US10Y": {
-        "price": 4.887,
+        "price": 4.883,
         "trend": "bajista"
       }
     }
   },
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
-    "How Many Americans Have a Net Worth of $2 Million or More?",
-    "He’ll Open a 529 for His Granddaughter, and Everyone Warns Him a Grandparent’s Account Will Wreck Her Financial Aid. That Was True Until 2024. The FAFSA No Longer Asks About It, Though About 200 Private Colleges Still Do",
-    "She’ll Take Her $30,000 RMD in January and Give Her Church $10,000 From Her IRA in December. The IRS Counts the First Dollars Out Each Year as the RMD. The Gift Will Still Be Tax-Free, but It Can’t Undo a Dollar of the $30,000 She Already Took",
-    "He’ll Move $500,000 Out of CDs at 64 Because the Agent Will Say an Annuity Is “Just Like a CD.” Then He’ll Look for the Letters FDIC",
-    "Kevin O’Leary Says $500,000 at 5% Throws Off About $25,000 a Year and You Never Touch the Principal. An Insurer Will Pay a 65-Year-Old Man About $42,660 a Year for the Same $500,000, and Keep It",
-    "Sell the $900,000 House You Bought for $150,000 and the IRS Taxes $500,000 of the Gain. Leave It to the Kids and They Can Sell It the Month After the Funeral and Owe Nothing",
-    "Lisa Cook's lawyers say White House is laying groundwork to prosecute her"
+    "MacKenzie Scott Vowed to Give ‘Until the Safe Is Empty’ as She Divorced Jeff Bezos. $26 Billion Later She Still Has $27 Billion. Here’s What Her Pace Would Have Done to a 67-Year-Old’s $1 Million",
+    "Warren Buffett Once Handed Rose Blumkin a $55 Million Check for 90% of Nebraska Furniture Mart With No Audit. She Had Started It With $500. At 95 She Quit, Then Opened a Rival Store Next Door. At 99 She Signed a Non-Compete, and Buffett Said That Belonged in the Guinness Book",
+    "Warren Buffett's Favorite Stock Market Indicator Just Hit an All-Time High. Here's What That Means for Investors",
+    "They Take the Standard Deduction, and Everyone Says That Means Their Church Giving Earns Them Nothing at Tax Time. Starting With 2026 Returns, a Married Couple Who Doesn’t Itemize Can Deduct Up to $2,000 of Cash Gifts on Top of It",
+    "4 Dividend Stocks You Can Buy and Hold Forever",
+    "Jim Cramer gives Costco investors blunt advice after $30 payout",
+    "Texas Gov. Greg Abbott lost his job over $4 trillion of unbuilt data centers. His new audit exposes a lot more than missing customers"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 46498.62890625,
-        "perp_last_price": 46498.62890625,
-        "mark_price": 46498.62890625,
-        "index_price": 46498.62890625,
+        "spot_price": 47650.0,
+        "perp_last_price": 47650.0,
+        "mark_price": 47650.0,
+        "index_price": 47650.0,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 74,
+        "semaphore": "amarillo",
+        "bias": "long",
+        "probability_pct": 66,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear"
+          "Precio > EMA20"
         ],
-        "entry_ideal": 46489.55078125,
-        "stop_loss_technical": 47401.98046875,
-        "target_1": 45120.90625,
-        "target_2": 43752.26171875,
+        "entry_ideal": 47658.6484375,
+        "stop_loss_technical": 45638.80859375,
+        "target_1": 50688.40820312,
+        "target_2": 53718.16796875,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
         "semaphore": "verde",
-        "bias": "short",
+        "bias": "long",
         "probability_pct": 74,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear"
+          "Precio > EMA20",
+          "RSI Bull"
         ],
-        "entry_ideal": 46498.62890625,
-        "stop_loss_technical": 51023.44921875,
-        "target_1": 39711.3984375,
-        "target_2": 32924.16796875,
+        "entry_ideal": 47650.0,
+        "stop_loss_technical": 45638.80859375,
+        "target_1": 50666.78710938,
+        "target_2": 53683.57421875,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
