@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-13T02:16:01.255437+00:00",
+    "generated_at_utc": "2026-12-13T16:00:13.437964+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -22,51 +22,49 @@
   },
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
-    "MacKenzie Scott Vowed to Give ‘Until the Safe Is Empty’ as She Divorced Jeff Bezos. $26 Billion Later She Still Has $27 Billion. Here’s What Her Pace Would Have Done to a 67-Year-Old’s $1 Million",
+    "Democrats Will Officially Retake the House and Senate in 3 Weeks: History Says This Is a Worst-Case Scenario for Wall Street, but This Isn't the Full Story",
+    "Dutch Bros got 780,000 applications for only 19,000 jobs. Its CEO says Gen Z and Alpha staffers don’t want to be ‘micromanaged by 1,000 little rules’",
     "Warren Buffett Once Handed Rose Blumkin a $55 Million Check for 90% of Nebraska Furniture Mart With No Audit. She Had Started It With $500. At 95 She Quit, Then Opened a Rival Store Next Door. At 99 She Signed a Non-Compete, and Buffett Said That Belonged in the Guinness Book",
+    "MacKenzie Scott Vowed to Give ‘Until the Safe Is Empty’ as She Divorced Jeff Bezos. $26 Billion Later She Still Has $27 Billion. Here’s What Her Pace Would Have Done to a 67-Year-Old’s $1 Million",
+    "Warren Buffett's sister lost a $12 million fortune at 59 in the 1987 crash. His mom wrote: 'Don't give Doris a cent'",
     "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-    "40-year-old nationwide pizza chain shutters over 100 locations",
-    "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027",
-    "Wedbush sends a blunt signal to Nvidia stock investors",
-    "Major bank collapse warning: Never keep more than this amount of cash in 1 savings account. Protect yourself now"
+    "‘It always comes back’: Bitcoin’s crash wiped out one investor's $425,000 savings. The brutal reality of leverage"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 47891.30078125,
-        "perp_last_price": 47891.30078125,
-        "mark_price": 47891.30078125,
-        "index_price": 47891.30078125,
+        "spot_price": 47827.7109375,
+        "perp_last_price": 47827.7109375,
+        "mark_price": 47827.7109375,
+        "index_price": 47827.7109375,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
-        "bias": "long",
-        "probability_pct": 74,
+        "semaphore": "amarillo",
+        "bias": "short",
+        "probability_pct": 66,
         "technical_reasoning": [
-          "Precio > EMA20",
-          "RSI Bull"
+          "Precio < EMA20"
         ],
-        "entry_ideal": 47891.30078125,
-        "stop_loss_technical": 47360.828125,
-        "target_1": 48687.00976562,
-        "target_2": 49482.71875,
+        "entry_ideal": 47835.62890625,
+        "stop_loss_technical": 48665.1484375,
+        "target_1": 46591.34960938,
+        "target_2": 45347.0703125,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "verde",
-        "bias": "long",
-        "probability_pct": 74,
+        "semaphore": "amarillo",
+        "bias": "short",
+        "probability_pct": 66,
         "technical_reasoning": [
-          "Precio > EMA20",
-          "RSI Bull"
+          "Precio < EMA20"
         ],
-        "entry_ideal": 47891.30078125,
-        "stop_loss_technical": 45646.015625,
-        "target_1": 51259.22851562,
-        "target_2": 54627.15625,
+        "entry_ideal": 47827.7109375,
+        "stop_loss_technical": 51023.44921875,
+        "target_1": 43034.10351562,
+        "target_2": 38240.49609375,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
