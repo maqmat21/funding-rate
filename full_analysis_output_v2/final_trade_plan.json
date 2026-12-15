@@ -1,21 +1,21 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-15T01:23:28.248345+00:00",
+    "generated_at_utc": "2026-12-15T20:29:46.299774+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
     ]
   },
   "macro_context_auto": {
-    "macro_bias": "NEUTRAL",
-    "macro_score": 50,
+    "macro_bias": "RISK_ON",
+    "macro_score": 20,
     "assets": {
       "DXY": {
-        "price": 105.96,
-        "trend": "alcista"
+        "price": 105.719,
+        "trend": "bajista"
       },
       "US10Y": {
-        "price": 4.859,
+        "price": 4.839,
         "trend": "bajista"
       }
     }
@@ -23,49 +23,51 @@
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
     "Warren Buffett leaves longtime employees millions",
-    "Warren Buffett Made Around $7 Billion Betting On China’s Biggest Car Maker. Now Michael Burry Calls It “The Most Advantaged Car Company In The World” And Says The Stock Is “As Cheap As It Has Been In A Long Time”",
-    "In Buffett’s Will, Friends, Family—and a CNBC Anchor",
+    "He Took Early Retirement From Northrop Grumman and His Wife Was Laid Off a Month Later. After They Filed for Bankruptcy, the Supreme Court Ruled 9-0 Their IRAs Could Be Shielded From Creditors",
     "Retirement Income Needed to Be Middle Class in Your State, According to Census Data",
-    "Eric Trump Loses $1 Billion, 80 Percent of His Fortune, Due to Struggling Cryptocurrency Venture",
-    "'I'm not involved': Trump denies conflict of interest in Vietnam trade deal after Trump Tower in Hanoi gets green light",
-    "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ"
+    "Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Million Would Be Worth About $340 Billion.",
+    "In Buffett’s Will, Friends, Family—and a CNBC Anchor",
+    "Half of retirees say they didn't save enough: 5 things that caught them off guard",
+    "‘Hundred-year flood’: Tim Cook said he has never seen a price shock like this — Elon Musk agrees. Protect your wealth"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 45658.9609375,
-        "perp_last_price": 45658.9609375,
-        "mark_price": 45658.9609375,
-        "index_price": 45658.9609375,
+        "spot_price": 45347.3203125,
+        "perp_last_price": 45347.3203125,
+        "mark_price": 45347.3203125,
+        "index_price": 45347.3203125,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "amarillo",
-        "bias": "long",
-        "probability_pct": 66,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Precio > EMA20"
+          "Precio < EMA20",
+          "RSI Bear",
+          "Macro RISK_ON (Apoyo)"
         ],
-        "entry_ideal": 45658.9609375,
-        "stop_loss_technical": 45052.3984375,
-        "target_1": 46568.8046875,
-        "target_2": 47478.6484375,
+        "entry_ideal": 45347.3203125,
+        "stop_loss_technical": 44667.11050781,
+        "target_1": 46367.63501953,
+        "target_2": 47387.94972656,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
         "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 74,
+        "bias": "long",
+        "probability_pct": 82,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear"
+          "Precio > EMA20",
+          "Macro RISK_ON (Apoyo)"
         ],
-        "entry_ideal": 45658.9609375,
-        "stop_loss_technical": 48661.09765625,
-        "target_1": 41155.75585938,
-        "target_2": 36652.55078125,
+        "entry_ideal": 45347.3203125,
+        "stop_loss_technical": 43638.19921875,
+        "target_1": 47911.00195312,
+        "target_2": 50474.68359375,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
@@ -80,10 +82,11 @@
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "amarillo",
+        "bias": "long",
+        "probability_pct": 66,
         "technical_reasoning": [
+          "Macro RISK_ON (Apoyo)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
@@ -93,10 +96,11 @@
         "note": "Operativa adaptativa basada en contexto macro"
       },
       "final_macro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "amarillo",
+        "bias": "long",
+        "probability_pct": 66,
         "technical_reasoning": [
+          "Macro RISK_ON (Apoyo)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
