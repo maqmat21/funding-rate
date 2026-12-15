@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-14T06:07:52.946871+00:00",
+    "generated_at_utc": "2026-12-15T01:23:28.248345+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,61 +11,61 @@
     "macro_score": 50,
     "assets": {
       "DXY": {
-        "price": 105.555,
+        "price": 105.96,
         "trend": "alcista"
       },
       "US10Y": {
-        "price": 4.883,
+        "price": 4.859,
         "trend": "bajista"
       }
     }
   },
   "events_considered_titles": [
-    "U.S. markets open in 8h 23m",
     "News from the Yahoo Finance Network",
-    "‘Buy and Hold Is Not a Strategy,’ Jim Cramer Just Warned Investors Who Never Check Their Stocks. Here’s What $100,000 Left Alone in an S&P 500 Index Fund Did Since ‘Mad Money’ Began",
-    "Steve Ballmer Borrowed to Buy $46 Million of Microsoft Stock at 33 After a 27% Fall in 1989. Those Shares Would Be Worth About $60 Billion Today, and Microsoft Just Fell 21% From Its Record",
-    "'I love firing people on a Friday': Barbara Corcoran won't tolerate this workplace trait. You're gone after she spots it",
-    "Democrats Will Officially Retake the House and Senate in 3 Weeks: History Says This Is a Worst-Case Scenario for Wall Street, but This Isn't the Full Story",
-    "Dutch Bros got 780,000 applications for only 19,000 jobs. Its CEO says Gen Z and Alpha staffers don’t want to be ‘micromanaged by 1,000 little rules’",
-    "Millionaires in America: How common is it to have a 7-figure net worth?"
+    "Warren Buffett leaves longtime employees millions",
+    "Warren Buffett Made Around $7 Billion Betting On China’s Biggest Car Maker. Now Michael Burry Calls It “The Most Advantaged Car Company In The World” And Says The Stock Is “As Cheap As It Has Been In A Long Time”",
+    "In Buffett’s Will, Friends, Family—and a CNBC Anchor",
+    "Retirement Income Needed to Be Middle Class in Your State, According to Census Data",
+    "Eric Trump Loses $1 Billion, 80 Percent of His Fortune, Due to Struggling Cryptocurrency Venture",
+    "'I'm not involved': Trump denies conflict of interest in Vietnam trade deal after Trump Tower in Hanoi gets green light",
+    "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 47570.140625,
-        "perp_last_price": 47570.140625,
-        "mark_price": 47570.140625,
-        "index_price": 47570.140625,
+        "spot_price": 45658.9609375,
+        "perp_last_price": 45658.9609375,
+        "mark_price": 45658.9609375,
+        "index_price": 45658.9609375,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
+        "semaphore": "amarillo",
         "bias": "long",
-        "probability_pct": 74,
+        "probability_pct": 66,
         "technical_reasoning": [
-          "Precio > EMA20",
-          "RSI Bull"
+          "Precio > EMA20"
         ],
-        "entry_ideal": 47570.140625,
-        "stop_loss_technical": 47107.2109375,
-        "target_1": 48264.53515625,
-        "target_2": 48958.9296875,
+        "entry_ideal": 45658.9609375,
+        "stop_loss_technical": 45052.3984375,
+        "target_1": 46568.8046875,
+        "target_2": 47478.6484375,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "amarillo",
+        "semaphore": "verde",
         "bias": "short",
-        "probability_pct": 66,
+        "probability_pct": 74,
         "technical_reasoning": [
-          "Precio < EMA20"
+          "Precio < EMA20",
+          "RSI Bear"
         ],
-        "entry_ideal": 47570.140625,
-        "stop_loss_technical": 50432.03515625,
-        "target_1": 43277.29882812,
-        "target_2": 38984.45703125,
+        "entry_ideal": 45658.9609375,
+        "stop_loss_technical": 48661.09765625,
+        "target_1": 41155.75585938,
+        "target_2": 36652.55078125,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },

@@ -1,31 +1,31 @@
 {
-    "timestamp": "2026-12-14T06:07:50.979063+00:00",
-    "macro_bias": "RISK_ON",
-    "macro_score": 30,
+    "timestamp": "2026-12-15T01:23:26.030774+00:00",
+    "macro_bias": "RISK_OFF",
+    "macro_score": 70,
     "dxy": {
-        "price": 105.554,
-        "ema20": 105.5163,
-        "ema50": 105.5135,
+        "price": 105.96,
+        "ema20": 105.9357,
+        "ema50": 105.923,
         "ema_trend": "alcista",
-        "structure_1h": "bajista",
-        "structure_4h": "neutral",
-        "momentum_slope": 0.005636,
+        "structure_1h": "neutral",
+        "structure_4h": "alcista",
+        "momentum_slope": 0.00585,
         "momentum_state": "alcista",
         "breakout_24h": "none",
-        "state_summary": "consolidacion"
+        "state_summary": "tendencia_fuerte"
     },
     "us10y": {
-        "price": 4.883,
-        "direction_1h": "cayendo",
-        "momentum_state": "bajista"
+        "price": 4.859,
+        "direction_1h": "subiendo",
+        "momentum_state": "alcista"
     },
     "risk_environment": {
-        "btc_probability_bias": "alcista",
-        "altcoins_probability_bias": "alcista",
+        "btc_probability_bias": "bajista",
+        "altcoins_probability_bias": "bajista",
         "confidence_level": "media"
     },
     "alerts": {
-        "macro_shift": false,
+        "macro_shift": true,
         "volatility_expansion": false
     }
 }
