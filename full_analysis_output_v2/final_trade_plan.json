@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-15T20:29:46.299774+00:00",
+    "generated_at_utc": "2026-12-16T09:16:47.102889+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
     ]
   },
   "macro_context_auto": {
-    "macro_bias": "RISK_ON",
-    "macro_score": 20,
+    "macro_bias": "NEUTRAL",
+    "macro_score": 50,
     "assets": {
       "DXY": {
-        "price": 105.719,
-        "trend": "bajista"
+        "price": 106.285,
+        "trend": "alcista"
       },
       "US10Y": {
         "price": 4.839,
@@ -21,53 +21,52 @@
     }
   },
   "events_considered_titles": [
+    "U.S. markets open in 5h 14m",
     "News from the Yahoo Finance Network",
-    "Warren Buffett leaves longtime employees millions",
-    "He Took Early Retirement From Northrop Grumman and His Wife Was Laid Off a Month Later. After They Filed for Bankruptcy, the Supreme Court Ruled 9-0 Their IRAs Could Be Shielded From Creditors",
-    "Retirement Income Needed to Be Middle Class in Your State, According to Census Data",
-    "Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Million Would Be Worth About $340 Billion.",
-    "In Buffett’s Will, Friends, Family—and a CNBC Anchor",
-    "Half of retirees say they didn't save enough: 5 things that caught them off guard",
-    "‘Hundred-year flood’: Tim Cook said he has never seen a price shock like this — Elon Musk agrees. Protect your wealth"
+    "‘I Still See Problems With the Index Itself,’ Bank of America’s Savita Subramanian Just Warned. Here’s What Wall Street’s Lowest Target Means for a 66-Year-Old’s $900,000 Index Fund",
+    "A Bear Market Is Coming Eventually. This Is the Smartest Move Investors Can Make Right Now, According to Warren Buffett.",
+    "He Never Earned More Than $11 an Hour at a New Jersey Glass Mill, Bought His Clothes at Thrift Shops and Didn’t Own a Phone or a TV. At 78, He Gave $2 Million to Two Local Schools",
+    "Huge fried chicken franchisee shuts more locations in bankruptcy",
+    "Michael Burry Said Gold ‘Will Serve Its Purpose. It Always Has.’ $100,000 in Gold the Day of His 2021 Post Grew to $210,976 by Dec. 11, Beating the S&P 500",
+    "Why Dave Ramsey Says Retiring at This Age Is a Big Mistake"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 45347.3203125,
-        "perp_last_price": 45347.3203125,
-        "mark_price": 45347.3203125,
-        "index_price": 45347.3203125,
+        "spot_price": 44053.33984375,
+        "perp_last_price": 44053.33984375,
+        "mark_price": 44053.33984375,
+        "index_price": 44053.33984375,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 74,
         "technical_reasoning": [
           "Precio < EMA20",
-          "RSI Bear",
-          "Macro RISK_ON (Apoyo)"
+          "RSI Bear"
         ],
-        "entry_ideal": 45347.3203125,
-        "stop_loss_technical": 44667.11050781,
-        "target_1": 46367.63501953,
-        "target_2": 47387.94972656,
+        "entry_ideal": 44045.578125,
+        "stop_loss_technical": 45787.30078125,
+        "target_1": 41432.99414062,
+        "target_2": 38820.41015625,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
         "semaphore": "verde",
-        "bias": "long",
-        "probability_pct": 82,
+        "bias": "short",
+        "probability_pct": 74,
         "technical_reasoning": [
-          "Precio > EMA20",
-          "Macro RISK_ON (Apoyo)"
+          "Precio < EMA20",
+          "RSI Bear"
         ],
-        "entry_ideal": 45347.3203125,
-        "stop_loss_technical": 43638.19921875,
-        "target_1": 47911.00195312,
-        "target_2": 50474.68359375,
+        "entry_ideal": 44053.33984375,
+        "stop_loss_technical": 48661.09765625,
+        "target_1": 37141.703125,
+        "target_2": 30230.06640625,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
@@ -82,11 +81,10 @@
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "amarillo",
-        "bias": "long",
-        "probability_pct": 66,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Macro RISK_ON (Apoyo)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
@@ -96,11 +94,10 @@
         "note": "Operativa adaptativa basada en contexto macro"
       },
       "final_macro": {
-        "semaphore": "amarillo",
-        "bias": "long",
-        "probability_pct": 66,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Macro RISK_ON (Apoyo)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
