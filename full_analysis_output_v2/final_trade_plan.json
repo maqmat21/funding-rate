@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-16T19:28:49.911216+00:00",
+    "generated_at_utc": "2026-12-17T00:59:26.183079+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,33 +11,33 @@
     "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 106.609,
+        "price": 106.555,
         "trend": "alcista"
       },
       "US10Y": {
-        "price": 4.893,
+        "price": 4.895,
         "trend": "alcista"
       }
     }
   },
   "events_considered_titles": [
-    "U.S. markets close in 1h 32m",
     "News from the Yahoo Finance Network",
-    "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-    "He Never Earned More Than $11 an Hour at a New Jersey Glass Mill, Bought His Clothes at Thrift Shops and Didn’t Own a Phone or a TV. At 78, He Gave $2 Million to Two Local Schools",
-    "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-    "Why Dave Ramsey Says Retiring at This Age Is a Big Mistake",
+    "Warren Buffett leaves $3M to his assistant and grants CNBC anchor access to $20M emergency trust — but she declines",
     "Starting With 2026 Returns, a Gambler Who Wins $100,000 and Loses $100,000 Owes Tax on $10,000 He Never Made. A Repeal Is Sitting in Congress",
-    "Half of retirees say they didn't save enough: 5 things that caught them off guard"
+    "He Never Earned More Than $11 an Hour at a New Jersey Glass Mill, Bought His Clothes at Thrift Shops and Didn’t Own a Phone or a TV. At 78, He Gave $2 Million to Two Local Schools",
+    "Elon Musk says Charlie Munger listed ‘all the ways Tesla would fail,’ and he agreed with one grim warning",
+    "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+    "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+    "Our Parents Are Pulling $800,000 Out of Their Retirement Savings to Buy My Sister’s Husband Out of Their House and Her Dental Practice"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 43529.2890625,
-        "perp_last_price": 43529.2890625,
-        "mark_price": 43529.2890625,
-        "index_price": 43529.2890625,
+        "spot_price": 44317.421875,
+        "perp_last_price": 44317.421875,
+        "mark_price": 44317.421875,
+        "index_price": 44317.421875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
@@ -50,25 +50,24 @@
           "RSI Bull",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 43531.83984375,
-        "stop_loss_technical": 42878.86224609,
-        "target_1": 44511.30624023,
-        "target_2": 45490.77263672,
+        "entry_ideal": 44320.01953125,
+        "stop_loss_technical": 43655.21923828,
+        "target_1": 45317.2199707,
+        "target_2": 46314.42041016,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 95,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear",
+          "Precio > EMA20",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 43529.2890625,
-        "stop_loss_technical": 48661.09765625,
-        "target_1": 35831.57617188,
-        "target_2": 28133.86328125,
+        "entry_ideal": 44317.421875,
+        "stop_loss_technical": 43652.66054687,
+        "target_1": 45314.56386719,
+        "target_2": 46311.70585937,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
