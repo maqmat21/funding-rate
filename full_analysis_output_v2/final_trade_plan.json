@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-17T18:44:10.586347+00:00",
+    "generated_at_utc": "2026-12-17T22:31:23.074617+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,33 +11,33 @@
     "macro_score": 50,
     "assets": {
       "DXY": {
-        "price": 106.161,
+        "price": 106.094,
         "trend": "bajista"
       },
       "US10Y": {
-        "price": 4.979,
+        "price": 4.971,
         "trend": "alcista"
       }
     }
   },
   "events_considered_titles": [
-    "U.S. markets close in 2h 17m",
     "News from the Yahoo Finance Network",
-    "Elon Musk once went for lunch with Buffett’s right-hand man, Charlie Munger—who he says spent the meal saying Tesla was a ‘dumb idea’",
-    "‘I Will Pay More Taxes Than Any American in History’: Elon Musk Answered Elizabeth Warren’s ‘Freeloading’ Jab by Revealing an $11 Billion Tax Bill",
+    "Elon Musk once went for lunch with Buffett’s right-hand man, Charlie Munger—who, he says, spent the meal saying Tesla was a ‘dumb idea’",
     "President Trump Promised to End Taxes on Social Security. Here's What Retirees Actually Get in 2027.",
-    "Warren Buffett leaves $3M to his assistant and grants CNBC anchor access to $20M emergency trust — but she declines",
-    "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-    "A 12-year-old boy once asked Warren Buffett what he should read. His answer revealed a key tenet for building wealth"
+    "‘I Will Pay More Taxes Than Any American in History’: Elon Musk Answered Elizabeth Warren’s ‘Freeloading’ Jab by Revealing an $11 Billion Tax Bill",
+    "Humphrey Yang Says You're 'Crushing It Financially' if You Hit 3 of These 5 Signs. How Many Do You Have?",
+    "Elizabeth Warren Is Tired of Hearing 'We Can’t Afford It’ as She Doubles Down on 2-Cent Tax on Every Dollar Over $50 Million to Help Pay for Child Care",
+    "A 12-year-old boy once asked Warren Buffett what he should read. His answer revealed a key tenet for building wealth",
+    "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 46045.94140625,
-        "perp_last_price": 46045.94140625,
-        "mark_price": 46045.94140625,
-        "index_price": 46045.94140625,
+        "spot_price": 45508.98828125,
+        "perp_last_price": 45508.98828125,
+        "mark_price": 45508.98828125,
+        "index_price": 45508.98828125,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
@@ -49,24 +49,23 @@
           "Precio < EMA20",
           "RSI Bear"
         ],
-        "entry_ideal": 46041.30078125,
+        "entry_ideal": 45508.98828125,
         "stop_loss_technical": 46438.0,
-        "target_1": 45446.25195312,
-        "target_2": 44851.203125,
+        "target_1": 44115.47070312,
+        "target_2": 42721.953125,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "verde",
+        "semaphore": "amarillo",
         "bias": "long",
-        "probability_pct": 74,
+        "probability_pct": 66,
         "technical_reasoning": [
-          "Precio > EMA20",
-          "RSI Bull"
+          "Precio > EMA20"
         ],
-        "entry_ideal": 46045.94140625,
+        "entry_ideal": 45508.98828125,
         "stop_loss_technical": 42477.92578125,
-        "target_1": 51397.96484375,
-        "target_2": 56749.98828125,
+        "target_1": 50055.58203125,
+        "target_2": 54602.17578125,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
