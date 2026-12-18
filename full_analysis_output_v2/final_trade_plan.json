@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-18T13:54:13.436853+00:00",
+    "generated_at_utc": "2026-12-18T18:29:29.443539+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,64 +11,64 @@
     "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 106.193,
+        "price": 106.283,
         "trend": "alcista"
       },
       "US10Y": {
-        "price": 4.987,
+        "price": 4.979,
         "trend": "alcista"
       }
     }
   },
   "events_considered_titles": [
+    "U.S. markets close in 2h 32m",
     "News from the Yahoo Finance Network",
     "Charlie Munger’s ‘Rich Dead People’ Joke Is a Warning to Savers Who Never Spend. Here’s the 93 Test for a 67-Year-Old With $1 Million Who Keeps Putting Off Italy",
-    "Warren Buffett’s Will Puts His Wife’s $100 Million in an Index Fund. Why the World’s Greatest Stock Picker Chose the Simplest Option.",
-    "Her Father Kept 40 Gold Coins in a Coffee Can After Buying Them for About $42,000. She Sold Them at 71 for $149,000, and the Gain From His Lifetime Was Never Taxed",
-    "They’ll Leave Illinois for Tennessee to Stop Paying Income Tax. Illinois Never Taxed Their Pension, 401(k) or Social Security, and Tennessee Taxes Their Groceries",
-    "Elizabeth Warren Is Tired of Hearing 'We Can’t Afford It’ as She Doubles Down on 2-Cent Tax on Every Dollar Over $50 Million to Help Pay for Child Care",
-    "Elon Musk once went for lunch with Buffett’s right-hand man, Charlie Munger—who, he says, spent the meal saying Tesla was a ‘dumb idea’",
-    "President Trump Promised to End Taxes on Social Security. Here's What Retirees Actually Get in 2027."
+    "How Many Americans Have a Net Worth of $10 Million or More?",
+    "If a Stock Market Crash Hits in 2027, This Is the No. 1 Move Warren Buffett Urged Every Investor to Make",
+    "He spent over $5M on charity lunches with Warren Buffett — now he's a billionaire and is mentioned in Buffett’s will",
+    "Elon Musk Says ‘Yeah, That's Real’ After Texts Resurface Showing Bill Gates Held a $500 Million Bet Against Tesla While Pitching Him on Philanthropy",
+    "They’ll Leave Illinois for Tennessee to Stop Paying Income Tax. Illinois Never Taxed Their Pension, 401(k) or Social Security, and Tennessee Taxes Their Groceries"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 43947.94921875,
-        "perp_last_price": 43947.94921875,
-        "mark_price": 43947.94921875,
-        "index_price": 43947.94921875,
+        "spot_price": 45839.37109375,
+        "perp_last_price": 45839.37109375,
+        "mark_price": 45839.37109375,
+        "index_price": 45839.37109375,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 95,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear",
+          "Precio > EMA20",
+          "RSI Bull",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 43947.94921875,
-        "stop_loss_technical": 46438.0,
-        "target_1": 40212.87304688,
-        "target_2": 36477.796875,
+        "entry_ideal": 45839.37109375,
+        "stop_loss_technical": 45151.78052734,
+        "target_1": 46870.75694336,
+        "target_2": 47902.14279297,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 95,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear",
+          "Precio > EMA20",
+          "RSI Bull",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 43947.94921875,
-        "stop_loss_technical": 47986.390625,
-        "target_1": 37890.28710938,
-        "target_2": 31832.625,
+        "entry_ideal": 45839.37109375,
+        "stop_loss_technical": 45151.78052734,
+        "target_1": 46870.75694336,
+        "target_2": 47902.14279297,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
