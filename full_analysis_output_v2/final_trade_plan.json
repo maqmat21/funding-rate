@@ -1,70 +1,74 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-18T07:14:53.344109+00:00",
+    "generated_at_utc": "2026-12-18T13:54:13.436853+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
     ]
   },
   "macro_context_auto": {
-    "macro_bias": "NEUTRAL",
-    "macro_score": 50,
+    "macro_bias": "RISK_OFF",
+    "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 105.887,
-        "trend": "bajista"
+        "price": 106.193,
+        "trend": "alcista"
       },
       "US10Y": {
-        "price": 4.971,
+        "price": 4.987,
         "trend": "alcista"
       }
     }
   },
   "events_considered_titles": [
-    "U.S. markets open in 7h 16m",
     "News from the Yahoo Finance Network",
-    "Her Father Kept 40 Gold Coins in a Coffee Can After Buying Them for About $42,000. She Sold Them at 71 for $149,000, and the Gain From His Lifetime Was Never Taxed",
+    "Charlie Munger’s ‘Rich Dead People’ Joke Is a Warning to Savers Who Never Spend. Here’s the 93 Test for a 67-Year-Old With $1 Million Who Keeps Putting Off Italy",
     "Warren Buffett’s Will Puts His Wife’s $100 Million in an Index Fund. Why the World’s Greatest Stock Picker Chose the Simplest Option.",
+    "Her Father Kept 40 Gold Coins in a Coffee Can After Buying Them for About $42,000. She Sold Them at 71 for $149,000, and the Gain From His Lifetime Was Never Taxed",
+    "They’ll Leave Illinois for Tennessee to Stop Paying Income Tax. Illinois Never Taxed Their Pension, 401(k) or Social Security, and Tennessee Taxes Their Groceries",
+    "Elizabeth Warren Is Tired of Hearing 'We Can’t Afford It’ as She Doubles Down on 2-Cent Tax on Every Dollar Over $50 Million to Help Pay for Child Care",
     "Elon Musk once went for lunch with Buffett’s right-hand man, Charlie Munger—who, he says, spent the meal saying Tesla was a ‘dumb idea’",
-    "Humphrey Yang Says You're 'Crushing It Financially' if You Hit 3 of These 5 Signs. How Many Do You Have?",
-    "President Trump Promised to End Taxes on Social Security. Here's What Retirees Actually Get in 2027.",
-    "Elizabeth Warren Is Tired of Hearing 'We Can’t Afford It’ as She Doubles Down on 2-Cent Tax on Every Dollar Over $50 Million to Help Pay for Child Care"
+    "President Trump Promised to End Taxes on Social Security. Here's What Retirees Actually Get in 2027."
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 44823.80859375,
-        "perp_last_price": 44823.80859375,
-        "mark_price": 44823.80859375,
-        "index_price": 44823.80859375,
+        "spot_price": 43947.94921875,
+        "perp_last_price": 43947.94921875,
+        "mark_price": 43947.94921875,
+        "index_price": 43947.94921875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "amarillo",
-        "bias": "long",
-        "probability_pct": 66,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 95,
         "technical_reasoning": [
-          "Precio > EMA20"
+          "Precio < EMA20",
+          "RSI Bear",
+          "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 44829.46875,
-        "stop_loss_technical": 44269.828125,
-        "target_1": 45668.9296875,
-        "target_2": 46508.390625,
+        "entry_ideal": 43947.94921875,
+        "stop_loss_technical": 46438.0,
+        "target_1": 40212.87304688,
+        "target_2": 36477.796875,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "amarillo",
+        "semaphore": "verde",
         "bias": "short",
-        "probability_pct": 66,
+        "probability_pct": 95,
         "technical_reasoning": [
-          "Precio < EMA20"
+          "Precio < EMA20",
+          "RSI Bear",
+          "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 44823.80859375,
+        "entry_ideal": 43947.94921875,
         "stop_loss_technical": 47986.390625,
-        "target_1": 40079.93554688,
-        "target_2": 35336.0625,
+        "target_1": 37890.28710938,
+        "target_2": 31832.625,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
@@ -79,29 +83,31 @@
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 74,
         "technical_reasoning": [
+          "Macro RISK_OFF (Presión)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
-        "stop_loss_technical": 0.11032,
-        "target_1": 0.11452,
-        "target_2": 0.11704,
+        "stop_loss_technical": 0.11368,
+        "target_1": 0.10948,
+        "target_2": 0.10696,
         "note": "Operativa adaptativa basada en contexto macro"
       },
       "final_macro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 74,
         "technical_reasoning": [
+          "Macro RISK_OFF (Presión)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
-        "stop_loss_technical": 0.11032,
-        "target_1": 0.11452,
-        "target_2": 0.11704,
+        "stop_loss_technical": 0.11368,
+        "target_1": 0.10948,
+        "target_2": 0.10696,
         "note": "Operativa adaptativa basada en contexto macro"
       }
     }
