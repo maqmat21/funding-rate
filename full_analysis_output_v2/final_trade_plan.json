@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-18T01:42:22.062645+00:00",
+    "generated_at_utc": "2026-12-18T07:14:53.344109+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,7 +11,7 @@
     "macro_score": 50,
     "assets": {
       "DXY": {
-        "price": 105.95,
+        "price": 105.887,
         "trend": "bajista"
       },
       "US10Y": {
@@ -21,38 +21,37 @@
     }
   },
   "events_considered_titles": [
+    "U.S. markets open in 7h 16m",
     "News from the Yahoo Finance Network",
+    "Her Father Kept 40 Gold Coins in a Coffee Can After Buying Them for About $42,000. She Sold Them at 71 for $149,000, and the Gain From His Lifetime Was Never Taxed",
+    "Warren Buffett’s Will Puts His Wife’s $100 Million in an Index Fund. Why the World’s Greatest Stock Picker Chose the Simplest Option.",
     "Elon Musk once went for lunch with Buffett’s right-hand man, Charlie Munger—who, he says, spent the meal saying Tesla was a ‘dumb idea’",
-    "President Trump Promised to End Taxes on Social Security. Here's What Retirees Actually Get in 2027.",
     "Humphrey Yang Says You're 'Crushing It Financially' if You Hit 3 of These 5 Signs. How Many Do You Have?",
-    "‘I Will Pay More Taxes Than Any American in History’: Elon Musk Answered Elizabeth Warren’s ‘Freeloading’ Jab by Revealing an $11 Billion Tax Bill",
-    "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-    "A 12-year-old boy once asked Warren Buffett what he should read. His answer revealed a key tenet for building wealth",
-    "What’s Next for the Epstein Files After Congress Overrides Trump’s Veto"
+    "President Trump Promised to End Taxes on Social Security. Here's What Retirees Actually Get in 2027.",
+    "Elizabeth Warren Is Tired of Hearing 'We Can’t Afford It’ as She Doubles Down on 2-Cent Tax on Every Dollar Over $50 Million to Help Pay for Child Care"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 45341.30859375,
-        "perp_last_price": 45341.30859375,
-        "mark_price": 45341.30859375,
-        "index_price": 45341.30859375,
+        "spot_price": 44823.80859375,
+        "perp_last_price": 44823.80859375,
+        "mark_price": 44823.80859375,
+        "index_price": 44823.80859375,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
+        "semaphore": "amarillo",
         "bias": "long",
-        "probability_pct": 74,
+        "probability_pct": 66,
         "technical_reasoning": [
-          "Precio > EMA20",
-          "RSI Bull"
+          "Precio > EMA20"
         ],
-        "entry_ideal": 45343.3515625,
-        "stop_loss_technical": 44754.8203125,
-        "target_1": 46226.1484375,
-        "target_2": 47108.9453125,
+        "entry_ideal": 44829.46875,
+        "stop_loss_technical": 44269.828125,
+        "target_1": 45668.9296875,
+        "target_2": 46508.390625,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
@@ -62,10 +61,10 @@
         "technical_reasoning": [
           "Precio < EMA20"
         ],
-        "entry_ideal": 45341.30859375,
+        "entry_ideal": 44823.80859375,
         "stop_loss_technical": 47986.390625,
-        "target_1": 41373.68554688,
-        "target_2": 37406.0625,
+        "target_1": 40079.93554688,
+        "target_2": 35336.0625,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
