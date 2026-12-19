@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-19T01:21:11.392764+00:00",
+    "generated_at_utc": "2026-12-19T06:34:21.068487+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -25,35 +25,34 @@
     "A 72-Year-Old Retired Lineman in Grand Rapids Bought a $100 Savings Bond Every Payday for 10 Years and Never Cashed One. They’re Worth $48,139, All 261 Have Stopped Paying Interest, and Waiting Has Cost Him About $9,300",
     "He Pulls $2 Million From His 401(k) to Buy a Florida Waterfront Home Near Billionaires and Bulldozes It Just for the Dock. The IRS Takes Nothing From His Withdrawal",
     "How Many Americans Have a Net Worth of $10 Million or More?",
-    "Charlie Munger’s ‘Rich Dead People’ Joke Is a Warning to Savers Who Never Spend. Here’s the 93 Test for a 67-Year-Old With $1 Million Who Keeps Putting Off Italy",
-    "If a Stock Market Crash Hits in 2027, This Is the No. 1 Move Warren Buffett Urged Every Investor to Make",
-    "Trump Signals He Wants Lisa Cook Out Ahead of White House Panel Findings",
-    "He spent over $5M on charity lunches with Warren Buffett — now he's a billionaire and is mentioned in Buffett’s will"
+    "Warren Buffett’s $20 million emergency trust is the estate-planning move worth copying, billionaire or not",
+    "Here's the Salary You Need To Earn the Maximum Social Security Benefit in 2027",
+    "More people left the U.S. than moved here for the first time since 1954—and 17 states are now shrinking",
+    "Charlie Munger’s ‘Rich Dead People’ Joke Is a Warning to Savers Who Never Spend. Here’s the 93 Test for a 67-Year-Old With $1 Million Who Keeps Putting Off Italy"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 46249.078125,
-        "perp_last_price": 46249.078125,
-        "mark_price": 46249.078125,
-        "index_price": 46249.078125,
+        "spot_price": 46931.0390625,
+        "perp_last_price": 46931.0390625,
+        "mark_price": 46931.0390625,
+        "index_price": 46931.0390625,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 90,
         "technical_reasoning": [
-          "Precio > EMA20",
-          "RSI Bull",
+          "Precio < EMA20",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 46246.80078125,
-        "stop_loss_technical": 45553.09876953,
-        "target_1": 47287.35379883,
-        "target_2": 48327.90681641,
+        "entry_ideal": 46931.0390625,
+        "stop_loss_technical": 47235.30078125,
+        "target_1": 46474.64648438,
+        "target_2": 46018.25390625,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
@@ -65,10 +64,10 @@
           "RSI Bull",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 46249.078125,
-        "stop_loss_technical": 45555.34195312,
-        "target_1": 47289.68238281,
-        "target_2": 48330.28664063,
+        "entry_ideal": 46931.0390625,
+        "stop_loss_technical": 46227.07347656,
+        "target_1": 47986.98744141,
+        "target_2": 49042.93582031,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
