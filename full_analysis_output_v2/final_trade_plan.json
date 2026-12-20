@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-20T07:09:02.210322+00:00",
+    "generated_at_utc": "2026-12-20T13:13:02.449394+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -23,52 +23,52 @@
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
     "A 72-Year-Old Retired Lineman in Grand Rapids Bought a $100 Savings Bond Every Payday for 10 Years and Never Cashed One. They’re Worth $48,139, All 261 Have Stopped Paying Interest, and Waiting Has Cost Him About $9,300",
-    "After a deep freeze, the housing market may finally be cracking and is now flashing warning signs for the economy: ‘This should be a 5-alarm fire’",
-    "She Taught First Grade in Connecticut for 35 Years and Told Her Lawyers Her Estate Was Worth About $40,000. When She Died at 87, It Took Them Two Years to Find It All: About $6 Million",
+    "Kevin O’Leary reveals how average Americans can live off $500,000 while doing ‘nothing else’ — Ready to retire in 2027?",
     "Fidelity points IRA owners to a $111,000 tax break before Dec. 31",
+    "After a deep freeze, the housing market may finally be cracking and is now flashing warning signs for the economy: ‘This should be a 5-alarm fire’",
     "Charlie Munger Said ‘The Mungers Are Different’ When Warren Buffett Chose an Index Fund for His Wife. Here’s Which Rule Fits a 71-Year-Old Husband With $600,000 in One Stock",
-    "He Pulls $2 Million From His 401(k) to Buy a Florida Waterfront Home Near Billionaires and Bulldozes It Just for the Dock. The IRS Takes Nothing From His Withdrawal",
-    "Americans Fall Into 4 Retirement Buckets—Which One Are You In?"
+    "She Taught First Grade in Connecticut for 35 Years and Told Her Lawyers Her Estate Was Worth About $40,000. When She Died at 87, It Took Them Two Years to Find It All: About $6 Million",
+    "He Pulls $2 Million From His 401(k) to Buy a Florida Waterfront Home Near Billionaires and Bulldozes It Just for the Dock. The IRS Takes Nothing From His Withdrawal"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 46422.23828125,
-        "perp_last_price": 46422.23828125,
-        "mark_price": 46422.23828125,
-        "index_price": 46422.23828125,
+        "spot_price": 47042.53125,
+        "perp_last_price": 47042.53125,
+        "mark_price": 47042.53125,
+        "index_price": 47042.53125,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 95,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear",
+          "Precio > EMA20",
+          "RSI Bull",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 46422.23828125,
-        "stop_loss_technical": 47419.671875,
-        "target_1": 44926.08789062,
-        "target_2": 43429.9375,
+        "entry_ideal": 47112.73046875,
+        "stop_loss_technical": 46406.03951172,
+        "target_1": 48172.7669043,
+        "target_2": 49232.80333984,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 95,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear",
+          "Precio > EMA20",
+          "RSI Bull",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 46422.23828125,
-        "stop_loss_technical": 47420.43359375,
-        "target_1": 44924.9453125,
-        "target_2": 43427.65234375,
+        "entry_ideal": 47042.53125,
+        "stop_loss_technical": 46336.89328125,
+        "target_1": 48100.98820313,
+        "target_2": 49159.44515625,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
