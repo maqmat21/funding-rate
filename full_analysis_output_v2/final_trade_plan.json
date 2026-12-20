@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-20T20:46:55.277123+00:00",
+    "generated_at_utc": "2026-12-20T23:54:39.411499+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,7 +11,7 @@
     "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 106.441,
+        "price": 106.347,
         "trend": "alcista"
       },
       "US10Y": {
@@ -25,49 +25,49 @@
     "Elon Musk joins Trump's former AI czar in slamming Warren Buffett's will. His wife and kids got 0.1% of his $160B riches",
     "Kevin O’Leary reveals how average Americans can live off $500,000 while doing ‘nothing else’ — Ready to retire in 2027?",
     "Millionaires in America: How common is it to have a 7-figure net worth?",
+    "She Taught First Grade in Connecticut for 35 Years and Told Her Lawyers Her Estate Was Worth About $40,000. When She Died at 87, It Took Them Two Years to Find It All: About $6 Million",
     "Americans Fall Into 4 Retirement Buckets—Which One Are You In?",
-    "Fidelity points IRA owners to a $111,000 tax break before Dec. 31",
-    "He Pulls $2 Million From His 401(k) to Buy a Florida Waterfront Home Near Billionaires and Bulldozes It Just for the Dock. The IRS Takes Nothing From His Withdrawal",
-    "She Taught First Grade in Connecticut for 35 Years and Told Her Lawyers Her Estate Was Worth About $40,000. When She Died at 87, It Took Them Two Years to Find It All: About $6 Million"
+    "Charlie Munger Said ‘The Mungers Are Different’ When Warren Buffett Chose an Index Fund for His Wife. Here’s Which Rule Fits a 71-Year-Old Husband With $600,000 in One Stock",
+    "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 46722.890625,
-        "perp_last_price": 46722.890625,
-        "mark_price": 46722.890625,
-        "index_price": 46722.890625,
+        "spot_price": 46400.4609375,
+        "perp_last_price": 46400.4609375,
+        "mark_price": 46400.4609375,
+        "index_price": 46400.4609375,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 95,
-        "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear",
-          "Macro RISK_OFF (Presión)"
-        ],
-        "entry_ideal": 46724.25,
-        "stop_loss_technical": 47374.91015625,
-        "target_1": 45748.25976562,
-        "target_2": 44772.26953125,
-        "note": "Operativa adaptativa basada en indicadores"
-      },
-      "final_macro": {
         "semaphore": "rojo",
         "bias": "no_trade",
         "probability_pct": 45,
         "technical_reasoning": [
           "Precio > EMA20",
+          "RSI Bull",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 46722.890625,
-        "stop_loss_technical": 46022.04726562,
-        "target_1": 47774.15566406,
-        "target_2": 48825.42070312,
+        "entry_ideal": 46400.4609375,
+        "stop_loss_technical": 45704.45402344,
+        "target_1": 47444.47130859,
+        "target_2": 48488.48167969,
+        "note": "Operativa adaptativa basada en indicadores"
+      },
+      "final_macro": {
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 90,
+        "technical_reasoning": [
+          "Precio < EMA20",
+          "Macro RISK_OFF (Presión)"
+        ],
+        "entry_ideal": 46400.4609375,
+        "stop_loss_technical": 47420.43359375,
+        "target_1": 44870.50195312,
+        "target_2": 43340.54296875,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
