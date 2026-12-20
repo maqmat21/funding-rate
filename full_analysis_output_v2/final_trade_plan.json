@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-19T23:07:41.557804+00:00",
+    "generated_at_utc": "2026-12-20T01:50:19.626904+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -23,36 +23,36 @@
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
     "A 72-Year-Old Retired Lineman in Grand Rapids Bought a $100 Savings Bond Every Payday for 10 Years and Never Cashed One. They’re Worth $48,139, All 261 Have Stopped Paying Interest, and Waiting Has Cost Him About $9,300",
-    "Charlie Munger Said ‘The Mungers Are Different’ When Warren Buffett Chose an Index Fund for His Wife. Here’s Which Rule Fits a 71-Year-Old Husband With $600,000 in One Stock",
-    "McDonald's Paid Its First Dividend as a Dividend King. Is the Stock a Buy Before 2027?",
-    "Americans Fall Into 4 Retirement Buckets—Which One Are You In?",
-    "He Pulls $2 Million From His 401(k) to Buy a Florida Waterfront Home Near Billionaires and Bulldozes It Just for the Dock. The IRS Takes Nothing From His Withdrawal",
+    "After a deep freeze, the housing market may finally be cracking and is now flashing warning signs for the economy: ‘This should be a 5-alarm fire’",
     "She Taught First Grade in Connecticut for 35 Years and Told Her Lawyers Her Estate Was Worth About $40,000. When She Died at 87, It Took Them Two Years to Find It All: About $6 Million",
+    "Americans Fall Into 4 Retirement Buckets—Which One Are You In?",
+    "Charlie Munger Said ‘The Mungers Are Different’ When Warren Buffett Chose an Index Fund for His Wife. Here’s Which Rule Fits a 71-Year-Old Husband With $600,000 in One Stock",
+    "He Pulls $2 Million From His 401(k) to Buy a Florida Waterfront Home Near Billionaires and Bulldozes It Just for the Dock. The IRS Takes Nothing From His Withdrawal",
     "Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 47142.26953125,
-        "perp_last_price": 47142.26953125,
-        "mark_price": 47142.26953125,
-        "index_price": 47142.26953125,
+        "spot_price": 46931.44921875,
+        "perp_last_price": 46931.44921875,
+        "mark_price": 46931.44921875,
+        "index_price": 46931.44921875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 90,
         "technical_reasoning": [
-          "Precio > EMA20",
+          "Precio < EMA20",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 47142.26953125,
-        "stop_loss_technical": 46435.13548828,
-        "target_1": 48202.9705957,
-        "target_2": 49263.67166016,
+        "entry_ideal": 46931.44921875,
+        "stop_loss_technical": 47419.078125,
+        "target_1": 46200.00585938,
+        "target_2": 45468.5625,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
@@ -61,13 +61,12 @@
         "probability_pct": 45,
         "technical_reasoning": [
           "Precio > EMA20",
-          "RSI Bull",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 47142.26953125,
-        "stop_loss_technical": 46435.13548828,
-        "target_1": 48202.9705957,
-        "target_2": 49263.67166016,
+        "entry_ideal": 46931.44921875,
+        "stop_loss_technical": 46227.47748047,
+        "target_1": 47987.40682617,
+        "target_2": 49043.36443359,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
