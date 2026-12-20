@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-20T17:47:01.502013+00:00",
+    "generated_at_utc": "2026-12-20T20:46:55.277123+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -22,37 +22,38 @@
   },
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
-    "A 72-Year-Old Retired Lineman in Grand Rapids Bought a $100 Savings Bond Every Payday for 10 Years and Never Cashed One. They’re Worth $48,139, All 261 Have Stopped Paying Interest, and Waiting Has Cost Him About $9,300",
+    "Elon Musk joins Trump's former AI czar in slamming Warren Buffett's will. His wife and kids got 0.1% of his $160B riches",
     "Kevin O’Leary reveals how average Americans can live off $500,000 while doing ‘nothing else’ — Ready to retire in 2027?",
-    "Fidelity points IRA owners to a $111,000 tax break before Dec. 31",
     "Millionaires in America: How common is it to have a 7-figure net worth?",
-    "He Pulls $2 Million From His 401(k) to Buy a Florida Waterfront Home Near Billionaires and Bulldozes It Just for the Dock. The IRS Takes Nothing From His Withdrawal",
     "Americans Fall Into 4 Retirement Buckets—Which One Are You In?",
+    "Fidelity points IRA owners to a $111,000 tax break before Dec. 31",
+    "He Pulls $2 Million From His 401(k) to Buy a Florida Waterfront Home Near Billionaires and Bulldozes It Just for the Dock. The IRS Takes Nothing From His Withdrawal",
     "She Taught First Grade in Connecticut for 35 Years and Told Her Lawyers Her Estate Was Worth About $40,000. When She Died at 87, It Took Them Two Years to Find It All: About $6 Million"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 46763.109375,
-        "perp_last_price": 46763.109375,
-        "mark_price": 46763.109375,
-        "index_price": 46763.109375,
+        "spot_price": 46722.890625,
+        "perp_last_price": 46722.890625,
+        "mark_price": 46722.890625,
+        "index_price": 46722.890625,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 95,
         "technical_reasoning": [
-          "Precio > EMA20",
+          "Precio < EMA20",
+          "RSI Bear",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 46761.48828125,
-        "stop_loss_technical": 46060.06595703,
-        "target_1": 47813.62176758,
-        "target_2": 48865.75525391,
+        "entry_ideal": 46724.25,
+        "stop_loss_technical": 47374.91015625,
+        "target_1": 45748.25976562,
+        "target_2": 44772.26953125,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
@@ -63,10 +64,10 @@
           "Precio > EMA20",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 46763.109375,
-        "stop_loss_technical": 46061.66273438,
-        "target_1": 47815.27933594,
-        "target_2": 48867.44929687,
+        "entry_ideal": 46722.890625,
+        "stop_loss_technical": 46022.04726562,
+        "target_1": 47774.15566406,
+        "target_2": 48825.42070312,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
