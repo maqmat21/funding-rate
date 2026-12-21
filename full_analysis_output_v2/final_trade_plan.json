@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-20T23:54:39.411499+00:00",
+    "generated_at_utc": "2026-12-21T02:55:13.880995+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,7 +11,7 @@
     "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 106.347,
+        "price": 106.325,
         "trend": "alcista"
       },
       "US10Y": {
@@ -24,50 +24,51 @@
     "News from the Yahoo Finance Network",
     "Elon Musk joins Trump's former AI czar in slamming Warren Buffett's will. His wife and kids got 0.1% of his $160B riches",
     "Kevin O’Leary reveals how average Americans can live off $500,000 while doing ‘nothing else’ — Ready to retire in 2027?",
-    "Millionaires in America: How common is it to have a 7-figure net worth?",
     "She Taught First Grade in Connecticut for 35 Years and Told Her Lawyers Her Estate Was Worth About $40,000. When She Died at 87, It Took Them Two Years to Find It All: About $6 Million",
+    "Millionaires in America: How common is it to have a 7-figure net worth?",
     "Americans Fall Into 4 Retirement Buckets—Which One Are You In?",
     "Charlie Munger Said ‘The Mungers Are Different’ When Warren Buffett Chose an Index Fund for His Wife. Here’s Which Rule Fits a 71-Year-Old Husband With $600,000 in One Stock",
-    "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
+    "After a deep freeze, the housing market may finally be cracking and is now flashing warning signs for the economy: ‘This should be a 5-alarm fire’"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 46400.4609375,
-        "perp_last_price": 46400.4609375,
-        "mark_price": 46400.4609375,
-        "index_price": 46400.4609375,
+        "spot_price": 45657.3515625,
+        "perp_last_price": 45657.3515625,
+        "mark_price": 45657.3515625,
+        "index_price": 45657.3515625,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 95,
         "technical_reasoning": [
-          "Precio > EMA20",
-          "RSI Bull",
+          "Precio < EMA20",
+          "RSI Bear",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 46400.4609375,
-        "stop_loss_technical": 45704.45402344,
-        "target_1": 47444.47130859,
-        "target_2": 48488.48167969,
+        "entry_ideal": 45641.5390625,
+        "stop_loss_technical": 47374.91015625,
+        "target_1": 43041.48242188,
+        "target_2": 40441.42578125,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
         "semaphore": "verde",
         "bias": "short",
-        "probability_pct": 90,
+        "probability_pct": 95,
         "technical_reasoning": [
           "Precio < EMA20",
+          "RSI Bear",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 46400.4609375,
+        "entry_ideal": 45657.3515625,
         "stop_loss_technical": 47420.43359375,
-        "target_1": 44870.50195312,
-        "target_2": 43340.54296875,
+        "target_1": 43012.72851562,
+        "target_2": 40368.10546875,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
