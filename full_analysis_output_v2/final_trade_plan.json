@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-21T09:51:26.068606+00:00",
+    "generated_at_utc": "2026-12-21T19:35:38.477140+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,48 +11,47 @@
     "macro_score": 50,
     "assets": {
       "DXY": {
-        "price": 106.233,
+        "price": 106.193,
         "trend": "bajista"
       },
       "US10Y": {
-        "price": 4.979,
+        "price": 5.013,
         "trend": "alcista"
       }
     }
   },
   "events_considered_titles": [
-    "U.S. markets open in 4h 39m",
+    "U.S. markets close in 1h 26m",
     "News from the Yahoo Finance Network",
-    "Elon Musk joins Trump's former AI czar in slamming Warren Buffett's will. His wife and kids got 0.1% of his $160B riches",
-    "She Taught First Grade in Connecticut for 35 Years and Told Her Lawyers Her Estate Was Worth About $40,000. When She Died at 87, It Took Them Two Years to Find It All: About $6 Million",
     "Millionaires in America: How common is it to have a 7-figure net worth?",
+    "Elon Musk joins Trump's former AI czar in slamming Warren Buffett's will. His wife and kids got 0.1% of his $160B riches",
+    "At 65 To 74, You're Wealthier Than Most If Your Household Net Worth Tops This Number",
+    "The Maximum Social Security Check Hits $5,358 in 2027, and Here's Why Almost No One Gets It",
     "Kevin O’Leary reveals how average Americans can live off $500,000 while doing ‘nothing else’ — Ready to retire in 2027?",
-    "The Stock Market Is Doing Something Right Now That Hasn't Been Witnessed in 85 Years, and History Says a Big Move Is Imminent",
-    "Fidelity points IRA owners to a $111,000 tax break before Dec. 31"
+    "Mortgage rate predictions for the next 5 years: What buyers can expect"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 45326.26171875,
-        "perp_last_price": 45326.26171875,
-        "mark_price": 45326.26171875,
-        "index_price": 45326.26171875,
+        "spot_price": 44750.76953125,
+        "perp_last_price": 44750.76953125,
+        "mark_price": 44750.76953125,
+        "index_price": 44750.76953125,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
+        "semaphore": "amarillo",
         "bias": "short",
-        "probability_pct": 74,
+        "probability_pct": 66,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear"
+          "Precio < EMA20"
         ],
-        "entry_ideal": 45325.640625,
-        "stop_loss_technical": 47049.01171875,
-        "target_1": 42740.58398438,
-        "target_2": 40155.52734375,
+        "entry_ideal": 44750.78125,
+        "stop_loss_technical": 46435.75,
+        "target_1": 42223.328125,
+        "target_2": 39695.875,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
@@ -63,10 +62,10 @@
           "Precio < EMA20",
           "RSI Bear"
         ],
-        "entry_ideal": 45326.26171875,
+        "entry_ideal": 44750.76953125,
         "stop_loss_technical": 47420.43359375,
-        "target_1": 42185.00390625,
-        "target_2": 39043.74609375,
+        "target_1": 40746.2734375,
+        "target_2": 36741.77734375,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
