@@ -1,71 +1,74 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-21T19:35:38.477140+00:00",
+    "generated_at_utc": "2026-12-22T01:48:54.143826+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
     ]
   },
   "macro_context_auto": {
-    "macro_bias": "NEUTRAL",
-    "macro_score": 50,
+    "macro_bias": "RISK_OFF",
+    "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 106.193,
-        "trend": "bajista"
+        "price": 106.232,
+        "trend": "alcista"
       },
       "US10Y": {
-        "price": 5.013,
+        "price": 5.01,
         "trend": "alcista"
       }
     }
   },
   "events_considered_titles": [
-    "U.S. markets close in 1h 26m",
     "News from the Yahoo Finance Network",
-    "Millionaires in America: How common is it to have a 7-figure net worth?",
+    "Mark Cuban Kept $2 Million After Selling His First Company in 1990 and Told His Broker to Invest It ‘as if I Were 60 Years Old.’ The Same Bonds, Utilities and Blue Chips Pay a 60-Year-Old With $2 Million About $62,000 a Year Now",
+    "Bill Gates Said Leaving Kids Massive Amounts of Money ‘Is Not a Favor to Them.’ Here’s His Test for a 72-Year-Old With $1 Million and Two Grown Children",
     "Elon Musk joins Trump's former AI czar in slamming Warren Buffett's will. His wife and kids got 0.1% of his $160B riches",
     "At 65 To 74, You're Wealthier Than Most If Your Household Net Worth Tops This Number",
     "The Maximum Social Security Check Hits $5,358 in 2027, and Here's Why Almost No One Gets It",
     "Kevin O’Leary reveals how average Americans can live off $500,000 while doing ‘nothing else’ — Ready to retire in 2027?",
-    "Mortgage rate predictions for the next 5 years: What buyers can expect"
+    "A 69-Year-Old Retiree Bought 93 Gold Coins in Her IRA for About $100,000 in 2016. They’re Now Worth About $343,000, and Her Required Withdrawals Can Come Out in Coins"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 44750.76953125,
-        "perp_last_price": 44750.76953125,
-        "mark_price": 44750.76953125,
-        "index_price": 44750.76953125,
+        "spot_price": 44960.19921875,
+        "perp_last_price": 44960.19921875,
+        "mark_price": 44960.19921875,
+        "index_price": 44960.19921875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "amarillo",
-        "bias": "short",
-        "probability_pct": 66,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Precio < EMA20"
+          "Precio > EMA20",
+          "RSI Bull",
+          "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 44750.78125,
-        "stop_loss_technical": 46435.75,
-        "target_1": 42223.328125,
-        "target_2": 39695.875,
+        "entry_ideal": 44987.9296875,
+        "stop_loss_technical": 44313.11074219,
+        "target_1": 46000.15810547,
+        "target_2": 47012.38652344,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
         "semaphore": "verde",
         "bias": "short",
-        "probability_pct": 74,
+        "probability_pct": 95,
         "technical_reasoning": [
           "Precio < EMA20",
-          "RSI Bear"
+          "RSI Bear",
+          "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 44750.76953125,
+        "entry_ideal": 44960.19921875,
         "stop_loss_technical": 47420.43359375,
-        "target_1": 40746.2734375,
-        "target_2": 36741.77734375,
+        "target_1": 41269.84765625,
+        "target_2": 37579.49609375,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
@@ -80,29 +83,31 @@
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 74,
         "technical_reasoning": [
+          "Macro RISK_OFF (Presión)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
-        "stop_loss_technical": 0.11032,
-        "target_1": 0.11452,
-        "target_2": 0.11704,
+        "stop_loss_technical": 0.11368,
+        "target_1": 0.10948,
+        "target_2": 0.10696,
         "note": "Operativa adaptativa basada en contexto macro"
       },
       "final_macro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 74,
         "technical_reasoning": [
+          "Macro RISK_OFF (Presión)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
-        "stop_loss_technical": 0.11032,
-        "target_1": 0.11452,
-        "target_2": 0.11704,
+        "stop_loss_technical": 0.11368,
+        "target_1": 0.10948,
+        "target_2": 0.10696,
         "note": "Operativa adaptativa basada en contexto macro"
       }
     }
