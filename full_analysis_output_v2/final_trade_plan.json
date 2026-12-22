@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-22T15:36:34.376941+00:00",
+    "generated_at_utc": "2026-12-22T21:00:26.600441+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,33 +11,33 @@
     "macro_score": 50,
     "assets": {
       "DXY": {
-        "price": 106.06,
+        "price": 106.125,
         "trend": "bajista"
       },
       "US10Y": {
-        "price": 5.013,
+        "price": 5.011,
         "trend": "alcista"
       }
     }
   },
   "events_considered_titles": [
-    "U.S. markets close in 5h 24m",
     "News from the Yahoo Finance Network",
-    "Mark Cuban Kept $2 Million After Selling His First Company in 1990 and Told His Broker to Invest It 'as if I Were 60 Years Old.'",
+    "Bankrupt burger franchisee closes 93 locations, then sells 215",
     "Charlie Munger Once Said He and Warren Buffett Wouldn’t Build Berkshire if They Started at 30 Today. ‘You Don’t Have to Climb This Mountain Four Times.’",
+    "How Wall Street legend Carl Icahn lost most of his $25B fortune — and the disastrous bets behind his downfall",
+    "Mark Cuban Kept $2 Million After Selling His First Company in 1990 and Told His Broker to Invest It 'as if I Were 60 Years Old.'",
     "He Inherited A House In Normandy, And Found 100 Kilos Of Gold Hidden Inside. He Reportedly Owed France 45%. Here’s What The IRS Would Take If An American Heir Found The Stash In Florida",
-    "Bill Gates Said Leaving Kids Massive Amounts of Money ‘Is Not a Favor to Them.’ Here’s His Test for a 72-Year-Old With $1 Million and Two Grown Children",
-    "At 65 To 74, You're Wealthier Than Most If Your Household Net Worth Tops This Number",
-    "IRS issues major update for 70M Americans before Christmas: The ‘largest thing ever done in the history of the country’"
+    "IRS issues major update for 70M Americans before Christmas: The ‘largest thing ever done in the history of the country’",
+    "Want a new $1,000 tax deduction? Act by Dec. 31"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 45470.30859375,
-        "perp_last_price": 45470.30859375,
-        "mark_price": 45470.30859375,
-        "index_price": 45470.30859375,
+        "spot_price": 46898.66015625,
+        "perp_last_price": 46898.66015625,
+        "mark_price": 46898.66015625,
+        "index_price": 46898.66015625,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
@@ -49,23 +49,24 @@
           "Precio > EMA20",
           "RSI Bull"
         ],
-        "entry_ideal": 45475.80078125,
-        "stop_loss_technical": 44483.7109375,
-        "target_1": 46963.93554688,
-        "target_2": 48452.0703125,
+        "entry_ideal": 46898.66015625,
+        "stop_loss_technical": 44603.3984375,
+        "target_1": 50341.55273438,
+        "target_2": 53784.4453125,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "amarillo",
+        "semaphore": "verde",
         "bias": "long",
-        "probability_pct": 66,
+        "probability_pct": 74,
         "technical_reasoning": [
-          "Precio > EMA20"
+          "Precio > EMA20",
+          "RSI Bull"
         ],
-        "entry_ideal": 45470.30859375,
+        "entry_ideal": 46898.66015625,
         "stop_loss_technical": 43817.8203125,
-        "target_1": 47949.04101562,
-        "target_2": 50427.7734375,
+        "target_1": 51519.91992188,
+        "target_2": 56141.1796875,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
