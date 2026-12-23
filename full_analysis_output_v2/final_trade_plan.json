@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-22T21:00:26.600441+00:00",
+    "generated_at_utc": "2026-12-23T01:05:38.370005+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,7 +11,7 @@
     "macro_score": 50,
     "assets": {
       "DXY": {
-        "price": 106.125,
+        "price": 106.119,
         "trend": "bajista"
       },
       "US10Y": {
@@ -23,36 +23,36 @@
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
     "Bankrupt burger franchisee closes 93 locations, then sells 215",
+    "Retirees Need About $41,000 a Year to Be Middle Class, and Here’s the Number in Your State",
     "Charlie Munger Once Said He and Warren Buffett Wouldn’t Build Berkshire if They Started at 30 Today. ‘You Don’t Have to Climb This Mountain Four Times.’",
-    "How Wall Street legend Carl Icahn lost most of his $25B fortune — and the disastrous bets behind his downfall",
-    "Mark Cuban Kept $2 Million After Selling His First Company in 1990 and Told His Broker to Invest It 'as if I Were 60 Years Old.'",
+    "AbbVie (ABBV) Raises Its Dividend 5.2% as Humira Sales Fall 31%",
     "He Inherited A House In Normandy, And Found 100 Kilos Of Gold Hidden Inside. He Reportedly Owed France 45%. Here’s What The IRS Would Take If An American Heir Found The Stash In Florida",
-    "IRS issues major update for 70M Americans before Christmas: The ‘largest thing ever done in the history of the country’",
-    "Want a new $1,000 tax deduction? Act by Dec. 31"
+    "Mark Cuban Kept $2 Million After Selling His First Company in 1990 and Told His Broker to Invest It 'as if I Were 60 Years Old.'",
+    "In the Late 1970s, a Young Reporter Lived in His Ford Fairmont and Says He Still Put $100 a Month Into a Mutual Fund. His Name Was Jim Cramer, and Decades Later He Said He’d Never Taken Out a Dime"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 46898.66015625,
-        "perp_last_price": 46898.66015625,
-        "mark_price": 46898.66015625,
-        "index_price": 46898.66015625,
+        "spot_price": 47396.4296875,
+        "perp_last_price": 47396.4296875,
+        "mark_price": 47396.4296875,
+        "index_price": 47396.4296875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
         "semaphore": "verde",
-        "bias": "long",
+        "bias": "short",
         "probability_pct": 74,
         "technical_reasoning": [
-          "Precio > EMA20",
-          "RSI Bull"
+          "Precio < EMA20",
+          "RSI Bear"
         ],
-        "entry_ideal": 46898.66015625,
-        "stop_loss_technical": 44603.3984375,
-        "target_1": 50341.55273438,
-        "target_2": 53784.4453125,
+        "entry_ideal": 47384.87109375,
+        "stop_loss_technical": 48077.26953125,
+        "target_1": 46346.2734375,
+        "target_2": 45307.67578125,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
@@ -63,10 +63,10 @@
           "Precio > EMA20",
           "RSI Bull"
         ],
-        "entry_ideal": 46898.66015625,
-        "stop_loss_technical": 43817.8203125,
-        "target_1": 51519.91992188,
-        "target_2": 56141.1796875,
+        "entry_ideal": 47396.4296875,
+        "stop_loss_technical": 44472.08984375,
+        "target_1": 51782.93945312,
+        "target_2": 56169.44921875,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
