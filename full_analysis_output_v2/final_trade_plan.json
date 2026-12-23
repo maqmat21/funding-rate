@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-23T07:05:32.618630+00:00",
+    "generated_at_utc": "2026-12-23T14:46:44.244655+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,64 +11,63 @@
     "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 106.316,
+        "price": 106.401,
         "trend": "alcista"
       },
       "US10Y": {
-        "price": 5.011,
+        "price": 5.016,
         "trend": "alcista"
       }
     }
   },
   "events_considered_titles": [
-    "U.S. markets open in 7h 25m",
+    "U.S. markets close in 6h 14m",
     "News from the Yahoo Finance Network",
-    "Retirees Need About $41,000 a Year to Be Middle Class, and Here’s the Number in Your State",
+    "An Iowa Mother’s Trust Split Her Money Evenly Between Her Two Children. Three Days Later, Her Daughter Took Her to the Bank, and Several Accounts Were Changed to Go to the Daughter Alone. Here’s Why the Trust Couldn’t Stop It",
     "Bankrupt burger franchisee closes 93 locations, then sells 215",
-    "This billionaire sold Christmas cards door-to-door and faced homelessness twice—now he’s worth $3 billion",
-    "‘Buy the home you can afford’: Kevin O’Leary doubles down on telling $140,000 couples to think smaller",
     "Charlie Munger Once Said He and Warren Buffett Wouldn’t Build Berkshire if They Started at 30 Today. ‘You Don’t Have to Climb This Mountain Four Times.’",
-    "Warren Buffett’s 4 most ruthless ‘backroom’ moves no one talks about. Use each cold and calculated tactic to get rich"
+    "Retirees Need About $41,000 a Year to Be Middle Class, and Here’s the Number in Your State",
+    "He Inherited A House In Normandy, And Found 100 Kilos Of Gold Hidden Inside. He Reportedly Owed France 45%. Here’s What The IRS Would Take If An American Heir Found The Stash In Florida",
+    "‘Buy the home you can afford’: Kevin O’Leary doubles down on telling $140,000 couples to think smaller"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 47264.421875,
-        "perp_last_price": 47264.421875,
-        "mark_price": 47264.421875,
-        "index_price": 47264.421875,
+        "spot_price": 46561.75,
+        "perp_last_price": 46561.75,
+        "mark_price": 46561.75,
+        "index_price": 46561.75,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 95,
         "technical_reasoning": [
-          "Precio > EMA20",
-          "RSI Bull",
+          "Precio < EMA20",
+          "RSI Bear",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 47260.26953125,
-        "stop_loss_technical": 46551.36548828,
-        "target_1": 48323.6255957,
-        "target_2": 49386.98166016,
+        "entry_ideal": 46539.55859375,
+        "stop_loss_technical": 49473.3984375,
+        "target_1": 42138.79882812,
+        "target_2": 37738.0390625,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 90,
         "technical_reasoning": [
-          "Precio > EMA20",
-          "RSI Bull",
+          "Precio < EMA20",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 47264.421875,
-        "stop_loss_technical": 46555.45554687,
-        "target_1": 48327.87136719,
-        "target_2": 49391.32085938,
+        "entry_ideal": 46561.75,
+        "stop_loss_technical": 49483.32421875,
+        "target_1": 42179.38867188,
+        "target_2": 37797.02734375,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
