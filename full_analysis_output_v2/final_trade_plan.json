@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-23T01:05:38.370005+00:00",
+    "generated_at_utc": "2026-12-23T07:05:32.618630+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
     ]
   },
   "macro_context_auto": {
-    "macro_bias": "NEUTRAL",
-    "macro_score": 50,
+    "macro_bias": "RISK_OFF",
+    "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 106.119,
-        "trend": "bajista"
+        "price": 106.316,
+        "trend": "alcista"
       },
       "US10Y": {
         "price": 5.011,
@@ -21,52 +21,54 @@
     }
   },
   "events_considered_titles": [
+    "U.S. markets open in 7h 25m",
     "News from the Yahoo Finance Network",
-    "Bankrupt burger franchisee closes 93 locations, then sells 215",
     "Retirees Need About $41,000 a Year to Be Middle Class, and Here’s the Number in Your State",
+    "Bankrupt burger franchisee closes 93 locations, then sells 215",
+    "This billionaire sold Christmas cards door-to-door and faced homelessness twice—now he’s worth $3 billion",
+    "‘Buy the home you can afford’: Kevin O’Leary doubles down on telling $140,000 couples to think smaller",
     "Charlie Munger Once Said He and Warren Buffett Wouldn’t Build Berkshire if They Started at 30 Today. ‘You Don’t Have to Climb This Mountain Four Times.’",
-    "AbbVie (ABBV) Raises Its Dividend 5.2% as Humira Sales Fall 31%",
-    "He Inherited A House In Normandy, And Found 100 Kilos Of Gold Hidden Inside. He Reportedly Owed France 45%. Here’s What The IRS Would Take If An American Heir Found The Stash In Florida",
-    "Mark Cuban Kept $2 Million After Selling His First Company in 1990 and Told His Broker to Invest It 'as if I Were 60 Years Old.'",
-    "In the Late 1970s, a Young Reporter Lived in His Ford Fairmont and Says He Still Put $100 a Month Into a Mutual Fund. His Name Was Jim Cramer, and Decades Later He Said He’d Never Taken Out a Dime"
+    "Warren Buffett’s 4 most ruthless ‘backroom’ moves no one talks about. Use each cold and calculated tactic to get rich"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 47396.4296875,
-        "perp_last_price": 47396.4296875,
-        "mark_price": 47396.4296875,
-        "index_price": 47396.4296875,
+        "spot_price": 47264.421875,
+        "perp_last_price": 47264.421875,
+        "mark_price": 47264.421875,
+        "index_price": 47264.421875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 74,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear"
+          "Precio > EMA20",
+          "RSI Bull",
+          "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 47384.87109375,
-        "stop_loss_technical": 48077.26953125,
-        "target_1": 46346.2734375,
-        "target_2": 45307.67578125,
+        "entry_ideal": 47260.26953125,
+        "stop_loss_technical": 46551.36548828,
+        "target_1": 48323.6255957,
+        "target_2": 49386.98166016,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "verde",
-        "bias": "long",
-        "probability_pct": 74,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
           "Precio > EMA20",
-          "RSI Bull"
+          "RSI Bull",
+          "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 47396.4296875,
-        "stop_loss_technical": 44472.08984375,
-        "target_1": 51782.93945312,
-        "target_2": 56169.44921875,
+        "entry_ideal": 47264.421875,
+        "stop_loss_technical": 46555.45554687,
+        "target_1": 48327.87136719,
+        "target_2": 49391.32085938,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
@@ -81,29 +83,31 @@
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 74,
         "technical_reasoning": [
+          "Macro RISK_OFF (Presión)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
-        "stop_loss_technical": 0.11032,
-        "target_1": 0.11452,
-        "target_2": 0.11704,
+        "stop_loss_technical": 0.11368,
+        "target_1": 0.10948,
+        "target_2": 0.10696,
         "note": "Operativa adaptativa basada en contexto macro"
       },
       "final_macro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 74,
         "technical_reasoning": [
+          "Macro RISK_OFF (Presión)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
-        "stop_loss_technical": 0.11032,
-        "target_1": 0.11452,
-        "target_2": 0.11704,
+        "stop_loss_technical": 0.11368,
+        "target_1": 0.10948,
+        "target_2": 0.10696,
         "note": "Operativa adaptativa basada en contexto macro"
       }
     }
