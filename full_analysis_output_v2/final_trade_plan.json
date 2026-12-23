@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-23T14:46:44.244655+00:00",
+    "generated_at_utc": "2026-12-23T20:14:02.836282+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,52 +11,37 @@
     "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 106.401,
+        "price": 106.375,
         "trend": "alcista"
       },
       "US10Y": {
-        "price": 5.016,
+        "price": 5.028,
         "trend": "alcista"
       }
     }
   },
   "events_considered_titles": [
-    "U.S. markets close in 6h 14m",
     "News from the Yahoo Finance Network",
     "An Iowa Mother’s Trust Split Her Money Evenly Between Her Two Children. Three Days Later, Her Daughter Took Her to the Bank, and Several Accounts Were Changed to Go to the Daughter Alone. Here’s Why the Trust Couldn’t Stop It",
-    "Bankrupt burger franchisee closes 93 locations, then sells 215",
-    "Charlie Munger Once Said He and Warren Buffett Wouldn’t Build Berkshire if They Started at 30 Today. ‘You Don’t Have to Climb This Mountain Four Times.’",
+    "He Signs Over His $4 Million Ranch at 84 as Dementia Takes Hold. A Judge Throws Out the Deal, and That Erases a Medicaid Penalty That Would Have Outlived Him",
     "Retirees Need About $41,000 a Year to Be Middle Class, and Here’s the Number in Your State",
-    "He Inherited A House In Normandy, And Found 100 Kilos Of Gold Hidden Inside. He Reportedly Owed France 45%. Here’s What The IRS Would Take If An American Heir Found The Stash In Florida",
-    "‘Buy the home you can afford’: Kevin O’Leary doubles down on telling $140,000 couples to think smaller"
+    "This billionaire sold Christmas cards door-to-door and faced homelessness twice—now he’s worth $3 billion",
+    "‘Buy the home you can afford’: Kevin O’Leary doubles down on telling $140,000 couples to think smaller",
+    "Treasuries Are Yielding Nearly 5%. Why Would Anyone Still Buy Dividend Stocks in 2027?",
+    "Warren Buffett’s 4 most ruthless ‘backroom’ moves no one talks about. Use each cold and calculated tactic to get rich"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 46561.75,
-        "perp_last_price": 46561.75,
-        "mark_price": 46561.75,
-        "index_price": 46561.75,
+        "spot_price": 47033.94921875,
+        "perp_last_price": 47033.94921875,
+        "mark_price": 47033.94921875,
+        "index_price": 47033.94921875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 95,
-        "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear",
-          "Macro RISK_OFF (Presión)"
-        ],
-        "entry_ideal": 46539.55859375,
-        "stop_loss_technical": 49473.3984375,
-        "target_1": 42138.79882812,
-        "target_2": 37738.0390625,
-        "note": "Operativa adaptativa basada en indicadores"
-      },
-      "final_macro": {
         "semaphore": "verde",
         "bias": "short",
         "probability_pct": 90,
@@ -64,10 +49,24 @@
           "Precio < EMA20",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 46561.75,
-        "stop_loss_technical": 49483.32421875,
-        "target_1": 42179.38867188,
-        "target_2": 37797.02734375,
+        "entry_ideal": 47033.94921875,
+        "stop_loss_technical": 47534.26171875,
+        "target_1": 46283.48046875,
+        "target_2": 45533.01171875,
+        "note": "Operativa adaptativa basada en indicadores"
+      },
+      "final_macro": {
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
+        "technical_reasoning": [
+          "Precio > EMA20",
+          "Macro RISK_OFF (Presión)"
+        ],
+        "entry_ideal": 47033.94921875,
+        "stop_loss_technical": 46328.43998047,
+        "target_1": 48092.21307617,
+        "target_2": 49150.47693359,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
