@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-24T00:22:24.705336+00:00",
+    "generated_at_utc": "2026-12-24T06:28:46.378971+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
     ]
   },
   "macro_context_auto": {
-    "macro_bias": "RISK_OFF",
-    "macro_score": 80,
+    "macro_bias": "NEUTRAL",
+    "macro_score": 50,
     "assets": {
       "DXY": {
-        "price": 106.352,
-        "trend": "alcista"
+        "price": 106.262,
+        "trend": "bajista"
       },
       "US10Y": {
         "price": 5.028,
@@ -21,52 +21,52 @@
     }
   },
   "events_considered_titles": [
+    "U.S. markets open in 8h 2m",
     "News from the Yahoo Finance Network",
-    "An Iowa Mother’s Trust Split Her Money Evenly Between Her Two Children. Three Days Later, Her Daughter Took Her to the Bank, and Several Accounts Were Changed to Go to the Daughter Alone. Here’s Why the Trust Couldn’t Stop It",
-    "‘Rent forever, dude’: Mega-landlord Grant Cardone would tell his own kids to be tenants for life",
-    "He Signs Over His $4 Million Ranch at 84 as Dementia Takes Hold. A Judge Throws Out the Deal, and That Erases a Medicaid Penalty That Would Have Outlived Him",
+    "Mark Cuban Compared a Stock With No Dividend to a Baseball Card, Then Called Amazon His Biggest Holding. A 66-Year-Old Living on $1 Million of It Has Sold Shares Every Quarter Since 2022 to Get Paid",
+    "How Much Upper-Middle-Class Retirees Have Saved, According to Fed Data",
+    "Her Mother Bought 20 Gold Coins for About $14,250 as Stocks Crashed in 2008 and Hid Them in the Freezer. Her 67-Year-Old Daughter Found Them Worth About $73,000, and the Gain From Her Lifetime Will Never Be Taxed",
     "LeBron James Turned Down a $10 Million Reebok Check at 18 and Later Said He ‘Still Can’t Believe’ It. The Nike Deal He Chose Became a Contract for Life, and Nike Reportedly Just Weighed Ending It",
-    "He Took $300,000 From GM Instead of a Monthly Pension Check. At 88 He Was Ringing Up Groceries Five Days a Week, Until Strangers Sent Him $1.7 Million",
-    "Beloved pizza chain files Chapter 11 bankruptcy to cut high debt",
-    "This billionaire sold Christmas cards door-to-door and faced homelessness twice—now he’s worth $3 billion"
+    "‘Rent forever, dude’: Mega-investor Grant Cardone would tell his own kids to be tenants for life",
+    "An Iowa Mother’s Trust Split Her Money Evenly Between Her Two Children. Three Days Later, Her Daughter Took Her to the Bank, and Several Accounts Were Changed to Go to the Daughter Alone. Here’s Why the Trust Couldn’t Stop It"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 47030.16015625,
-        "perp_last_price": 47030.16015625,
-        "mark_price": 47030.16015625,
-        "index_price": 47030.16015625,
+        "spot_price": 47796.75,
+        "perp_last_price": 47796.75,
+        "mark_price": 47796.75,
+        "index_price": 47796.75,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "long",
+        "probability_pct": 74,
         "technical_reasoning": [
           "Precio > EMA20",
-          "Macro RISK_OFF (Presión)"
+          "RSI Bull"
         ],
-        "entry_ideal": 46996.62890625,
-        "stop_loss_technical": 46291.67947266,
-        "target_1": 48054.05305664,
-        "target_2": 49111.47720703,
+        "entry_ideal": 47785.9296875,
+        "stop_loss_technical": 46088.94921875,
+        "target_1": 50331.40039062,
+        "target_2": 52876.87109375,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "long",
+        "probability_pct": 74,
         "technical_reasoning": [
           "Precio > EMA20",
-          "Macro RISK_OFF (Presión)"
+          "RSI Bull"
         ],
-        "entry_ideal": 47030.16015625,
-        "stop_loss_technical": 46324.70775391,
-        "target_1": 48088.33875977,
-        "target_2": 49146.51736328,
+        "entry_ideal": 47796.75,
+        "stop_loss_technical": 44472.08984375,
+        "target_1": 52783.74023438,
+        "target_2": 57770.73046875,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
@@ -81,31 +81,29 @@
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 74,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Macro RISK_OFF (Presión)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
-        "stop_loss_technical": 0.11368,
-        "target_1": 0.10948,
-        "target_2": 0.10696,
+        "stop_loss_technical": 0.11032,
+        "target_1": 0.11452,
+        "target_2": 0.11704,
         "note": "Operativa adaptativa basada en contexto macro"
       },
       "final_macro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 74,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Macro RISK_OFF (Presión)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
-        "stop_loss_technical": 0.11368,
-        "target_1": 0.10948,
-        "target_2": 0.10696,
+        "stop_loss_technical": 0.11032,
+        "target_1": 0.11452,
+        "target_2": 0.11704,
         "note": "Operativa adaptativa basada en contexto macro"
       }
     }
