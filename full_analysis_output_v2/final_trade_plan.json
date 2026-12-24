@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-24T19:59:31.406111+00:00",
+    "generated_at_utc": "2026-12-24T23:54:34.560014+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -23,49 +23,50 @@
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
     "Warren Buffett Gave Each Family Member $10,000 in Hundred-Dollar Bills at Christmas, and His Former Daughter-in-Law Says They Spent It as Soon as They Got Home. Then One Year the Envelope Held Stock and a Letter. Here’s the Same Switch for a 70-Year-Old Who Gives His Two Children $10,000 Each",
-    "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Here's Why.",
     "An Iowa Mother’s Trust Split Her Money Evenly Between Her Two Children. Three Days Later, Her Daughter Took Her to the Bank, and Several Accounts Were Changed to Go to the Daughter Alone. Here’s Why the Trust Couldn’t Stop It",
     "The Income That Makes Retirees Upper Class, According to Census Data",
+    "Here's How Many Shares of Coca-Cola You'd Need for $10,000 in Yearly Dividends",
     "He Signs Over His $4 Million Ranch at 84 as Dementia Takes Hold. A Judge Throws Out the Deal, and That Erases a Medicaid Penalty That Would Have Outlived Him",
-    "Mark Cuban Compared a Stock With No Dividend to a Baseball Card, Then Called Amazon His Biggest Holding. A 66-Year-Old Living on $1 Million of It Has Sold Shares Every Quarter Since 2022 to Get Paid",
+    "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Here's Why.",
     "‘Rent forever, dude’: Mega-investor Grant Cardone would tell his own kids to be tenants for life"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 48352.12890625,
-        "perp_last_price": 48352.12890625,
-        "mark_price": 48352.12890625,
-        "index_price": 48352.12890625,
+        "spot_price": 49277.4296875,
+        "perp_last_price": 49277.4296875,
+        "mark_price": 49277.4296875,
+        "index_price": 49277.4296875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
         "semaphore": "verde",
-        "bias": "short",
+        "bias": "long",
         "probability_pct": 74,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear"
+          "Precio > EMA20",
+          "RSI Bull"
         ],
-        "entry_ideal": 48352.6015625,
-        "stop_loss_technical": 49919.21875,
-        "target_1": 46002.67578125,
-        "target_2": 43652.75,
+        "entry_ideal": 49278.609375,
+        "stop_loss_technical": 47075.0,
+        "target_1": 52584.0234375,
+        "target_2": 55889.4375,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "amarillo",
+        "semaphore": "verde",
         "bias": "long",
-        "probability_pct": 66,
+        "probability_pct": 74,
         "technical_reasoning": [
-          "Precio > EMA20"
+          "Precio > EMA20",
+          "RSI Bull"
         ],
-        "entry_ideal": 48352.12890625,
+        "entry_ideal": 49277.4296875,
         "stop_loss_technical": 44472.08984375,
-        "target_1": 54172.1875,
-        "target_2": 59992.24609375,
+        "target_1": 56485.43945312,
+        "target_2": 63693.44921875,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
