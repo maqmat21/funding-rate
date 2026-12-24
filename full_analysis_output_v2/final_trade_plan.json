@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-23T20:14:02.836282+00:00",
+    "generated_at_utc": "2026-12-24T00:22:24.705336+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,7 +11,7 @@
     "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 106.375,
+        "price": 106.352,
         "trend": "alcista"
       },
       "US10Y": {
@@ -23,36 +23,36 @@
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
     "An Iowa Mother’s Trust Split Her Money Evenly Between Her Two Children. Three Days Later, Her Daughter Took Her to the Bank, and Several Accounts Were Changed to Go to the Daughter Alone. Here’s Why the Trust Couldn’t Stop It",
+    "‘Rent forever, dude’: Mega-landlord Grant Cardone would tell his own kids to be tenants for life",
     "He Signs Over His $4 Million Ranch at 84 as Dementia Takes Hold. A Judge Throws Out the Deal, and That Erases a Medicaid Penalty That Would Have Outlived Him",
-    "Retirees Need About $41,000 a Year to Be Middle Class, and Here’s the Number in Your State",
-    "This billionaire sold Christmas cards door-to-door and faced homelessness twice—now he’s worth $3 billion",
-    "‘Buy the home you can afford’: Kevin O’Leary doubles down on telling $140,000 couples to think smaller",
-    "Treasuries Are Yielding Nearly 5%. Why Would Anyone Still Buy Dividend Stocks in 2027?",
-    "Warren Buffett’s 4 most ruthless ‘backroom’ moves no one talks about. Use each cold and calculated tactic to get rich"
+    "LeBron James Turned Down a $10 Million Reebok Check at 18 and Later Said He ‘Still Can’t Believe’ It. The Nike Deal He Chose Became a Contract for Life, and Nike Reportedly Just Weighed Ending It",
+    "He Took $300,000 From GM Instead of a Monthly Pension Check. At 88 He Was Ringing Up Groceries Five Days a Week, Until Strangers Sent Him $1.7 Million",
+    "Beloved pizza chain files Chapter 11 bankruptcy to cut high debt",
+    "This billionaire sold Christmas cards door-to-door and faced homelessness twice—now he’s worth $3 billion"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 47033.94921875,
-        "perp_last_price": 47033.94921875,
-        "mark_price": 47033.94921875,
-        "index_price": 47033.94921875,
+        "spot_price": 47030.16015625,
+        "perp_last_price": 47030.16015625,
+        "mark_price": 47030.16015625,
+        "index_price": 47030.16015625,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 90,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Precio < EMA20",
+          "Precio > EMA20",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 47033.94921875,
-        "stop_loss_technical": 47534.26171875,
-        "target_1": 46283.48046875,
-        "target_2": 45533.01171875,
+        "entry_ideal": 46996.62890625,
+        "stop_loss_technical": 46291.67947266,
+        "target_1": 48054.05305664,
+        "target_2": 49111.47720703,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
@@ -63,10 +63,10 @@
           "Precio > EMA20",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 47033.94921875,
-        "stop_loss_technical": 46328.43998047,
-        "target_1": 48092.21307617,
-        "target_2": 49150.47693359,
+        "entry_ideal": 47030.16015625,
+        "stop_loss_technical": 46324.70775391,
+        "target_1": 48088.33875977,
+        "target_2": 49146.51736328,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
