@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-25T17:39:46.664040+00:00",
+    "generated_at_utc": "2026-12-25T22:10:26.779111+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -15,7 +15,7 @@
         "trend": "bajista"
       },
       "US10Y": {
-        "price": 5.032,
+        "price": 5.028,
         "trend": "alcista"
       }
     }
@@ -23,49 +23,50 @@
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
     "Warren Buffett Gave Each Family Member $10,000 in Hundred-Dollar Bills at Christmas, and His Former Daughter-in-Law Says They Spent It as Soon as They Got Home. Then One Year the Envelope Held Stock and a Letter. Here’s the Same Switch for a 70-Year-Old Who Gives His Two Children $10,000 Each",
+    "Millionaires in America: How common is it to have a 7-figure net worth?",
     "Jim Cramer urges investors to ditch short-term gains: Protect your retirement future with these 3 core assets",
-    "Dad Is 74 and Keeps $600,000 in CDs at the Bank Down the Street for Less Than 2%. A 10-Year Treasury Pays About 5%, or $19,000 More a Year. He Says He Sleeps Fine. Is He Wrong?",
+    "She Shucked Oysters, Cut Her Own Hair and Bought Her Clothes at Thrift Stores. She Didn’t Start Investing Until Her Late 60s. When She Died in 2010, She Left $4.5 Million, Most of It for a Town Pool That Never Got Built",
     "The Income That Makes Retirees Upper Class, According to Census Data",
-    "They Quit Work at 38 in 1991 With $500,000. Thirty Years of Retirement Later, They Still Had About $1 Million",
-    "If a Bear Market Is Coming, History Says Investors Who Avoid This 1 Mistake Will Win Out",
-    "He Signs Over His $4 Million Ranch at 84 as Dementia Takes Hold. A Judge Throws Out the Deal, and That Erases a Medicaid Penalty That Would Have Outlived Him"
+    "A 74-Year-Old Widow in Fresno, California Put $250,000 in an S&P 500 Index Fund, Moved Across Town and Never Touched It. The State Sold Her Shares, and the $146,000 They Have Gained Since Is Gone",
+    "Morgan Stanley drops strong verdict on SpaceX stock after milestone"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 49339.55078125,
-        "perp_last_price": 49339.55078125,
-        "mark_price": 49339.55078125,
-        "index_price": 49339.55078125,
+        "spot_price": 50119.7109375,
+        "perp_last_price": 50119.7109375,
+        "mark_price": 50119.7109375,
+        "index_price": 50119.7109375,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
         "semaphore": "verde",
-        "bias": "short",
+        "bias": "long",
         "probability_pct": 74,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear"
+          "Precio > EMA20",
+          "RSI Bull"
         ],
-        "entry_ideal": 49339.55078125,
-        "stop_loss_technical": 50648.26953125,
-        "target_1": 47376.47265625,
-        "target_2": 45413.39453125,
+        "entry_ideal": 50112.3984375,
+        "stop_loss_technical": 49126.01171875,
+        "target_1": 51591.97851562,
+        "target_2": 53071.55859375,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "amarillo",
-        "bias": "short",
-        "probability_pct": 66,
+        "semaphore": "verde",
+        "bias": "long",
+        "probability_pct": 74,
         "technical_reasoning": [
-          "Precio < EMA20"
+          "Precio > EMA20",
+          "RSI Bull"
         ],
-        "entry_ideal": 49339.55078125,
-        "stop_loss_technical": 50648.26953125,
-        "target_1": 47376.47265625,
-        "target_2": 45413.39453125,
+        "entry_ideal": 50119.7109375,
+        "stop_loss_technical": 44472.08984375,
+        "target_1": 58591.14257812,
+        "target_2": 67062.57421875,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
