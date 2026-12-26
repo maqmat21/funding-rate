@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-26T08:42:25.017583+00:00",
+    "generated_at_utc": "2026-12-26T15:17:50.087944+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -22,51 +22,49 @@
   },
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
-    "Warren Buffett Gave Each Family Member $10,000 in Hundred-Dollar Bills at Christmas, and His Former Daughter-in-Law Says They Spent It as Soon as They Got Home. Then One Year the Envelope Held Stock and a Letter. Here’s the Same Switch for a 70-Year-Old Who Gives His Two Children $10,000 Each",
     "She Shucked Oysters, Cut Her Own Hair and Bought Her Clothes at Thrift Stores. She Didn’t Start Investing Until Her Late 60s. When She Died in 2010, She Left $4.5 Million, Most of It for a Town Pool That Never Got Built",
-    "Jim Cramer urges investors to ditch short-term gains: Protect your retirement future with these 3 core assets",
-    "Millionaires in America: How common is it to have a 7-figure net worth?",
-    "Taco Bell's former sister chain 'pretty much done' after closures",
+    "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027",
+    "MacKenzie Scott once worried about paying rent with ‘nickels’ from waitressing. She just gave away $1 billion in a single gift",
     "He Spots Ancient Ruins on Google Earth That Aren’t on Any Map and Pulls $250,000 From His 401(k) to Buy the Land. The First Thing He Digs Up Traps His Money in the Ground",
-    "Tesla's new $29,990 car comes with an expensive catch"
+    "Millionaires in America: How common is it to have a 7-figure net worth?",
+    "Will the Stock Market Crash Under President Donald Trump in 2027? History Weighs In With an Unpleasant Answer.",
+    "Still maxing out your 401(k)? Rich Americans are now seeking more ‘sophisticated’ options to stash cash for retirement"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 49055.23046875,
-        "perp_last_price": 49055.23046875,
-        "mark_price": 49055.23046875,
-        "index_price": 49055.23046875,
+        "spot_price": 49311.58984375,
+        "perp_last_price": 49311.58984375,
+        "mark_price": 49311.58984375,
+        "index_price": 49311.58984375,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
+        "semaphore": "amarillo",
         "bias": "short",
-        "probability_pct": 74,
+        "probability_pct": 66,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear"
+          "Precio < EMA20"
         ],
-        "entry_ideal": 49055.23046875,
-        "stop_loss_technical": 50247.1484375,
-        "target_1": 47267.35351562,
-        "target_2": 45479.4765625,
+        "entry_ideal": 49311.6015625,
+        "stop_loss_technical": 50219.62109375,
+        "target_1": 47949.57226562,
+        "target_2": 46587.54296875,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 74,
+        "semaphore": "amarillo",
+        "bias": "long",
+        "probability_pct": 66,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear"
+          "Precio > EMA20"
         ],
-        "entry_ideal": 49055.23046875,
-        "stop_loss_technical": 50651.15625,
-        "target_1": 46661.34179688,
-        "target_2": 44267.453125,
+        "entry_ideal": 49311.58984375,
+        "stop_loss_technical": 44620.375,
+        "target_1": 56348.41210938,
+        "target_2": 63385.234375,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
