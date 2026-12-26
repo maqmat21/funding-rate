@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-26T19:26:43.562681+00:00",
+    "generated_at_utc": "2026-12-26T22:54:47.116483+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -15,7 +15,7 @@
         "trend": "bajista"
       },
       "US10Y": {
-        "price": 5.032,
+        "price": 5.028,
         "trend": "alcista"
       }
     }
@@ -23,49 +23,49 @@
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
     "She Shucked Oysters, Cut Her Own Hair and Bought Her Clothes at Thrift Stores. She Didn’t Start Investing Until Her Late 60s. When She Died in 2010, She Left $4.5 Million, Most of It for a Town Pool That Never Got Built",
+    "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
+    "If I Were in My 50s, These 3 Dividend Kings Would Be the Core of My Portfolio",
     "MacKenzie Scott once worried about paying rent with ‘nickels’ from waitressing. She just gave away $1 billion in a single gift",
     "JPMorgan Wouldn’t Pay a Widow the $331 a Month From Her Late Husband’s Pension. She Fought for 13 Years. Then Two Strangers Read About Her and Sent a Check for the Whole $53,000",
     "He Lived Alone on 160 Acres in Illinois and Never Married. When He Died at 71, Most of His $1 Million Estate Went to Two TV Actors He Called His Friends. He’d Never Met Either One",
-    "He Spots Ancient Ruins on Google Earth That Aren’t on Any Map and Pulls $250,000 From His 401(k) to Buy the Land. The First Thing He Digs Up Traps His Money in the Ground",
-    "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027",
-    "Millionaires in America: How common is it to have a 7-figure net worth?"
+    "Taco Bell's former sister chain 'pretty much done' after closures"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 49426.96875,
-        "perp_last_price": 49426.96875,
-        "mark_price": 49426.96875,
-        "index_price": 49426.96875,
+        "spot_price": 49213.3203125,
+        "perp_last_price": 49213.3203125,
+        "mark_price": 49213.3203125,
+        "index_price": 49213.3203125,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
         "semaphore": "verde",
-        "bias": "short",
+        "bias": "long",
         "probability_pct": 74,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear"
+          "Precio > EMA20",
+          "RSI Bull"
         ],
-        "entry_ideal": 49426.96875,
-        "stop_loss_technical": 50074.171875,
-        "target_1": 48456.1640625,
-        "target_2": 47485.359375,
+        "entry_ideal": 49213.3203125,
+        "stop_loss_technical": 48661.58984375,
+        "target_1": 50040.91601562,
+        "target_2": 50868.51171875,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
         "semaphore": "amarillo",
-        "bias": "long",
+        "bias": "short",
         "probability_pct": 66,
         "technical_reasoning": [
-          "Precio > EMA20"
+          "Precio < EMA20"
         ],
-        "entry_ideal": 49426.96875,
-        "stop_loss_technical": 44620.375,
-        "target_1": 56636.859375,
-        "target_2": 63846.75,
+        "entry_ideal": 49213.3203125,
+        "stop_loss_technical": 50651.15625,
+        "target_1": 47056.56640625,
+        "target_2": 44899.8125,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
