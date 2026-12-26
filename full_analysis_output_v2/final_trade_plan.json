@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-26T02:16:54.140753+00:00",
+    "generated_at_utc": "2026-12-26T08:42:25.017583+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -24,48 +24,49 @@
     "News from the Yahoo Finance Network",
     "Warren Buffett Gave Each Family Member $10,000 in Hundred-Dollar Bills at Christmas, and His Former Daughter-in-Law Says They Spent It as Soon as They Got Home. Then One Year the Envelope Held Stock and a Letter. Here’s the Same Switch for a 70-Year-Old Who Gives His Two Children $10,000 Each",
     "She Shucked Oysters, Cut Her Own Hair and Bought Her Clothes at Thrift Stores. She Didn’t Start Investing Until Her Late 60s. When She Died in 2010, She Left $4.5 Million, Most of It for a Town Pool That Never Got Built",
-    "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
     "Jim Cramer urges investors to ditch short-term gains: Protect your retirement future with these 3 core assets",
-    "Tesla's new $29,990 car comes with an expensive catch",
     "Millionaires in America: How common is it to have a 7-figure net worth?",
-    "Morgan Stanley drops strong verdict on SpaceX stock after milestone"
+    "Taco Bell's former sister chain 'pretty much done' after closures",
+    "He Spots Ancient Ruins on Google Earth That Aren’t on Any Map and Pulls $250,000 From His 401(k) to Buy the Land. The First Thing He Digs Up Traps His Money in the Ground",
+    "Tesla's new $29,990 car comes with an expensive catch"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 49966.8515625,
-        "perp_last_price": 49966.8515625,
-        "mark_price": 49966.8515625,
-        "index_price": 49966.8515625,
+        "spot_price": 49055.23046875,
+        "perp_last_price": 49055.23046875,
+        "mark_price": 49055.23046875,
+        "index_price": 49055.23046875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "amarillo",
-        "bias": "long",
-        "probability_pct": 66,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 74,
         "technical_reasoning": [
-          "Precio > EMA20"
+          "Precio < EMA20",
+          "RSI Bear"
         ],
-        "entry_ideal": 49966.8515625,
-        "stop_loss_technical": 49129.01171875,
-        "target_1": 51223.61132812,
-        "target_2": 52480.37109375,
+        "entry_ideal": 49055.23046875,
+        "stop_loss_technical": 50247.1484375,
+        "target_1": 47267.35351562,
+        "target_2": 45479.4765625,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
         "semaphore": "verde",
-        "bias": "long",
+        "bias": "short",
         "probability_pct": 74,
         "technical_reasoning": [
-          "Precio > EMA20",
-          "RSI Bull"
+          "Precio < EMA20",
+          "RSI Bear"
         ],
-        "entry_ideal": 49966.8515625,
-        "stop_loss_technical": 44620.375,
-        "target_1": 57986.56640625,
-        "target_2": 66006.28125,
+        "entry_ideal": 49055.23046875,
+        "stop_loss_technical": 50651.15625,
+        "target_1": 46661.34179688,
+        "target_2": 44267.453125,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
