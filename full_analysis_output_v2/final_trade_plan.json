@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-26T15:17:50.087944+00:00",
+    "generated_at_utc": "2026-12-26T19:26:43.562681+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -15,7 +15,7 @@
         "trend": "bajista"
       },
       "US10Y": {
-        "price": 5.028,
+        "price": 5.032,
         "trend": "alcista"
       }
     }
@@ -23,35 +23,36 @@
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
     "She Shucked Oysters, Cut Her Own Hair and Bought Her Clothes at Thrift Stores. She Didn’t Start Investing Until Her Late 60s. When She Died in 2010, She Left $4.5 Million, Most of It for a Town Pool That Never Got Built",
-    "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027",
     "MacKenzie Scott once worried about paying rent with ‘nickels’ from waitressing. She just gave away $1 billion in a single gift",
+    "JPMorgan Wouldn’t Pay a Widow the $331 a Month From Her Late Husband’s Pension. She Fought for 13 Years. Then Two Strangers Read About Her and Sent a Check for the Whole $53,000",
+    "He Lived Alone on 160 Acres in Illinois and Never Married. When He Died at 71, Most of His $1 Million Estate Went to Two TV Actors He Called His Friends. He’d Never Met Either One",
     "He Spots Ancient Ruins on Google Earth That Aren’t on Any Map and Pulls $250,000 From His 401(k) to Buy the Land. The First Thing He Digs Up Traps His Money in the Ground",
-    "Millionaires in America: How common is it to have a 7-figure net worth?",
-    "Will the Stock Market Crash Under President Donald Trump in 2027? History Weighs In With an Unpleasant Answer.",
-    "Still maxing out your 401(k)? Rich Americans are now seeking more ‘sophisticated’ options to stash cash for retirement"
+    "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027",
+    "Millionaires in America: How common is it to have a 7-figure net worth?"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 49311.58984375,
-        "perp_last_price": 49311.58984375,
-        "mark_price": 49311.58984375,
-        "index_price": 49311.58984375,
+        "spot_price": 49426.96875,
+        "perp_last_price": 49426.96875,
+        "mark_price": 49426.96875,
+        "index_price": 49426.96875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "amarillo",
+        "semaphore": "verde",
         "bias": "short",
-        "probability_pct": 66,
+        "probability_pct": 74,
         "technical_reasoning": [
-          "Precio < EMA20"
+          "Precio < EMA20",
+          "RSI Bear"
         ],
-        "entry_ideal": 49311.6015625,
-        "stop_loss_technical": 50219.62109375,
-        "target_1": 47949.57226562,
-        "target_2": 46587.54296875,
+        "entry_ideal": 49426.96875,
+        "stop_loss_technical": 50074.171875,
+        "target_1": 48456.1640625,
+        "target_2": 47485.359375,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
@@ -61,10 +62,10 @@
         "technical_reasoning": [
           "Precio > EMA20"
         ],
-        "entry_ideal": 49311.58984375,
+        "entry_ideal": 49426.96875,
         "stop_loss_technical": 44620.375,
-        "target_1": 56348.41210938,
-        "target_2": 63385.234375,
+        "target_1": 56636.859375,
+        "target_2": 63846.75,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
