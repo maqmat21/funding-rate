@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-27T08:40:13.198063+00:00",
+    "generated_at_utc": "2026-12-27T15:38:06.166446+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -15,7 +15,7 @@
         "trend": "bajista"
       },
       "US10Y": {
-        "price": 5.032,
+        "price": 5.028,
         "trend": "alcista"
       }
     }
@@ -23,36 +23,35 @@
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
     "She Shucked Oysters, Cut Her Own Hair and Bought Her Clothes at Thrift Stores. She Didn’t Start Investing Until Her Late 60s. When She Died in 2010, She Left $4.5 Million, Most of It for a Town Pool That Never Got Built",
-    "Still maxing out your 401(k)? Rich Americans are now seeking more ‘sophisticated’ options to stash cash for retirement",
+    "IRS announces 2027 income tax brackets. Here's what's changing.",
+    "His Late Wife Bought Two Kilo Gold Bars With Her Inheritance in 2009 for $56,392. The 71-Year-Old Widower Found Them in Her Safe Deposit Box Worth $235,194, and the Gain From Her Lifetime Will Never Be Taxed",
     "MacKenzie Scott once worried about paying rent with ‘nickels’ from waitressing. She just gave away $1 billion in a single gift",
-    "Palantir CEO Alex Karp sends strong warning to wealthy Americans",
-    "JPMorgan Wouldn’t Pay a Widow the $331 a Month From Her Late Husband’s Pension. She Fought for 13 Years. Then Two Strangers Read About Her and Sent a Check for the Whole $53,000",
-    "He Lived Alone on 160 Acres in Illinois and Never Married. When He Died at 71, Most of His $1 Million Estate Went to Two TV Actors He Called His Friends. He’d Never Met Either One",
-    "If I Were in My 50s, These 3 Dividend Kings Would Be the Core of My Portfolio"
+    "One of Vanguard’s cheapest ETFs is quietly crushing the S&P 500",
+    "Still maxing out your 401(k)? Rich Americans are now seeking more ‘sophisticated’ options to stash cash for retirement",
+    "JPMorgan Wouldn’t Pay a Widow the $331 a Month From Her Late Husband’s Pension. She Fought for 13 Years. Then Two Strangers Read About Her and Sent a Check for the Whole $53,000"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 49731.2890625,
-        "perp_last_price": 49731.2890625,
-        "mark_price": 49731.2890625,
-        "index_price": 49731.2890625,
+        "spot_price": 49881.69921875,
+        "perp_last_price": 49881.69921875,
+        "mark_price": 49881.69921875,
+        "index_price": 49881.69921875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
+        "semaphore": "amarillo",
         "bias": "long",
-        "probability_pct": 74,
+        "probability_pct": 66,
         "technical_reasoning": [
-          "Precio > EMA20",
-          "RSI Bull"
+          "Precio > EMA20"
         ],
-        "entry_ideal": 49731.2890625,
-        "stop_loss_technical": 48986.109375,
-        "target_1": 50849.05859375,
-        "target_2": 51966.828125,
+        "entry_ideal": 49883.69140625,
+        "stop_loss_technical": 48983.921875,
+        "target_1": 51233.34570312,
+        "target_2": 52583.0,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
@@ -63,10 +62,10 @@
           "Precio > EMA20",
           "RSI Bull"
         ],
-        "entry_ideal": 49731.2890625,
+        "entry_ideal": 49881.69921875,
         "stop_loss_technical": 46096.19921875,
-        "target_1": 55183.92382812,
-        "target_2": 60636.55859375,
+        "target_1": 55559.94921875,
+        "target_2": 61238.19921875,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
