@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-26T22:54:47.116483+00:00",
+    "generated_at_utc": "2026-12-27T02:03:18.399014+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -23,21 +23,21 @@
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
     "She Shucked Oysters, Cut Her Own Hair and Bought Her Clothes at Thrift Stores. She Didn’t Start Investing Until Her Late 60s. When She Died in 2010, She Left $4.5 Million, Most of It for a Town Pool That Never Got Built",
-    "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
-    "If I Were in My 50s, These 3 Dividend Kings Would Be the Core of My Portfolio",
-    "MacKenzie Scott once worried about paying rent with ‘nickels’ from waitressing. She just gave away $1 billion in a single gift",
-    "JPMorgan Wouldn’t Pay a Widow the $331 a Month From Her Late Husband’s Pension. She Fought for 13 Years. Then Two Strangers Read About Her and Sent a Check for the Whole $53,000",
+    "Palantir CEO Alex Karp sends strong warning to wealthy Americans",
     "He Lived Alone on 160 Acres in Illinois and Never Married. When He Died at 71, Most of His $1 Million Estate Went to Two TV Actors He Called His Friends. He’d Never Met Either One",
-    "Taco Bell's former sister chain 'pretty much done' after closures"
+    "JPMorgan Wouldn’t Pay a Widow the $331 a Month From Her Late Husband’s Pension. She Fought for 13 Years. Then Two Strangers Read About Her and Sent a Check for the Whole $53,000",
+    "MacKenzie Scott once worried about paying rent with ‘nickels’ from waitressing. She just gave away $1 billion in a single gift",
+    "Still maxing out your 401(k)? Rich Americans are now seeking more ‘sophisticated’ options to stash cash for retirement",
+    "He Spots Ancient Ruins on Google Earth That Aren’t on Any Map and Pulls $250,000 From His 401(k) to Buy the Land. The First Thing He Digs Up Traps His Money in the Ground"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 49213.3203125,
-        "perp_last_price": 49213.3203125,
-        "mark_price": 49213.3203125,
-        "index_price": 49213.3203125,
+        "spot_price": 49332.171875,
+        "perp_last_price": 49332.171875,
+        "mark_price": 49332.171875,
+        "index_price": 49332.171875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
@@ -49,23 +49,23 @@
           "Precio > EMA20",
           "RSI Bull"
         ],
-        "entry_ideal": 49213.3203125,
+        "entry_ideal": 49332.171875,
         "stop_loss_technical": 48661.58984375,
-        "target_1": 50040.91601562,
-        "target_2": 50868.51171875,
+        "target_1": 50338.04492188,
+        "target_2": 51343.91796875,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
         "semaphore": "amarillo",
-        "bias": "short",
+        "bias": "long",
         "probability_pct": 66,
         "technical_reasoning": [
-          "Precio < EMA20"
+          "Precio > EMA20"
         ],
-        "entry_ideal": 49213.3203125,
-        "stop_loss_technical": 50651.15625,
-        "target_1": 47056.56640625,
-        "target_2": 44899.8125,
+        "entry_ideal": 49332.171875,
+        "stop_loss_technical": 46096.19921875,
+        "target_1": 54186.13085938,
+        "target_2": 59040.08984375,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
