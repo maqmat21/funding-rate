@@ -1,21 +1,21 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-27T23:29:12.180489+00:00",
+    "generated_at_utc": "2026-12-28T03:04:32.178370+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
     ]
   },
   "macro_context_auto": {
-    "macro_bias": "NEUTRAL",
-    "macro_score": 50,
+    "macro_bias": "RISK_OFF",
+    "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 106.155,
-        "trend": "bajista"
+        "price": 106.265,
+        "trend": "alcista"
       },
       "US10Y": {
-        "price": 5.028,
+        "price": 5.032,
         "trend": "alcista"
       }
     }
@@ -26,47 +26,49 @@
     "His Late Wife Bought Two Kilo Gold Bars With Her Inheritance in 2009 for $56,392. The 71-Year-Old Widower Found Them in Her Safe Deposit Box Worth $235,194, and the Gain From Her Lifetime Will Never Be Taxed",
     "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
     "IRS announces 2027 income tax brackets. Here's what's changing.",
-    "MacKenzie Scott once worried about paying rent with ‘nickels’ from waitressing. She just gave away $1 billion in a single gift",
     "JPMorgan Wouldn’t Pay a Widow the $331 a Month From Her Late Husband’s Pension. She Fought for 13 Years. Then Two Strangers Read About Her and Sent a Check for the Whole $53,000",
-    "Millionaires in America: How common is it to have a 7-figure net worth?"
+    "MacKenzie Scott once worried about paying rent with ‘nickels’ from waitressing. She just gave away $1 billion in a single gift",
+    "Still maxing out your 401(k)? Rich Americans are now seeking more ‘sophisticated’ options to stash cash for retirement"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 49072.55859375,
-        "perp_last_price": 49072.55859375,
-        "mark_price": 49072.55859375,
-        "index_price": 49072.55859375,
+        "spot_price": 48491.21875,
+        "perp_last_price": 48491.21875,
+        "mark_price": 48491.21875,
+        "index_price": 48491.21875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
         "semaphore": "verde",
         "bias": "short",
-        "probability_pct": 74,
+        "probability_pct": 95,
         "technical_reasoning": [
           "Precio < EMA20",
-          "RSI Bear"
+          "RSI Bear",
+          "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 49091.75,
-        "stop_loss_technical": 50301.78125,
-        "target_1": 47276.703125,
-        "target_2": 45461.65625,
+        "entry_ideal": 48491.21875,
+        "stop_loss_technical": 50296.1484375,
+        "target_1": 45783.82421875,
+        "target_2": 43076.4296875,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
         "semaphore": "verde",
         "bias": "short",
-        "probability_pct": 74,
+        "probability_pct": 95,
         "technical_reasoning": [
           "Precio < EMA20",
-          "RSI Bear"
+          "RSI Bear",
+          "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 49072.55859375,
+        "entry_ideal": 48491.21875,
         "stop_loss_technical": 50651.15625,
-        "target_1": 46704.66210938,
-        "target_2": 44336.765625,
+        "target_1": 45251.3125,
+        "target_2": 42011.40625,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
@@ -81,29 +83,31 @@
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 74,
         "technical_reasoning": [
+          "Macro RISK_OFF (Presión)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
-        "stop_loss_technical": 0.11032,
-        "target_1": 0.11452,
-        "target_2": 0.11704,
+        "stop_loss_technical": 0.11368,
+        "target_1": 0.10948,
+        "target_2": 0.10696,
         "note": "Operativa adaptativa basada en contexto macro"
       },
       "final_macro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 74,
         "technical_reasoning": [
+          "Macro RISK_OFF (Presión)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
-        "stop_loss_technical": 0.11032,
-        "target_1": 0.11452,
-        "target_2": 0.11704,
+        "stop_loss_technical": 0.11368,
+        "target_1": 0.10948,
+        "target_2": 0.10696,
         "note": "Operativa adaptativa basada en contexto macro"
       }
     }
