@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-28T11:10:57.306330+00:00",
+    "generated_at_utc": "2026-12-28T21:30:36.205778+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,33 +11,33 @@
     "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 106.349,
+        "price": 106.431,
         "trend": "alcista"
       },
       "US10Y": {
-        "price": 5.028,
+        "price": 5.036,
         "trend": "alcista"
       }
     }
   },
   "events_considered_titles": [
-    "U.S. markets open in 3h 20m",
     "News from the Yahoo Finance Network",
-    "She Let Her Husband Handle the Money. When He Died in 1968, Doris Day Learned Her Husband Had Trusted The Wrong Lawyer, And $20 Million She Had Earned Was Gone.",
-    "His Late Wife Bought Two Kilo Gold Bars With Her Inheritance in 2009 for $56,392. The 71-Year-Old Widower Found Them in Her Safe Deposit Box Worth $235,194, and the Gain From Her Lifetime Will Never Be Taxed",
-    "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
     "Millionaires in America: How common is it to have a 7-figure net worth?",
-    "JPMorgan Wouldn’t Pay a Widow the $331 a Month From Her Late Husband’s Pension. She Fought for 13 Years. Then Two Strangers Read About Her and Sent a Check for the Whole $53,000",
-    "For 11 Years, a Nurse Spent Her Overtime on One Gold Coin a Month. Now 68, She Has 132 Coins in Her Home Safe That Cost About $182,700 and Are Worth About $482,800"
+    "Economist who called 2008 crash says 'ride Bitcoin down to zero'",
+    "She Let Her Husband Handle the Money. When He Died in 1968, Doris Day Learned Her Husband Had Trusted The Wrong Lawyer, And $20 Million She Had Earned Was Gone.",
+    "In 2005, an Indiana RV Maker Went to Omaha to Sell His Company. Warren Buffett Told Him to Name His Own Salary. He Asked for $100,000, Saying, “I Wouldn’t Want to Make More Than My Boss”",
+    "His Late Wife Bought Two Kilo Gold Bars With Her Inheritance in 2009 for $56,392. The 71-Year-Old Widower Found Them in Her Safe Deposit Box Worth $235,194, and the Gain From Her Lifetime Will Never Be Taxed",
+    "“He Told Us About Coca-Cola And Egged Us On To Buy The Stock.” Ty Cobb’s Baseball Salary Never Topped $40,000, But When He Died In 1961, His Estate Was Worth An Estimated $11.78 Million, All Because Of Two Stocks",
+    "How much money is considered rich?"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 48236.01953125,
-        "perp_last_price": 48236.01953125,
-        "mark_price": 48236.01953125,
-        "index_price": 48236.01953125,
+        "spot_price": 48742.5703125,
+        "perp_last_price": 48742.5703125,
+        "mark_price": 48742.5703125,
+        "index_price": 48742.5703125,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
@@ -50,25 +50,24 @@
           "RSI Bull",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 48236.01953125,
-        "stop_loss_technical": 47512.47923828,
-        "target_1": 49321.3299707,
-        "target_2": 50406.64041016,
+        "entry_ideal": 48742.5703125,
+        "stop_loss_technical": 48011.43175781,
+        "target_1": 49839.27814453,
+        "target_2": 50935.98597656,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 95,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear",
+          "Precio > EMA20",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 48236.01953125,
-        "stop_loss_technical": 50651.15625,
-        "target_1": 44613.31445312,
-        "target_2": 40990.609375,
+        "entry_ideal": 48742.5703125,
+        "stop_loss_technical": 48011.43175781,
+        "target_1": 49839.27814453,
+        "target_2": 50935.98597656,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
