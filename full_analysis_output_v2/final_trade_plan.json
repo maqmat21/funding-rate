@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-29T03:57:28.497080+00:00",
+    "generated_at_utc": "2026-12-29T11:54:39.206939+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
     ]
   },
   "macro_context_auto": {
-    "macro_bias": "RISK_OFF",
-    "macro_score": 80,
+    "macro_bias": "NEUTRAL",
+    "macro_score": 50,
     "assets": {
       "DXY": {
-        "price": 106.459,
-        "trend": "alcista"
+        "price": 106.278,
+        "trend": "bajista"
       },
       "US10Y": {
         "price": 5.036,
@@ -21,54 +21,52 @@
     }
   },
   "events_considered_titles": [
+    "U.S. markets open in 2h 36m",
     "News from the Yahoo Finance Network",
     "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, ‘I Want to Compete With IBM.’ Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the Year",
-    "Warren Buffett Called Bank of America to Invest $5 Billion. The Employee Who Answered Didn’t Believe It Was Him",
     "Millionaires in America: How common is it to have a 7-figure net worth?",
+    "Warren Buffett Drank Pepsi for Nearly 50 Years. Then a Former Neighbor Got Him to Try Cherry Coke. A Few Years After He Switched, He Started Buying Coca-Cola Stock, and It Now Pays Berkshire $848 Million a Year in Dividends",
+    "Jack Bogle Said Social Security Is Worth About $350,000 to a Retiree. His Count Is a Warning for a 66-Year-Old With $1 Million Who Thinks She Owns Too Many Stocks",
     "High-end steakhouse chain closes locations after 30 years",
-    "She Let Her Husband Handle the Money. When He Died in 1968, Doris Day Learned Her Husband Had Trusted The Wrong Lawyer, And $20 Million She Had Earned Was Gone.",
-    "Her Father Gave Her $6,626 of AT&T Stock Between 1955 and 1962. She Reinvested the Dividends and Kept Every Spinoff. By 1999 She Had 10 Stocks Worth More Than $1 Million",
-    "‘I’ve been doing this 45 years and I have seen it all’: Suze Orman warns small landlords off this housing market, even if they’re paying cash"
+    "She Let Her Husband Handle the Money. When He Died in 1968, Doris Day Learned Her Husband Had Trusted The Wrong Lawyer, And $20 Million She Had Earned Was Gone."
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 49066.6484375,
-        "perp_last_price": 49066.6484375,
-        "mark_price": 49066.6484375,
-        "index_price": 49066.6484375,
+        "spot_price": 48232.30078125,
+        "perp_last_price": 48232.30078125,
+        "mark_price": 48232.30078125,
+        "index_price": 48232.30078125,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 74,
         "technical_reasoning": [
-          "Precio > EMA20",
-          "RSI Bull",
-          "Macro RISK_OFF (Presión)"
+          "Precio < EMA20",
+          "RSI Bear"
         ],
-        "entry_ideal": 49066.6484375,
-        "stop_loss_technical": 48330.64871094,
-        "target_1": 50170.64802734,
-        "target_2": 51274.64761719,
+        "entry_ideal": 48232.30078125,
+        "stop_loss_technical": 49238.48828125,
+        "target_1": 46723.01953125,
+        "target_2": 45213.73828125,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 74,
         "technical_reasoning": [
-          "Precio > EMA20",
-          "RSI Bull",
-          "Macro RISK_OFF (Presión)"
+          "Precio < EMA20",
+          "RSI Bear"
         ],
-        "entry_ideal": 49066.6484375,
-        "stop_loss_technical": 48330.64871094,
-        "target_1": 50170.64802734,
-        "target_2": 51274.64761719,
+        "entry_ideal": 48232.30078125,
+        "stop_loss_technical": 50651.15625,
+        "target_1": 44604.01757812,
+        "target_2": 40975.734375,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
@@ -83,31 +81,29 @@
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 74,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Macro RISK_OFF (Presión)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
-        "stop_loss_technical": 0.11368,
-        "target_1": 0.10948,
-        "target_2": 0.10696,
+        "stop_loss_technical": 0.11032,
+        "target_1": 0.11452,
+        "target_2": 0.11704,
         "note": "Operativa adaptativa basada en contexto macro"
       },
       "final_macro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 74,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Macro RISK_OFF (Presión)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
-        "stop_loss_technical": 0.11368,
-        "target_1": 0.10948,
-        "target_2": 0.10696,
+        "stop_loss_technical": 0.11032,
+        "target_1": 0.11452,
+        "target_2": 0.11704,
         "note": "Operativa adaptativa basada en contexto macro"
       }
     }
