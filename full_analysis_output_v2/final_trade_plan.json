@@ -1,72 +1,73 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-29T11:54:39.206939+00:00",
+    "generated_at_utc": "2026-12-29T19:18:42.810585+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
     ]
   },
   "macro_context_auto": {
-    "macro_bias": "NEUTRAL",
-    "macro_score": 50,
+    "macro_bias": "RISK_OFF",
+    "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 106.278,
-        "trend": "bajista"
+        "price": 106.748,
+        "trend": "alcista"
       },
       "US10Y": {
-        "price": 5.036,
+        "price": 5.064,
         "trend": "alcista"
       }
     }
   },
   "events_considered_titles": [
-    "U.S. markets open in 2h 36m",
+    "U.S. markets close in 1h 42m",
     "News from the Yahoo Finance Network",
     "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, ‘I Want to Compete With IBM.’ Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the Year",
-    "Millionaires in America: How common is it to have a 7-figure net worth?",
     "Warren Buffett Drank Pepsi for Nearly 50 Years. Then a Former Neighbor Got Him to Try Cherry Coke. A Few Years After He Switched, He Started Buying Coca-Cola Stock, and It Now Pays Berkshire $848 Million a Year in Dividends",
     "Jack Bogle Said Social Security Is Worth About $350,000 to a Retiree. His Count Is a Warning for a 66-Year-Old With $1 Million Who Thinks She Owns Too Many Stocks",
     "High-end steakhouse chain closes locations after 30 years",
-    "She Let Her Husband Handle the Money. When He Died in 1968, Doris Day Learned Her Husband Had Trusted The Wrong Lawyer, And $20 Million She Had Earned Was Gone."
+    "Warren Buffett Wrote That the Stock Market Moves Money \"From the Active to the Patient.\" History Says He Was Right.",
+    "In 2005, an Indiana RV Maker Went to Omaha to Sell His Company. Warren Buffett Told Him to Name His Own Salary. He Asked for $100,000, Saying, “I Wouldn’t Want to Make More Than My Boss”"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 48232.30078125,
-        "perp_last_price": 48232.30078125,
-        "mark_price": 48232.30078125,
-        "index_price": 48232.30078125,
+        "spot_price": 47850.890625,
+        "perp_last_price": 47850.890625,
+        "mark_price": 47850.890625,
+        "index_price": 47850.890625,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
         "semaphore": "verde",
         "bias": "short",
-        "probability_pct": 74,
+        "probability_pct": 90,
         "technical_reasoning": [
           "Precio < EMA20",
-          "RSI Bear"
+          "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 48232.30078125,
-        "stop_loss_technical": 49238.48828125,
-        "target_1": 46723.01953125,
-        "target_2": 45213.73828125,
+        "entry_ideal": 47850.890625,
+        "stop_loss_technical": 49240.0,
+        "target_1": 45767.2265625,
+        "target_2": 43683.5625,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
         "semaphore": "verde",
         "bias": "short",
-        "probability_pct": 74,
+        "probability_pct": 95,
         "technical_reasoning": [
           "Precio < EMA20",
-          "RSI Bear"
+          "RSI Bear",
+          "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 48232.30078125,
+        "entry_ideal": 47850.890625,
         "stop_loss_technical": 50651.15625,
-        "target_1": 44604.01757812,
-        "target_2": 40975.734375,
+        "target_1": 43650.4921875,
+        "target_2": 39450.09375,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
@@ -81,29 +82,31 @@
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 74,
         "technical_reasoning": [
+          "Macro RISK_OFF (Presión)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
-        "stop_loss_technical": 0.11032,
-        "target_1": 0.11452,
-        "target_2": 0.11704,
+        "stop_loss_technical": 0.11368,
+        "target_1": 0.10948,
+        "target_2": 0.10696,
         "note": "Operativa adaptativa basada en contexto macro"
       },
       "final_macro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 74,
         "technical_reasoning": [
+          "Macro RISK_OFF (Presión)",
           "Análisis de Sentimiento Macro (Sin Datos Técnicos)"
         ],
         "entry_ideal": 0.112,
-        "stop_loss_technical": 0.11032,
-        "target_1": 0.11452,
-        "target_2": 0.11704,
+        "stop_loss_technical": 0.11368,
+        "target_1": 0.10948,
+        "target_2": 0.10696,
         "note": "Operativa adaptativa basada en contexto macro"
       }
     }
