@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-29T19:18:42.810585+00:00",
+    "generated_at_utc": "2026-12-30T00:47:03.987812+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,7 +11,7 @@
     "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 106.748,
+        "price": 106.772,
         "trend": "alcista"
       },
       "US10Y": {
@@ -21,38 +21,39 @@
     }
   },
   "events_considered_titles": [
-    "U.S. markets close in 1h 42m",
     "News from the Yahoo Finance Network",
+    "Tim Cook Was Told He’d Be ‘a Fool’ to Leave Compaq for Apple in 1998. Apple Promised to Buy Back His Stock Options for $3 Million if He Wanted Out. He Cashed Them In Early, and They Would Be Worth $27 Billion Today",
+    "A 65-Year-Old Invested $200 a Month in the S&P 500 for 40 Years, Starting in 1987. Dave Ramsey’s Math Says $2.5 Million. The Market Averaged 12% and He Still Came Up $1.1 Million Short",
     "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, ‘I Want to Compete With IBM.’ Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the Year",
+    "Trump Promised No Tax on Social Security. Here’s What Retirees Will Actually Get When They File in 2027.",
+    "I'm 58 and Just Inherited My Mother's $640,000 IRA. How Do I Avoid Losing a Third of It to Taxes?",
     "Warren Buffett Drank Pepsi for Nearly 50 Years. Then a Former Neighbor Got Him to Try Cherry Coke. A Few Years After He Switched, He Started Buying Coca-Cola Stock, and It Now Pays Berkshire $848 Million a Year in Dividends",
-    "Jack Bogle Said Social Security Is Worth About $350,000 to a Retiree. His Count Is a Warning for a 66-Year-Old With $1 Million Who Thinks She Owns Too Many Stocks",
-    "High-end steakhouse chain closes locations after 30 years",
-    "Warren Buffett Wrote That the Stock Market Moves Money \"From the Active to the Patient.\" History Says He Was Right.",
-    "In 2005, an Indiana RV Maker Went to Omaha to Sell His Company. Warren Buffett Told Him to Name His Own Salary. He Asked for $100,000, Saying, “I Wouldn’t Want to Make More Than My Boss”"
+    "Warren Buffett candy store closes after 45 years"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 47850.890625,
-        "perp_last_price": 47850.890625,
-        "mark_price": 47850.890625,
-        "index_price": 47850.890625,
+        "spot_price": 48115.78125,
+        "perp_last_price": 48115.78125,
+        "mark_price": 48115.78125,
+        "index_price": 48115.78125,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 90,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Precio < EMA20",
+          "Precio > EMA20",
+          "RSI Bull",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 47850.890625,
-        "stop_loss_technical": 49240.0,
-        "target_1": 45767.2265625,
-        "target_2": 43683.5625,
+        "entry_ideal": 48115.78125,
+        "stop_loss_technical": 47394.04453125,
+        "target_1": 49198.38632813,
+        "target_2": 50280.99140625,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
@@ -64,10 +65,10 @@
           "RSI Bear",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 47850.890625,
-        "stop_loss_technical": 50651.15625,
-        "target_1": 43650.4921875,
-        "target_2": 39450.09375,
+        "entry_ideal": 48115.78125,
+        "stop_loss_technical": 50279.94921875,
+        "target_1": 44869.52929688,
+        "target_2": 41623.27734375,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
