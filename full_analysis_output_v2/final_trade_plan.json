@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-31T16:47:43.152972+00:00",
+    "generated_at_utc": "2026-12-31T22:17:15.033172+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,64 +11,63 @@
     "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 107.319,
+        "price": 107.461,
         "trend": "alcista"
       },
       "US10Y": {
-        "price": 5.187,
+        "price": 5.2,
         "trend": "alcista"
       }
     }
   },
   "events_considered_titles": [
-    "U.S. markets close in 4h 13m",
     "News from the Yahoo Finance Network",
     "A 72-Year-Old Widow Was Giving Away Her Late Husband’s Fishing Gear When She Found 25 Gold Coins in the Tackle Box. He Paid About $15,210 in 2007, They’re Worth $90,918, and His Lifetime’s Gain Will Never Be Taxed",
-    "Charlie Munger lost his house in a divorce at 29, then drove around in a battered Pontiac 'to discourage gold diggers'",
     "One Sentence in Burt Reynolds’ Will Cut Out His Only Son. The Same Sentence Explains Why",
-    "Prediction: A $1.5 Trillion Bubble Will Burst in 2027 and Bring President Donald Trump's Bull Market to a Screeching Halt",
+    "My Wife Wants to Put All $800,000 of Our Savings in 10-Year Treasuries and Live on the $40,000 a Year. I Want to Keep Half in Stocks. We’re 67. Is She Too Careful, or Am I Too Greedy?",
     "The 62 vs 67 Social Security debate is nonsense — this is all you need to know in 2027 (stop listening to the ‘experts’)",
-    "A-Rod’s ex-financial adviser killed herself after turning down tens of millions from JPMorgan in poaching dispute with bank: report"
+    "Charlie Munger lost his house in a divorce at 29, then drove around in a battered Pontiac 'to discourage gold diggers'",
+    "A-Rod’s ex-financial adviser killed herself after turning down tens of millions from JPMorgan in poaching dispute with bank: report",
+    "Prediction: A $1.5 Trillion Bubble Will Burst in 2027 and Bring President Donald Trump's Bull Market to a Screeching Halt"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 49088.671875,
-        "perp_last_price": 49088.671875,
-        "mark_price": 49088.671875,
-        "index_price": 49088.671875,
+        "spot_price": 49550.30078125,
+        "perp_last_price": 49550.30078125,
+        "mark_price": 49550.30078125,
+        "index_price": 49550.30078125,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 95,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear",
+          "Precio > EMA20",
+          "RSI Bull",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 49081.171875,
-        "stop_loss_technical": 51641.1484375,
-        "target_1": 45241.20703125,
-        "target_2": 41401.2421875,
+        "entry_ideal": 49550.30078125,
+        "stop_loss_technical": 48807.04626953,
+        "target_1": 50665.18254883,
+        "target_2": 51780.06431641,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
         "semaphore": "verde",
         "bias": "short",
-        "probability_pct": 95,
+        "probability_pct": 90,
         "technical_reasoning": [
           "Precio < EMA20",
-          "RSI Bear",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 49088.671875,
-        "stop_loss_technical": 51641.1484375,
-        "target_1": 45259.95703125,
-        "target_2": 41431.2421875,
+        "entry_ideal": 49550.30078125,
+        "stop_loss_technical": 51566.5703125,
+        "target_1": 46525.89648438,
+        "target_2": 43501.4921875,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
