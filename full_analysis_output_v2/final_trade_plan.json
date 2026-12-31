@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-30T21:30:17.070960+00:00",
+    "generated_at_utc": "2026-12-31T01:50:46.924319+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,7 +11,7 @@
     "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 106.98,
+        "price": 106.982,
         "trend": "alcista"
       },
       "US10Y": {
@@ -22,38 +22,38 @@
   },
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
+    "Prediction: A $1.5 Trillion Bubble Will Burst in 2027 and Bring President Donald Trump's Bull Market to a Screeching Halt",
     "A-Rod’s ex-financial adviser killed herself after turning down tens of millions from JPMorgan in poaching dispute with bank: report",
+    "The Ammunition Boxes in His Nevada Garage Held $7.4 Million in Gold Coins. His Checking Account Held $1,200. When He Died at 69, the Only Heir Was a Cousin Who Worked as a Substitute Teacher",
     "Trump Promised No Tax on Social Security. Here’s What Retirees Will Actually Get When They File in 2027.",
     "Warren Buffett candy store closes after 45 years",
-    "Michael Dell Was 18 in 1983 When His Parents Made a Surprise Visit to His Dorm to Make Him Quit Selling Computers. He Told His Father, ‘I Want to Compete With IBM.’ Dell Now Sells 3 Times as Much as IBM, and The Economist Just Named Him CEO of the Year",
-    "Jack Bogle Said Social Security Is Worth About $350,000 to a Retiree. His Count Is a Warning for a 66-Year-Old With $1 Million Who Thinks She Owns Too Many Stocks",
-    "Power shift on Capitol Hill next year provides insulation around Fed independence",
-    "Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027"
+    "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund",
+    "John D. Rockefeller Told a Priest to ‘Buy Standard Oil’ When the Supreme Court Broke Up His Company. A Quarter of Exxon Mobil’s Dividend Is Now More Than $4 Billion a Year. Here’s What 1,000 Shares Pay a 70-Year-Old"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 48732.7109375,
-        "perp_last_price": 48732.7109375,
-        "mark_price": 48732.7109375,
-        "index_price": 48732.7109375,
+        "spot_price": 50803.3203125,
+        "perp_last_price": 50803.3203125,
+        "mark_price": 50803.3203125,
+        "index_price": 50803.3203125,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 95,
         "technical_reasoning": [
-          "Precio > EMA20",
-          "RSI Bull",
+          "Precio < EMA20",
+          "RSI Bear",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 48732.7109375,
-        "stop_loss_technical": 48001.72027344,
-        "target_1": 49829.19693359,
-        "target_2": 50925.68292969,
+        "entry_ideal": 50803.3203125,
+        "stop_loss_technical": 51641.1484375,
+        "target_1": 49546.578125,
+        "target_2": 48289.8359375,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
@@ -65,10 +65,10 @@
           "RSI Bull",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 48732.7109375,
-        "stop_loss_technical": 48001.72027344,
-        "target_1": 49829.19693359,
-        "target_2": 50925.68292969,
+        "entry_ideal": 50803.3203125,
+        "stop_loss_technical": 50041.27050781,
+        "target_1": 51946.39501953,
+        "target_2": 53089.46972656,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
