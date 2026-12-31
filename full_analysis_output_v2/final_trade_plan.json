@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-31T08:43:10.196524+00:00",
+    "generated_at_utc": "2026-12-31T16:47:43.152972+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,63 +11,64 @@
     "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 107.137,
+        "price": 107.319,
         "trend": "alcista"
       },
       "US10Y": {
-        "price": 5.056,
+        "price": 5.187,
         "trend": "alcista"
       }
     }
   },
   "events_considered_titles": [
-    "U.S. markets open in 5h 48m",
+    "U.S. markets close in 4h 13m",
     "News from the Yahoo Finance Network",
-    "Prediction: A $1.5 Trillion Bubble Will Burst in 2027 and Bring President Donald Trump's Bull Market to a Screeching Halt",
     "A 72-Year-Old Widow Was Giving Away Her Late Husband’s Fishing Gear When She Found 25 Gold Coins in the Tackle Box. He Paid About $15,210 in 2007, They’re Worth $90,918, and His Lifetime’s Gain Will Never Be Taxed",
-    "A-Rod’s ex-financial adviser killed herself after turning down tens of millions from JPMorgan in poaching dispute with bank: report",
-    "Michael Burry sends a strong signal to Nvidia stock investors",
-    "The Ammunition Boxes in His Nevada Garage Held $7.4 Million in Gold Coins. His Checking Account Held $1,200. When He Died at 69, the Only Heir Was a Cousin Who Worked as a Substitute Teacher",
-    "Trump Signs Chinese Car Ban Bill in Fresh Threat to Trade Ties"
+    "Charlie Munger lost his house in a divorce at 29, then drove around in a battered Pontiac 'to discourage gold diggers'",
+    "One Sentence in Burt Reynolds’ Will Cut Out His Only Son. The Same Sentence Explains Why",
+    "Prediction: A $1.5 Trillion Bubble Will Burst in 2027 and Bring President Donald Trump's Bull Market to a Screeching Halt",
+    "The 62 vs 67 Social Security debate is nonsense — this is all you need to know in 2027 (stop listening to the ‘experts’)",
+    "A-Rod’s ex-financial adviser killed herself after turning down tens of millions from JPMorgan in poaching dispute with bank: report"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 51076.12109375,
-        "perp_last_price": 51076.12109375,
-        "mark_price": 51076.12109375,
-        "index_price": 51076.12109375,
+        "spot_price": 49088.671875,
+        "perp_last_price": 49088.671875,
+        "mark_price": 49088.671875,
+        "index_price": 49088.671875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
         "semaphore": "verde",
         "bias": "short",
-        "probability_pct": 90,
+        "probability_pct": 95,
         "technical_reasoning": [
           "Precio < EMA20",
+          "RSI Bear",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 51063.87109375,
-        "stop_loss_technical": 51642.80078125,
-        "target_1": 50195.4765625,
-        "target_2": 49327.08203125,
+        "entry_ideal": 49081.171875,
+        "stop_loss_technical": 51641.1484375,
+        "target_1": 45241.20703125,
+        "target_2": 41401.2421875,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 95,
         "technical_reasoning": [
-          "Precio > EMA20",
-          "RSI Bull",
+          "Precio < EMA20",
+          "RSI Bear",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 51076.12109375,
-        "stop_loss_technical": 50309.97927734,
-        "target_1": 52225.33381836,
-        "target_2": 53374.54654297,
+        "entry_ideal": 49088.671875,
+        "stop_loss_technical": 51641.1484375,
+        "target_1": 45259.95703125,
+        "target_2": 41431.2421875,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
