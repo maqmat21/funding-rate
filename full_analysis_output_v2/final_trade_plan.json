@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-31T22:17:15.033172+00:00",
+    "generated_at_utc": "2027-01-01T02:45:58.448670+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -11,7 +11,7 @@
     "macro_score": 80,
     "assets": {
       "DXY": {
-        "price": 107.461,
+        "price": 107.447,
         "trend": "alcista"
       },
       "US10Y": {
@@ -22,22 +22,22 @@
   },
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
+    "Phil Knight Paid a College Student $35 for the Nike Swoosh in 1971 and Told Her, ‘I Don’t Love It.’ He Says the Company Later Gave Her 500 Shares She Never Sold. After Six Splits and Nike’s Worst Year This Century, They’d Be Worth About $1 Million",
     "A 72-Year-Old Widow Was Giving Away Her Late Husband’s Fishing Gear When She Found 25 Gold Coins in the Tackle Box. He Paid About $15,210 in 2007, They’re Worth $90,918, and His Lifetime’s Gain Will Never Be Taxed",
-    "One Sentence in Burt Reynolds’ Will Cut Out His Only Son. The Same Sentence Explains Why",
     "My Wife Wants to Put All $800,000 of Our Savings in 10-Year Treasuries and Live on the $40,000 a Year. I Want to Keep Half in Stocks. We’re 67. Is She Too Careful, or Am I Too Greedy?",
-    "The 62 vs 67 Social Security debate is nonsense — this is all you need to know in 2027 (stop listening to the ‘experts’)",
-    "Charlie Munger lost his house in a divorce at 29, then drove around in a battered Pontiac 'to discourage gold diggers'",
+    "One Sentence in Burt Reynolds’ Will Cut Out His Only Son. The Same Sentence Explains Why",
     "A-Rod’s ex-financial adviser killed herself after turning down tens of millions from JPMorgan in poaching dispute with bank: report",
-    "Prediction: A $1.5 Trillion Bubble Will Burst in 2027 and Bring President Donald Trump's Bull Market to a Screeching Halt"
+    "Charlie Munger lost his house in a divorce at 29, then drove around in a battered Pontiac 'to discourage gold diggers'",
+    "The 62 vs 67 Social Security debate is nonsense — this is all you need to know in 2027 (stop listening to the ‘experts’)"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 49550.30078125,
-        "perp_last_price": 49550.30078125,
-        "mark_price": 49550.30078125,
-        "index_price": 49550.30078125,
+        "spot_price": 49212.87109375,
+        "perp_last_price": 49212.87109375,
+        "mark_price": 49212.87109375,
+        "index_price": 49212.87109375,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
@@ -47,27 +47,27 @@
         "probability_pct": 45,
         "technical_reasoning": [
           "Precio > EMA20",
-          "RSI Bull",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 49550.30078125,
-        "stop_loss_technical": 48807.04626953,
-        "target_1": 50665.18254883,
-        "target_2": 51780.06431641,
+        "entry_ideal": 49207.80859375,
+        "stop_loss_technical": 48469.69146484,
+        "target_1": 50314.98428711,
+        "target_2": 51422.15998047,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
         "semaphore": "verde",
         "bias": "short",
-        "probability_pct": 90,
+        "probability_pct": 95,
         "technical_reasoning": [
           "Precio < EMA20",
+          "RSI Bear",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 49550.30078125,
-        "stop_loss_technical": 51566.5703125,
-        "target_1": 46525.89648438,
-        "target_2": 43501.4921875,
+        "entry_ideal": 49212.87109375,
+        "stop_loss_technical": 51283.48046875,
+        "target_1": 46106.95703125,
+        "target_2": 43001.04296875,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
