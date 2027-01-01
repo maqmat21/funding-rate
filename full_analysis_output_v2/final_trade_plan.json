@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2027-01-01T10:16:37.445398+00:00",
+    "generated_at_utc": "2027-01-01T18:15:10.743352+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -22,51 +22,53 @@
   },
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
-    "IRS tax changes: New deductions, higher limits, and what to do before year-end",
+    "‘I Talked When I Should Have Walked,’ Warren Buffett Wrote After Holding Coca-Cola Through Its Last Run Like This. The Stock Just Had Its Best Year Since 1996, and Greg Abel’s Berkshire Holds the Same 400 Million Shares",
+    "A $1 million net worth won't put you in the top 10% if you're over 35. Here's the number that will at every age",
     "Phil Knight Paid a College Student $35 for the Nike Swoosh in 1971 and Told Her, ‘I Don’t Love It.’ He Says the Company Later Gave Her 500 Shares She Never Sold. After Six Splits and Nike’s Worst Year This Century, They’d Be Worth About $1 Million",
+    "IRS tax changes: New deductions, higher limits, and what to do before year-end",
     "A 72-Year-Old Widow Was Giving Away Her Late Husband’s Fishing Gear When She Found 25 Gold Coins in the Tackle Box. He Paid About $15,210 in 2007, They’re Worth $90,918, and His Lifetime’s Gain Will Never Be Taxed",
     "My Wife Wants to Put All $800,000 of Our Savings in 10-Year Treasuries and Live on the $40,000 a Year. I Want to Keep Half in Stocks. We’re 67. Is She Too Careful, or Am I Too Greedy?",
-    "One Sentence in Burt Reynolds’ Will Cut Out His Only Son. The Same Sentence Explains Why",
-    "My Top 5 Stocks to Buy for 2027 Include Only 1 Tech Stock",
-    "The 62 vs 67 Social Security debate is nonsense — this is all you need to know in 2027 (stop listening to the ‘experts’)"
+    "One Sentence in Burt Reynolds’ Will Cut Out His Only Son. The Same Sentence Explains Why"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 49472.80078125,
-        "perp_last_price": 49472.80078125,
-        "mark_price": 49472.80078125,
-        "index_price": 49472.80078125,
+        "spot_price": 49018.21875,
+        "perp_last_price": 49018.21875,
+        "mark_price": 49018.21875,
+        "index_price": 49018.21875,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 95,
         "technical_reasoning": [
-          "Precio > EMA20",
+          "Precio < EMA20",
+          "RSI Bear",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 49472.80078125,
-        "stop_loss_technical": 48730.70876953,
-        "target_1": 50585.93879883,
-        "target_2": 51699.07681641,
+        "entry_ideal": 49018.01953125,
+        "stop_loss_technical": 49596.16015625,
+        "target_1": 48150.80859375,
+        "target_2": 47283.59765625,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
-        "semaphore": "rojo",
-        "bias": "no_trade",
-        "probability_pct": 45,
+        "semaphore": "verde",
+        "bias": "short",
+        "probability_pct": 95,
         "technical_reasoning": [
-          "Precio > EMA20",
+          "Precio < EMA20",
+          "RSI Bear",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 49472.80078125,
-        "stop_loss_technical": 48730.70876953,
-        "target_1": 50585.93879883,
-        "target_2": 51699.07681641,
+        "entry_ideal": 49018.21875,
+        "stop_loss_technical": 51629.12890625,
+        "target_1": 45101.85351562,
+        "target_2": 41185.48828125,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
