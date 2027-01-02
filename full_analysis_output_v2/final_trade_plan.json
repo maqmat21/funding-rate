@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2027-01-01T23:39:31.775523+00:00",
+    "generated_at_utc": "2027-01-02T03:40:52.544242+00:00",
     "notes": [
       "Zero Nulls v3.2",
       "Macro Fallback Analysis active"
@@ -23,37 +23,37 @@
   "events_considered_titles": [
     "News from the Yahoo Finance Network",
     "A $1 million net worth won't put you in the top 10% if you're over 35. Here's the number that will at every age",
-    "‘I Talked When I Should Have Walked,’ Warren Buffett Wrote After Holding Coca-Cola Through Its Last Run Like This. The Stock Just Had Its Best Year Since 1996, and Greg Abel’s Berkshire Holds the Same 400 Million Shares",
-    "Millionaires in America: How common is it to have a 7-figure net worth?",
     "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
-    "A 72-Year-Old Widow Was Giving Away Her Late Husband’s Fishing Gear When She Found 25 Gold Coins in the Tackle Box. He Paid About $15,210 in 2007, They’re Worth $90,918, and His Lifetime’s Gain Will Never Be Taxed",
-    "My Wife Wants to Put All $800,000 of Our Savings in 10-Year Treasuries and Live on the $40,000 a Year. I Want to Keep Half in Stocks. We’re 67. Is She Too Careful, or Am I Too Greedy?",
-    "IRS tax changes: New deductions, higher limits, and what to do before year-end"
+    "‘I Talked When I Should Have Walked,’ Warren Buffett Wrote After Holding Coca-Cola Through Its Last Run Like This. The Stock Just Had Its Best Year Since 1996, and Greg Abel’s Berkshire Holds the Same 400 Million Shares",
+    "In 1967, Carol Loomis Rolled Her Eyes When Her Husband Said He’d Met the Smartest Investor in the Country. They Bought Berkshire Anyway. Warren Buffett’s Will Left Her No Cash, and One Share Is Now Worth $879,500",
+    "Costco adds a new offer that's actually bad for members",
+    "Ford sends clear message to Americans priced out of trucks",
+    "Millionaires in America: How common is it to have a 7-figure net worth?"
   ],
   "assets": {
     "BTCUSDT": {
       "context": {
         "asset": "BTCUSDT",
-        "spot_price": 47171.53125,
-        "perp_last_price": 47171.53125,
-        "mark_price": 47171.53125,
-        "index_price": 47171.53125,
+        "spot_price": 47305.16015625,
+        "perp_last_price": 47305.16015625,
+        "mark_price": 47305.16015625,
+        "index_price": 47305.16015625,
         "funding_rate": 0.0001,
         "basis_pct_perp_minus_spot": 0.0
       },
       "final_micro": {
-        "semaphore": "verde",
-        "bias": "short",
-        "probability_pct": 95,
+        "semaphore": "rojo",
+        "bias": "no_trade",
+        "probability_pct": 45,
         "technical_reasoning": [
-          "Precio < EMA20",
-          "RSI Bear",
+          "Precio > EMA20",
+          "RSI Bull",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 47171.53125,
-        "stop_loss_technical": 49596.16015625,
-        "target_1": 43534.58789062,
-        "target_2": 39897.64453125,
+        "entry_ideal": 47312.94921875,
+        "stop_loss_technical": 46603.25498047,
+        "target_1": 48377.49057617,
+        "target_2": 49442.03193359,
         "note": "Operativa adaptativa basada en indicadores"
       },
       "final_macro": {
@@ -65,10 +65,10 @@
           "RSI Bear",
           "Macro RISK_OFF (Presión)"
         ],
-        "entry_ideal": 47171.53125,
+        "entry_ideal": 47305.16015625,
         "stop_loss_technical": 51629.12890625,
-        "target_1": 40485.13476562,
-        "target_2": 33798.73828125,
+        "target_1": 40819.20703125,
+        "target_2": 34333.25390625,
         "note": "Operativa adaptativa basada en indicadores"
       }
     },
